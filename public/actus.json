@@ -1,11 +1,11 @@
 {
- "majLe": "2026-11-28T14:10:39.775Z",
+ "majLe": "2026-11-28T22:48:00.599Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
    "url": "https://www.economie.gouv.fr/rss/toutesactualites",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Entreprendre Service-Public",
@@ -44,13 +44,13 @@
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 1
+   "articles": 0
   },
   {
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 2
+   "articles": 1
   },
   {
    "nom": "franceinfo Économie",
@@ -76,6 +76,16 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-cinq-euros-par-jour-de-prison-le-senat-vote-pour-taxer-les-detenus-2",
+   "titre": "Cinq euros par jour de prison : le Sénat vote pour taxer les détenus",
+   "url": "https://www.lefigaro.fr/conjoncture/cinq-euros-par-jour-de-prison-le-senat-vote-pour-taxer-les-detenus-20261128",
+   "source": "Le Figaro Économie",
+   "date": "2026-11-28T13:53:03.000Z",
+   "image": "https://i.f1g.fr/media/cms/orig/2026/11/28/202e18512b9b9281407babf9b1fd749dbddffbc52c911fd0b5e71a721db88afc.JPG",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-les-impots-avaient-calcule-sa-taxe-fonciere-en-francs-et-reclamaient",
    "titre": "Les impôts avaient calculé sa taxe foncière en francs… et réclamaient 96 000 euros en trop à cette commune du Jura",
@@ -866,16 +876,6 @@
    "image": "https://i.f1g.fr/media/cms/orig/2026/11/20/eb93993c2bc461b5c1a8050639a79a2fe4290e6f002b08a9ea819a651dd11f2d.JPG",
    "categorie": "Social",
    "score": 4
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-au-moins-6-milliards-d-euros-d-economies-supplementaires-sont",
-   "titre": "Au moins 6 milliards d'euros d'économies supplémentaires sont nécessaires pour boucler le budget 2027, affirme le ministre des Comptes publics",
-   "url": "https://www.franceinfo.fr/economie/budget/au-moins-6-milliards-d-euros-d-economies-supplementaires-sont-necessaires-pour-boucler-le-budget-2027-reconnait-le-ministre-des-comptes-publics_8291879.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-11-20T09:02:18.000Z",
-   "image": "https://www.franceinfo.fr/pictures/oIfeq0CRS6u0IcyxaH7bd71_3h8/0x0:8061x4534/432x243/filters:format(jpg)/2026/11/20/6b0008cc8ef82660985598.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
   }
  ],
  "ecartes": []
