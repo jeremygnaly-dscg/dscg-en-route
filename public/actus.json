@@ -1,5 +1,5 @@
 {
- "majLe": "2026-11-28T00:33:03.865Z",
+ "majLe": "2026-11-28T14:10:39.775Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -44,13 +44,13 @@
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 1
+   "articles": 2
   },
   {
    "nom": "franceinfo Économie",
@@ -76,6 +76,36 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-les-impots-avaient-calcule-sa-taxe-fonciere-en-francs-et-reclamaient",
+   "titre": "Les impôts avaient calculé sa taxe foncière en francs… et réclamaient 96 000 euros en trop à cette commune du Jura",
+   "url": "https://www.lefigaro.fr/conjoncture/les-impots-avaient-calcule-sa-taxe-fonciere-en-francs-et-reclamaient-96-000-euros-en-trop-a-cette-commune-du-jura-20261128",
+   "source": "Le Figaro Économie",
+   "date": "2026-11-28T11:09:02.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/11/28/d14ca129541f0aeb6e38fbe0c7d907638d3943644a29e0cfdee4f8b20210f665.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-economie-est-ce-que-le-pays-entre-en-gerontocratie-le-referendum-sur-le-13e-mois",
+   "titre": "«Est-ce que le pays entre en gérontocratie ?» : en Suisse, le référendum sur le 13e mois de retraite avive les fractures entre générations",
+   "url": "https://www.lefigaro.fr/economie/est-ce-que-le-pays-entre-en-gerontocratie-le-referendum-sur-le-13e-mois-de-retraite-avive-les-fractures-entre-generations-20261128",
+   "source": "Le Figaro Économie",
+   "date": "2026-11-28T09:43:40.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/11/27/2b5270967cefaa5c4d6db54284bab9effba221a82e6ef383b80af6342442eea9.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-argent-article-2026-11-28-comment-sont-taxes-les-logements-vides-et-les-residences",
+   "titre": "Comment sont taxés les logements vides et les résidences secondaires ?",
+   "url": "https://www.lemonde.fr/argent/article/2026/11/28/comment-sont-taxes-les-logements-vides-et-les-residences-secondaires_6816069_1657007.html",
+   "source": "Le Monde Économie",
+   "date": "2026-11-28T05:00:37.000Z",
+   "image": "https://img.lemde.fr/2023/04/14/250/0/3000/1500/644/322/60/0/f752a12_1681488782106-immobilier-03.jpg",
+   "categorie": "Fiscalité",
+   "score": 5
+  },
   {
    "id": "le-figaro-conomie-https-www-lefigaro-fr-economie-pour-alleger-l-impot-sur-les-societes-des-pme-marine-le-pen-veut-alourd",
    "titre": "Pour alléger l’impôt sur les sociétés des PME, Marine Le Pen veut alourdir celui des grandes entreprises",
@@ -844,36 +874,6 @@
    "source": "franceinfo Économie",
    "date": "2026-11-20T09:02:18.000Z",
    "image": "https://www.franceinfo.fr/pictures/oIfeq0CRS6u0IcyxaH7bd71_3h8/0x0:8061x4534/432x243/filters:format(jpg)/2026/11/20/6b0008cc8ef82660985598.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-entreprises-tout-est-arrete-le-cout-de-la-transmission-devient-total",
-   "titre": "\"Tout est arrêté, le coût de la transmission devient totalement prohibitif\" : des entrepreneurs dénoncent la réforme de l'apport-cession",
-   "url": "https://www.franceinfo.fr/economie/entreprises/tout-est-arrete-le-cout-de-la-transmission-devient-totalement-prohibitif-des-entrepreneurs-denoncent-la-reforme-de-l-apport-cession_8290397.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-11-20T05:04:14.000Z",
-   "image": "https://www.franceinfo.fr/pictures/j5u_tLwEX_HK1w4OfvrYlZBuev4/0x430:8256x5074/432x243/filters:format(jpg)/2026/11/19/6aff4cf2edc51403361995.jpg",
-   "categorie": "Fiscalité",
-   "score": 5
-  },
-  {
-   "id": "economie-gouv-fr-https-www-economie-gouv-fr-entreprises-gerer-son-entreprise-au-quotidien-gerer-un-commerce-ticket-de-ca",
-   "titre": "Ticket de caisse : professionnels, quelles sont vos obligations ?",
-   "url": "https://www.economie.gouv.fr/entreprises/gerer-son-entreprise-au-quotidien/gerer-un-commerce/ticket-de-caisse-professionnels-quelles-sont-vos-obligations",
-   "source": "economie.gouv.fr",
-   "officiel": true,
-   "date": "2026-11-19T11:17:30.000Z",
-   "categorie": "Finance",
-   "score": 2
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-l-economiste-gabriel-zucman-veut-alerter-sur-les-milliardaires-qui-m",
-   "titre": "L'économiste Gabriel Zucman veut alerter sur \"les milliardaires\" qui \"menacent nos démocraties\" dans un nouveau manifeste",
-   "url": "https://www.franceinfo.fr/economie/l-economiste-gabriel-zucman-veut-alerter-sur-les-milliardaires-qui-menacent-nos-democraties-dans-un-nouveau-manifeste_8289578.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-11-19T08:15:36.000Z",
-   "image": "https://www.franceinfo.fr/pictures/H-96Pam3n9rfI8RU-IVDSaaPUC0/0x0:1895x1065/432x243/filters:format(jpg)/2026/11/19/6afeab7187746948349997.png",
    "categorie": "Fiscalité",
    "score": 3
   }
