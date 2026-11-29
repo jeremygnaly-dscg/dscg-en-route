@@ -1,5 +1,5 @@
 {
- "majLe": "2026-11-28T22:48:00.599Z",
+ "majLe": "2026-11-29T14:13:43.794Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -44,19 +44,19 @@
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 1
+   "articles": 2
   },
   {
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Capital",
@@ -76,6 +76,46 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-pres-de-300-patrons-demandent-la-suppression-d-un-article-du-",
+   "titre": "Près de 300 patrons demandent la suppression d'un article du budget de la Sécurité sociale sur le partage de la valeur",
+   "url": "https://www.franceinfo.fr/economie/budget/pres-de-300-patrons-demandent-la-suppression-d-un-article-du-budget-de-la-securite-sociale-sur-le-partage-de-la-valeur_8305665.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-11-29T13:01:47.000Z",
+   "image": "https://www.franceinfo.fr/pictures/Q186TbAqmEDko2eie-JqKHSLR9k/0x0:1800x1012/432x243/filters:format(jpg)/2026/11/29/6b0c09229a6c6962948971.jpg",
+   "categorie": "Social",
+   "score": 4
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conso-les-produits-derives-du-loup-d-intermarche-deja-revendus-a-prix-d-or-sur-v",
+   "titre": "Les produits dérivés du loup d’Intermarché déjà revendus à prix d’or sur Vinted et Leboncoin",
+   "url": "https://www.lefigaro.fr/conso/les-produits-derives-du-loup-d-intermarche-deja-revendus-a-prix-d-or-sur-vinted-et-leboncoin-20261129",
+   "source": "Le Figaro Économie",
+   "date": "2026-11-29T12:33:17.000Z",
+   "image": "https://i.f1g.fr/media/cms/orig/2026/11/29/8d9b0da10b2d7af59e5bb8970ef008c57f5f445dc75e9136832f721a84b7f947.JPG",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-societes-un-surcout-de-500-a-800-euros-par-salarie-300-grands-patrons-demandent-",
+   "titre": "Un surcoût de 500 à 800 euros par salarié : 300 grands patrons demandent la suppression d'un article du budget de la Sécu",
+   "url": "https://www.lefigaro.fr/societes/un-surcout-de-500-a-800-euros-par-salarie-300-grands-patrons-demandent-la-suppression-d-un-article-du-budget-de-la-secu-20261129",
+   "source": "Le Figaro Économie",
+   "date": "2026-11-29T10:23:25.000Z",
+   "image": "https://i.f1g.fr/media/cms/orig/2026/11/29/4328df5075f6150e99d4fa2fe0500ce96d2e5112d875fcc1581b1bf92c503841.JPG",
+   "categorie": "Social",
+   "score": 4
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-economie-francaise-article-2026-11-29-budget-de-la-securite-sociale-pres-de-300-pa",
+   "titre": "Budget de la Sécurité sociale : près de 300 patrons appellent Emmanuel Macron à préserver l’intéressement des salariés",
+   "url": "https://www.lemonde.fr/economie-francaise/article/2026/11/29/budget-de-la-securite-sociale-pres-de-300-patrons-appellent-emmanuel-macron-a-preserver-l-interessement-des-salaries_6816324_1656968.html",
+   "source": "Le Monde Économie",
+   "date": "2026-11-29T08:30:24.000Z",
+   "image": "https://img.lemde.fr/2026/11/20/125/0/1500/750/644/322/60/0/797be10_upload-1-s874vd30pobb-frame-1539.jpg",
+   "categorie": "Social",
+   "score": 4
+  },
   {
    "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-cinq-euros-par-jour-de-prison-le-senat-vote-pour-taxer-les-detenus-2",
    "titre": "Cinq euros par jour de prison : le Sénat vote pour taxer les détenus",
@@ -836,46 +876,6 @@
    "date": "2026-11-20T12:00:00.000Z",
    "categorie": "Numérique",
    "score": 2
-  },
-  {
-   "id": "cnil-https-www-cnil-fr-fr-48e-gpa",
-   "titre": "48e Assemblée mondiale pour la protection de la vie privée (GPA)",
-   "url": "https://www.cnil.fr/fr/48e-gpa",
-   "source": "CNIL",
-   "officiel": true,
-   "date": "2026-11-20T12:00:00.000Z",
-   "categorie": "Numérique",
-   "score": 2
-  },
-  {
-   "id": "cnil-https-www-cnil-fr-fr-recommandation-pixels-retour-dexperience",
-   "titre": "Pixels de suivi dans les courriels : la CNIL sollicite un premier retour d’expérience sur sa recommandation",
-   "url": "https://www.cnil.fr/fr/recommandation-pixels-retour-dexperience",
-   "source": "CNIL",
-   "officiel": true,
-   "date": "2026-11-20T12:00:00.000Z",
-   "categorie": "Numérique",
-   "score": 2
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-budget-2027-6-milliards-d-euros-d-economies-supplementaires-ne-pourr",
-   "titre": "Budget 2027 : 6 milliards d’euros d’économies supplémentaires ne pourront «être qu’un point de départ», affirme David Amiel",
-   "url": "https://www.lefigaro.fr/conjoncture/budget-2027-6-milliards-d-euros-d-economies-supplementaires-ne-pourront-etre-qu-un-point-de-depart-affirme-david-amiel-20261120",
-   "source": "Le Figaro Économie",
-   "date": "2026-11-20T09:58:08.000Z",
-   "image": "https://i.f1g.fr/media/cms/orig/2026/11/20/fec9c634fa2389715887ce7b56ad4316457d99a61b958e33cd62eaae79ec2bf4.JPG",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-vie-professionnelle-la-cour-de-cassation-a-tranche-il-n-est-pas-legal-d-utiliser",
-   "titre": "La Cour de cassation a tranché : il n’est pas légal d’utiliser ce stratagème pour payer les heures supplémentaires",
-   "url": "https://www.lefigaro.fr/vie-professionnelle/la-cour-de-cassation-a-tranche-il-n-est-pas-legal-d-utiliser-ce-stratageme-pour-payer-les-heures-supplementaires-20261120",
-   "source": "Le Figaro Économie",
-   "date": "2026-11-20T09:39:16.000Z",
-   "image": "https://i.f1g.fr/media/cms/orig/2026/11/20/eb93993c2bc461b5c1a8050639a79a2fe4290e6f002b08a9ea819a651dd11f2d.JPG",
-   "categorie": "Social",
-   "score": 4
   }
  ],
  "ecartes": []
