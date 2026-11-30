@@ -1,5 +1,5 @@
 {
- "majLe": "2026-11-29T23:07:53.297Z",
+ "majLe": "2026-11-30T16:53:20.578Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -22,7 +22,7 @@
    "nom": "Village de la Justice",
    "url": "https://www.village-justice.com/articles/spip.php?page=backend",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Le Monde du Droit",
@@ -50,19 +50,19 @@
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 0
+   "articles": 2
   },
   {
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 0
+   "articles": 1
   }
  ],
  "images": {
@@ -76,6 +76,66 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "village-de-la-justice-https-www-village-justice-com-articles-clause-retour-meilleure-fortune-conseil-etat-consacre-neutr",
+   "titre": "Clause de retour à meilleure fortune : le Conseil d'État consacre la neutralité fiscale. Par Philippe Massoubre, Expert-comptable.",
+   "url": "https://www.village-justice.com/articles/clause-retour-meilleure-fortune-conseil-etat-consacre-neutralite-fiscale,60329.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+   "source": "Village de la Justice",
+   "date": "2026-11-30T16:30:00.000Z",
+   "image": "https://www.village-justice.com/articles/local/cache-gd2/1c/82cf3da58947c70f873d31ee25f4de.jpg?1796052603",
+   "categorie": "Profession",
+   "score": 10
+  },
+  {
+   "id": "economie-gouv-fr-https-www-economie-gouv-fr-particuliers-impots-et-fiscalite-gerer-mon-impot-sur-le-revenu-impot-vos-ech",
+   "titre": "Impôt : vos échéances du mois",
+   "url": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/gerer-mon-impot-sur-le-revenu/impot-vos-echeances-du-mois",
+   "source": "economie.gouv.fr",
+   "officiel": true,
+   "date": "2026-11-30T15:25:00.000Z",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-social-retraites-combien-couterait-la-creation-d-un-13e-mois-de-pension-en-franc",
+   "titre": "Retraites : combien coûterait la création d’un 13e mois de pension en France, sur le point d’entrer en vigueur en Suisse",
+   "url": "https://www.lefigaro.fr/social/retraites-combien-couterait-la-creation-d-un-13e-mois-de-pension-en-france-sur-le-point-d-entrer-en-vigueur-en-suisse-20261130",
+   "source": "Le Figaro Économie",
+   "date": "2026-11-30T14:34:27.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/11/30/18044ff56eb52a812a66378a2fa6bbf8538469f98c559a8c9424d1e686270d7f.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "capital-https-www-capital-fr-immobilier-lmnp-ptz-plus-values-ce-que-le-senat-a-vote-pour-l-immobilier-1532264",
+   "titre": "LMNP, PTZ, plus-values : ce que le Sénat a voté pour l'immobilier",
+   "url": "https://www.capital.fr/immobilier/lmnp-ptz-plus-values-ce-que-le-senat-a-vote-pour-l-immobilier-1532264",
+   "source": "Capital",
+   "date": "2026-11-30T11:15:36.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~11~30~c9534eeb-5115-4d13-bbfd-491e0ce16ae1.png/1200x900/quality/80/lmnp-ptz-plus-values-ce-que-le-senat-a-vote-pour-l-immobilier.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-politique-compromis-sur-le-budget-2027-il-n-y-a-aucun-tabou-si-ce-n-est-l-att",
+   "titre": "Compromis sur le budget 2027 : \"Il n'y a aucun tabou, si ce n'est l'atteinte d'un déficit à 5% et le principe de stabilité fiscale\", souligne le ministre Mathieu Lefèvre",
+   "url": "https://www.franceinfo.fr/politique/compromis-sur-le-budget-2027-il-n-y-a-aucun-tabou-si-ce-n-est-l-atteinte-d-un-deficit-a-5-et-le-principe-de-stabilite-fiscale-souligne-le-ministre-mathieu-lefevre_8306595.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-11-30T08:27:41.000Z",
+   "image": "https://www.franceinfo.fr/pictures/o-P5Jh25zFBZu-4K4xUjZvaagFM/1x0:1286x723/432x243/filters:format(jpg)/2026/11/30/6b0d32f99da06635347420.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-budget-2027-en-l-etat-je-ne-vois-pas-comment-nous-ne-censurer",
+   "titre": "Budget 2027 : \"En l'état, je ne vois pas comment nous ne censurerions pas\", déclare Olivier Faure, premier secrétaire du PS",
+   "url": "https://www.franceinfo.fr/economie/budget/budget-2027-en-l-etat-je-ne-vois-pas-comment-nous-ne-censurerions-pas-declare-olivier-faure-premier-secretaire-du-ps_8306628.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-11-30T08:16:39.000Z",
+   "image": "https://www.franceinfo.fr/pictures/a6YrzinuO5S56n5wfcDVu23f1Sk/77x0:989x513/432x243/filters:format(jpg)/2026/11/30/6b0d30322d5d9627765993.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-pres-de-300-patrons-demandent-la-suppression-d-un-article-du-",
    "titre": "Près de 300 patrons demandent la suppression d'un article du budget de la Sécurité sociale sur le partage de la valeur",
@@ -816,66 +876,6 @@
    "image": "https://img.lemde.fr/2026/11/20/476/0/5712/2856/644/322/60/0/138f446_ftp-1-zcn4jvzlfhs4-2026-11-20t140649z-844608601-rc2oroa6b6of-rtrmadp-3-eu-britain-summit-burnham.JPG",
    "categorie": "Fiscalité",
    "score": 5
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-la-chronique-de-thomas-piketty-article-2026-11-21-thomas-piketty-le-projet-de-conv",
-   "titre": "Thomas Piketty : « Le projet de convention fiscale de l’ONU a le potentiel de changer la face du monde »",
-   "url": "https://www.lemonde.fr/la-chronique-de-thomas-piketty/article/2026/11/21/thomas-piketty-le-projet-de-convention-fiscale-de-l-onu-a-le-potentiel-de-changer-la-face-du-monde_6813978_6649149.html",
-   "source": "Le Monde Économie",
-   "date": "2026-11-21T10:00:13.000Z",
-   "image": "https://img.lemde.fr/2026/11/20/0/0/5568/2784/644/322/60/0/783fdde_upload-1-qh21g31rztuh-000-648j6xm.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-finances-perso-avantage-fiscal-inquietudes-pour-l-avenir-comment-le-plan-d-eparg",
-   "titre": "Avantage fiscal, inquiétudes pour l’avenir… Comment le plan d’épargne-retraite a conquis près de 14 millions de Français",
-   "url": "https://www.lefigaro.fr/finances-perso/avantage-fiscal-inquietudes-pour-l-avenir-comment-le-plan-d-epargne-retraite-a-conquis-pres-de-14-millions-de-francais-20261120",
-   "source": "Le Figaro Économie",
-   "date": "2026-11-20T18:00:00.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/11/20/51a57680954e2a893754d6da18cc2d62e36a50fddaa4ad22623bdf2415577fba.jpg",
-   "categorie": "Fiscalité",
-   "score": 5
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-retraite-jean-pierre-farandou-se-dit-favorable-a-la-suppression-de-l",
-   "titre": "Jean-Pierre Farandou se dit favorable à la suppression de l'abattement fiscal de 10% appliqué aux pensions de retraites",
-   "url": "https://www.franceinfo.fr/economie/retraite/jean-pierre-farandou-se-dit-favorable-a-la-suppression-de-l-abattement-fiscal-de-10-applique-aux-pensions-de-retraites_8292620.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-11-20T16:40:15.000Z",
-   "image": "https://www.franceinfo.fr/pictures/bunLWKA9eKJZRti9XTXe_dIQVzo/0x0:1024x576/432x243/filters:format(jpg)/2026/11/20/6b007389bfa84696715522.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "capital-https-www-capital-fr-economie-politique-dominique-de-villepin-candidat-isf-dividendes-deficit-son-programme-econ",
-   "titre": "Dominique de Villepin candidat : ISF, dividendes, déficit, son programme économique",
-   "url": "https://www.capital.fr/economie-politique/dominique-de-villepin-candidat-isf-dividendes-deficit-son-programme-economique-1532026",
-   "source": "Capital",
-   "date": "2026-11-20T14:36:18.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~11~20~e44b521e-d6f9-4e67-943f-a26ea803d626.jpg/1200x900/focus-point/1984%2C894/dominique-de-villepin-candidat-isf-dividendes-deficit-son-programme-economique.jpg",
-   "categorie": "Fiscalité",
-   "score": 7
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-secteur-high-tech-apres-atos-les-etranges-pratiques-comptables-passees-de-worldl",
-   "titre": "Les étranges pratiques comptables passées de Worldline",
-   "url": "https://www.lefigaro.fr/secteur/high-tech/apres-atos-les-etranges-pratiques-comptables-passees-de-worldline-20261120",
-   "source": "Le Figaro Économie",
-   "date": "2026-11-20T13:33:12.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/11/20/f917b0b3bb91797ee28444b678ad9b2cf03dabd2b1bcfd277ee5e3c762745c25.jpg",
-   "categorie": "Comptabilité & audit",
-   "score": 3
-  },
-  {
-   "id": "cnil-https-www-cnil-fr-fr-48e-gpa",
-   "titre": "48e Assemblée mondiale pour la protection de la vie privée (GPA)",
-   "url": "https://www.cnil.fr/fr/48e-gpa",
-   "source": "CNIL",
-   "officiel": true,
-   "date": "2026-11-20T12:00:00.000Z",
-   "categorie": "Numérique",
-   "score": 2
   }
  ],
  "ecartes": []
