@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-02T08:59:16.091Z",
+ "majLe": "2026-12-03T13:20:59.475Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -50,19 +50,19 @@
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 1
+   "articles": 2
   },
   {
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 3
+   "articles": 2
   }
  ],
  "images": {
@@ -76,6 +76,96 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "village-de-la-justice-https-www-village-justice-com-articles-devoir-conseil-expert-comptable-matiere-sociale-arrete-miss",
+   "titre": "Devoir de conseil de l'expert-comptable en matière sociale : où s'arrête la mission de paie ? Par Sabrina Henocque Chiche, Avocate.",
+   "url": "https://www.village-justice.com/articles/devoir-conseil-expert-comptable-matiere-sociale-arrete-mission-paie,60374.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+   "source": "Village de la Justice",
+   "date": "2026-12-03T14:00:00.000Z",
+   "image": "https://www.village-justice.com/articles/local/cache-gd2/78/cb5a575ff42d184f2f7cf909d07d08.jpg?1791993210",
+   "categorie": "Profession",
+   "score": 12
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-impots-document-francetv-comment-certains-des-plus-hauts-patrimoines",
+   "titre": "DOCUMENT. Comment certains des plus hauts patrimoines de France ont échappé à l'impôt sur le revenu il y a dix ans",
+   "url": "https://www.franceinfo.fr/economie/impots/document-francetv-comment-certains-des-plus-hauts-patrimoines-de-france-ont-echappe-a-l-impot-sur-le-revenu-il-y-a-dix-ans_8311263.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-03T11:14:18.000Z",
+   "image": "https://www.franceinfo.fr/pictures/A3PPvHoqseN-7txfDmrEKDw4oVg/0x0:6000x3375/432x243/filters:format(jpg)/2026/12/02/6b10449f3d3bb112668549.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-social-generaliser-le-per-d-entreprise-a-tous-les-salaries-les-assureurs-veulent",
+   "titre": "«Généraliser le PER d’entreprise à tous les salariés» : les assureurs veulent rendre obligatoire la retraite par capitalisation",
+   "url": "https://www.lefigaro.fr/social/generaliser-le-per-d-entreprise-a-tous-les-salaries-les-assureurs-veulent-rendre-obligatoire-la-retraite-par-capitalisation-20261203",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-03T10:21:17.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/03/daa32dea7b6a8ee29235d3686e83a08af5afcc905dfd45ef5e6291f74d177632.jpg",
+   "categorie": "Social",
+   "score": 4
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-politique-la-dinguerie-c-est-ce-qu-il-va-se-passer-pour-la-croissance-et-l-em",
+   "titre": "\"La dinguerie, c'est ce qu'il va se passer pour la croissance et l'emploi\", selon le président du Medef, Patrick Martin",
+   "url": "https://www.franceinfo.fr/politique/la-dinguerie-c-est-ce-qu-il-va-se-passer-pour-la-croissance-et-l-emploi-selon-le-president-du-medef-patrick-martin_8312403.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-03T09:35:52.000Z",
+   "image": "https://www.franceinfo.fr/pictures/YcoXiCXpZ0EcQCaXsan46h44TNc/0x0:1024x575/432x243/filters:format(jpg)/2026/01/20/patrick-martinjpg-696f2538daba2057525554.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "economie-gouv-fr-https-www-economie-gouv-fr-particuliers-impots-et-fiscalite-gerer-mon-impot-sur-le-revenu-tout-savoir-s",
+   "titre": "Tout savoir sur la contribution différentielle sur les hauts revenus (CDHR)",
+   "url": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/gerer-mon-impot-sur-le-revenu/tout-savoir-sur-la-contribution-differentielle-sur-les-hauts-revenus-cdhr",
+   "source": "economie.gouv.fr",
+   "officiel": true,
+   "date": "2026-12-03T09:24:36.000Z",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-02-les-depenses-fiscales-pour-l-agriculture-doivent-etre-",
+   "titre": "Les dépenses fiscales pour l’agriculture doivent être mieux orientées, estime un rapport remis au premier ministre",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/02/les-depenses-fiscales-pour-l-agriculture-doivent-etre-mieux-orientees-estime-un-rapport-remis-au-premier-ministre_6817588_3234.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-02T17:10:45.000Z",
+   "image": "https://img.lemde.fr/2026/12/02/133/0/3543/1771/644/322/60/0/6825fb3_upload-1-qlzh5kp1ctkr-afp-20260115-hl-vhaffner-3021106-v1-highres-francemotionsofcensurefiledbylfiand.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "capital-https-www-capital-fr-votre-carriere-heures-supplementaires-defiscalisees-jusqu-a-10-000-euros-qui-y-gagnerait-et",
+   "titre": "Heures supplémentaires défiscalisées jusqu'à 10 000 euros : qui y gagnerait, et combien",
+   "url": "https://www.capital.fr/votre-carriere/heures-supplementaires-defiscalisees-jusqu-a-10-000-euros-qui-y-gagnerait-et-combien-1532331",
+   "source": "Capital",
+   "date": "2026-12-02T17:00:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~02~bd98a51e-2228-4637-9144-db3aeba2ab6c.jpg/1200x900/quality/80/heures-supplementaires-defiscalisees-jusqu-a-10-000-euros-qui-y-gagnerait-et-combien.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "economie-gouv-fr-https-www-economie-gouv-fr-actualites-semi-conducteurs-ia-souverainete-la-france-presente-sa-strategie-",
+   "titre": "Semi-conducteurs, IA, souveraineté : la France présente sa stratégie électronique 2035",
+   "url": "https://www.economie.gouv.fr/actualites/semi-conducteurs-ia-souverainete-la-france-presente-sa-strategie-electronique-2035",
+   "source": "economie.gouv.fr",
+   "officiel": true,
+   "date": "2026-12-02T12:46:52.000Z",
+   "categorie": "Numérique",
+   "score": 2
+  },
+  {
+   "id": "capital-https-www-capital-fr-immobilier-apl-etudiant-le-senat-vote-une-aide-degressive-selon-les-revenus-des-parents-153",
+   "titre": "APL étudiant : le Sénat vote une aide dégressive selon les revenus des parents",
+   "url": "https://www.capital.fr/immobilier/apl-etudiant-le-senat-vote-une-aide-degressive-selon-les-revenus-des-parents-1532326",
+   "source": "Capital",
+   "date": "2026-12-02T11:29:10.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~02~45f73ad2-5d0d-4511-998d-5ef5566ae228.png/1200x900/quality/80/apl-etudiant-le-senat-vote-une-aide-degressive-selon-les-revenus-des-parents.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "village-de-la-justice-https-www-village-justice-com-articles-redressement-judiciaire-sauver-son-entreprise-avant-soit-tr",
    "titre": "Redressement judiciaire : sauver son entreprise avant qu'il ne soit trop tard. Par Joan Dray, Avocat.",
@@ -784,96 +874,6 @@
    "source": "economie.gouv.fr",
    "officiel": true,
    "date": "2026-11-23T16:30:34.000Z",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-societes-une-demande-de-paiement-de-2376-euros-attention-a-cette-nouvelle-arnaqu",
-   "titre": "Une demande de paiement de 2376 euros : attention à cette nouvelle arnaque au faux courrier de l’Urssaf",
-   "url": "https://www.lefigaro.fr/societes/une-demande-de-paiement-de-2376-euros-attention-a-cette-nouvelle-arnaque-au-faux-courrier-de-l-urssaf-20261123",
-   "source": "Le Figaro Économie",
-   "date": "2026-11-23T15:46:52.000Z",
-   "image": "https://i.f1g.fr/media/cms/orig/2026/11/23/94e4d44c2f01326c44b824a880799f3dab983a0d9113dedade2dc8a1d2c28c82.JPG",
-   "categorie": "Social",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-11-23-albin-michel-apres-le-depart-d-amelie-nothomb-165-sala",
-   "titre": "Albin Michel : après le départ d’Amélie Nothomb, 165 salariés apportent leur soutien à la direction",
-   "url": "https://www.lemonde.fr/economie/article/2026/11/23/albin-michel-apres-le-depart-d-amelie-nothomb-165-salaries-apportent-leur-soutien-a-la-direction_6814404_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-11-23T15:31:57.000Z",
-   "image": "https://img.lemde.fr/2026/11/23/0/0/5257/2628/644/322/60/0/dafe240_upload-1-lummfwscfetp-000-mx9k2.jpg",
-   "categorie": "Social",
-   "score": 4
-  },
-  {
-   "id": "capital-https-www-capital-fr-immobilier-lmnp-2027-18-amendements-au-senat-pour-supprimer-le-plafonnement-de-l-amortissem",
-   "titre": "LMNP 2027 : 18 amendements au Sénat pour supprimer le plafonnement de l'amortissement",
-   "url": "https://www.capital.fr/immobilier/lmnp-2027-18-amendements-au-senat-pour-supprimer-le-plafonnement-de-l-amortissement-1532090",
-   "source": "Capital",
-   "date": "2026-11-23T15:00:00.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~11~23~50f712e8-9f1f-4247-9c61-9ef3abb9cd4b.jpg/1200x900/focus-point/1500%2C1000/lmnp-2027-18-amendements-au-senat-pour-supprimer-le-plafonnement-de-l-amortissement.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conso-prime-carburant-le-gouvernement-fait-adopter-au-senat-une-prolongation-en-",
-   "titre": "Prime carburant : le gouvernement fait adopter au Sénat une prolongation en 2027",
-   "url": "https://www.lefigaro.fr/conso/prime-carburant-le-gouvernement-fait-adopter-au-senat-une-prolongation-en-2027-20261123",
-   "source": "Le Figaro Économie",
-   "date": "2026-11-23T13:18:27.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/11/23/66048360d48a0fc0833b2a9cd08948f15283d80651d4fdcbbd9b4159c0812386.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-en-espagne-pedro-sanchez-propose-de-taxer-les-patrimoines-superieurs",
-   "titre": "En Espagne, Pedro Sánchez propose de taxer les patrimoines supérieurs à 100 millions d'euros",
-   "url": "https://www.lefigaro.fr/conjoncture/en-espagne-pedro-sanchez-propose-de-taxer-les-patrimoines-superieurs-a-100-millions-d-euros-20261123",
-   "source": "Le Figaro Économie",
-   "date": "2026-11-23T12:40:43.000Z",
-   "image": "https://i.f1g.fr/media/cms/orig/2026/11/23/0244a43dddd7d84ae739101610c9dd3008c5ed3387bab04fc7ed5f51a64a3738.JPG",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "cnil-https-www-cnil-fr-fr-controles-de-la-cnil-une-charte-pour-tout-comprendre",
-   "titre": "Contrôles de la CNIL : une charte pour tout comprendre",
-   "url": "https://www.cnil.fr/fr/controles-de-la-cnil-une-charte-pour-tout-comprendre",
-   "source": "CNIL",
-   "officiel": true,
-   "date": "2026-11-23T12:00:00.000Z",
-   "categorie": "Numérique",
-   "score": 2
-  },
-  {
-   "id": "cnil-https-www-cnil-fr-fr-trophees-des-classes-2027",
-   "titre": "Trophées des classes 2027 - Ensemble, tous protégés sur Internet !",
-   "url": "https://www.cnil.fr/fr/trophees-des-classes-2027",
-   "source": "CNIL",
-   "officiel": true,
-   "date": "2026-11-23T12:00:00.000Z",
-   "categorie": "Numérique",
-   "score": 2
-  },
-  {
-   "id": "cnil-https-www-cnil-fr-fr-trophees-des-classes-2026-laureats",
-   "titre": "Découvrez les lauréats du concours Trophées des classes 2026 « Comment je protège ma vie privée en ligne ? »",
-   "url": "https://www.cnil.fr/fr/trophees-des-classes-2026-laureats",
-   "source": "CNIL",
-   "officiel": true,
-   "date": "2026-11-23T12:00:00.000Z",
-   "categorie": "Numérique",
-   "score": 2
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-monde-espagne-le-premier-ministre-espagnol-pedro-sanchez-propose-de-taxer-les",
-   "titre": "Le Premier ministre espagnol, Pedro Sanchez, propose de taxer les patrimoines supérieurs à 100 millions d'euros",
-   "url": "https://www.franceinfo.fr/monde/espagne/le-premier-ministre-espagnol-pedro-sanchez-propose-de-taxer-les-patrimoines-superieurs-a-100-millions-d-euros_8295806.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-11-23T11:13:23.000Z",
-   "image": "https://www.franceinfo.fr/pictures/HlMmXw0hDMBc5rG_ONDGtaB3VwQ/0x285:3483x2245/432x243/filters:format(jpg)/2026/11/23/6b0418f44ebd3436061224.jpg",
    "categorie": "Fiscalité",
    "score": 3
   }
