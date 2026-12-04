@@ -1,17 +1,17 @@
 {
- "majLe": "2026-12-04T09:10:18.683Z",
+ "majLe": "2026-12-04T19:42:54.880Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
    "url": "https://www.economie.gouv.fr/rss/toutesactualites",
    "ok": true,
-   "articles": 0
+   "articles": 2
   },
   {
    "nom": "Entreprendre Service-Public",
    "url": "https://www.service-public.fr/abonnements/rss/actu-actu-pro.rss",
    "ok": true,
-   "articles": 2
+   "articles": 1
   },
   {
    "nom": "Compta Online",
@@ -38,13 +38,13 @@
    "nom": "CNIL",
    "url": "https://www.cnil.fr/fr/rss.xml",
    "ok": true,
-   "articles": 7
+   "articles": 6
   },
   {
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 0
+   "articles": 2
   },
   {
    "nom": "Le Figaro Économie",
@@ -56,13 +56,13 @@
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 7
+   "articles": 4
   },
   {
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 0
+   "articles": 2
   }
  ],
  "images": {
@@ -76,6 +76,116 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-on-s-est-tire-une-balle-dans-le-pied-comment-la-taxe-sur-les-petits-",
+   "titre": "«On s’est tiré une balle dans le pied» : l’aéroport de Vatry, victime collatérale de la taxe sur les petits colis",
+   "url": "https://www.lefigaro.fr/conjoncture/on-s-est-tire-une-balle-dans-le-pied-comment-la-taxe-sur-les-petits-colis-a-tue-vatry-l-un-des-plus-grands-aeroports-de-france-20261204",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-04T16:28:19.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x1836_crop/2026/12/03/3e3aa6b763618d405c50824a356dec0961f20f4f888020ba61cfb597b5c7b411.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "economie-gouv-fr-https-www-economie-gouv-fr-actualites-un-premier-bilan-positif-pour-le-plan-notre-ia",
+   "titre": "Un premier bilan positif pour le plan « Notre IA »",
+   "url": "https://www.economie.gouv.fr/actualites/un-premier-bilan-positif-pour-le-plan-notre-ia",
+   "source": "economie.gouv.fr",
+   "officiel": true,
+   "date": "2026-12-04T16:21:51.000Z",
+   "categorie": "Numérique",
+   "score": 2
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-on-avait-100-tonnes-par-semaine-aujourd-hui-on-en-a-zero-l-aeroport-",
+   "titre": "\"On avait 100 tonnes par semaine, aujourd'hui, on en a zéro\" : l'aéroport de Vatry, dans la Marne, va cesser son activité de fret, mise à mal par la taxe sur les petits colis",
+   "url": "https://www.franceinfo.fr/economie/on-avait-100-tonnes-par-semaine-aujourd-hui-on-en-a-zero-l-aeroport-de-vatry-dans-la-marne-va-cesser-son-activite-de-fret-mise-a-mal-par-la-taxe-sur-les-petits-colis_8314905.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-04T15:06:48.000Z",
+   "image": "https://www.franceinfo.fr/pictures/rzVlaHSOLzgNpk-iZPX6K2hjVic/0x9:1223x696/432x243/filters:format(jpg)/2026/12/04/6b12d6b7d9edf553517891.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "capital-https-www-capital-fr-votre-retraite-mutuelle-senior-comment-choisir-sa-complementaire-sante-a-la-retraite-153230",
+   "titre": "Mutuelle senior : comment choisir sa complémentaire santé à la retraite",
+   "url": "https://www.capital.fr/votre-retraite/mutuelle-senior-comment-choisir-sa-complementaire-sante-a-la-retraite-1532306",
+   "source": "Capital",
+   "date": "2026-12-04T15:00:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~01~3ea3bd4e-0053-4351-9cd7-ed5157f09041.jpeg/1200x900/focus-point/2117%2C824/mutuelle-senior-comment-choisir-sa-complementaire-sante-a-la-retraite.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "capital-https-www-capital-fr-economie-politique-budget-2027-le-ps-et-le-rn-posent-leurs-conditions-a-lecornu-pour-eviter",
+   "titre": "Budget 2027 : le PS et le RN posent leurs conditions à Sébastien Lecornu pour éviter la censure",
+   "url": "https://www.capital.fr/economie-politique/budget-2027-le-ps-et-le-rn-posent-leurs-conditions-a-lecornu-pour-eviter-la-censure-1532417",
+   "source": "Capital",
+   "date": "2026-12-04T14:13:26.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~04~7b91af3c-f56d-4d08-84e1-ef68bf0953bb.jpg/1200x900/focus-point/662%2C231/budget-2027-le-ps-et-le-rn-posent-leurs-conditions-a-sebastien-lecornu-pour-eviter-la-censure.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "cnil-https-www-cnil-fr-fr-retour-journee-rgpd-poitiers",
+   "titre": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
+   "url": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
+   "source": "CNIL",
+   "officiel": true,
+   "date": "2026-12-04T12:00:00.000Z",
+   "categorie": "Numérique",
+   "score": 2
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-politique-article-2026-12-04-bug-informatique-a-la-dgfip-de-nouvelles-retenues-sur",
+   "titre": "Bug informatique à la DGFiP : de nouvelles retenues sur salaires à venir pour les fonctionnaires grévistes",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/04/bug-informatique-a-la-dgfip-de-nouvelles-retenues-sur-salaires-a-venir-pour-les-fonctionnaires-grevistes_6818213_823448.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-04T10:00:12.000Z",
+   "image": "https://img.lemde.fr/2024/10/10/252/0/3008/1504/644/322/60/0/5aa9a14_1728546855706-papier-271-43.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-radio-l-il-de-julie-les-wrapped-spotify-sont-sortis-et-tout-le-monde-c",
+   "titre": "Les wrapped Spotify sont sortis et tout le monde cherche son \"sosie audio\"",
+   "url": "https://www.franceinfo.fr/replay-radio/l-il-de-julie/les-wrapped-spotify-sont-sortis-et-tout-le-monde-cherche-son-sosie-audio_8290997.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-04T09:39:11.000Z",
+   "image": "https://www.franceinfo.fr/pictures/DFj0GxlKgFVsoYebBU5VKrqfGHg/0x111:2119x1303/432x243/filters:format(jpg)/2026/12/04/6b125c2b096ab232518546.jpg",
+   "categorie": "Comptabilité & audit",
+   "score": 3
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-04-liquidation-de-novasco-ex-ascometal-466-licencies-recl",
+   "titre": "Liquidation de NovAsco, ex-Ascometal : 466 licenciés réclament à leur ex-actionnaire entre 20 000 et 40 000 euros de préjudice",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/04/liquidation-de-novasco-ex-ascometal-466-licencies-reclament-a-leur-ex-actionnaire-entre-20-000-et-40-000-euros-de-prejudice_6818207_3234.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-04T09:30:08.000Z",
+   "image": "https://img.lemde.fr/2025/11/17/595/0/7146/3573/644/322/60/0/0906b81_ftp-import-images-1-fvscnoyqukpc-5455618-01-06.jpg",
+   "categorie": "Social",
+   "score": 6
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-magazine-franceinfo-l-invite-politique-le-7-40-franceinfo-du-vendredi-",
+   "titre": "Budget 2027 : \"La réforme de l'abattement de 10 % est indispensable\", estime David Amiel à propos de la fiscalité des retraités",
+   "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-vendredi-04-decembre-2026_8291138.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-04T09:15:52.000Z",
+   "image": "https://www.franceinfo.fr/pictures/bfnsGE8SwiyDdSYAMJwT3EFpmlQ/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/04/6b12febdc5fad610899271.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-radio-le-vrai-du-faux-vrai-ou-faux-le-cout-des-niches-fiscales-a-t-il-",
+   "titre": "VRAI OU FAUX. Le coût des niches fiscales a-t-il doublé en 20 ans ?",
+   "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-le-cout-des-niches-fiscales-a-t-il-double-en-20-ans_8291006.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-04T09:08:24.000Z",
+   "image": "https://www.franceinfo.fr/pictures/_NruJoFH6k_VtrI-741XIy2giJ0/0x0:1799x1011/432x243/filters:format(jpg)/2026/12/04/6b128247cdda1271598167.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-magazine-france-2-complement-d-enquete-video-dette-de-la-france-et-si-",
    "titre": "VIDEO. Dette de la France : et si le président Macron avait trop coupé dans les impôts ?",
@@ -326,6 +436,16 @@
    "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~01~ad703689-3569-4ca9-ac85-f1fdcc635fbc.jpg/1200x900/focus-point/1536%2C914/apl-etudiant-vers-une-aide-degressive-selon-les-revenus-des-parents.jpg",
    "categorie": "Fiscalité",
    "score": 3
+  },
+  {
+   "id": "economie-gouv-fr-https-www-economie-gouv-fr-actualites-video-les-rencontres-ia-de-bercy-discours-de-roland-lescure",
+   "titre": "[Vidéo] Les Rencontres IA de Bercy : discours de Roland Lescure",
+   "url": "https://www.economie.gouv.fr/actualites/video-les-rencontres-ia-de-bercy-discours-de-roland-lescure",
+   "source": "economie.gouv.fr",
+   "officiel": true,
+   "date": "2026-12-01T17:42:10.000Z",
+   "categorie": "Numérique",
+   "score": 2
   },
   {
    "id": "economie-gouv-fr-https-www-economie-gouv-fr-actualites-direct-video-les-rencontres-ia-de-bercy-discours-de-roland-lescur",
@@ -757,126 +877,6 @@
    "image": "https://img.lemde.fr/2026/11/25/261/0/4000/2000/644/322/60/0/cf20530_ftp-1-jid2dapl52lr-ecf07c8f5d6049389f0fd1c2fa0e3b57-0-f81d89f7ed454229a623afa62c79432e.jpg",
    "categorie": "Fiscalité",
    "score": 4
-  },
-  {
-   "id": "capital-https-www-capital-fr-immobilier-lmnp-ne-pas-revenir-sur-la-reforme-aurait-ete-une-trahison-de-la-parole-de-letat",
-   "titre": "LMNP : Ne pas revenir sur la réforme aurait été «une trahison de la parole de l’Etat» pour le ministre du Logement",
-   "url": "https://www.capital.fr/immobilier/lmnp-ne-pas-revenir-sur-la-reforme-aurait-ete-une-trahison-de-la-parole-de-letat-pour-le-ministre-du-logement-1532151",
-   "source": "Capital",
-   "date": "2026-11-25T10:54:17.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~11~24~a6f1297b-938b-4d3e-8aaa-23123f45e81d.jpg/1200x900/focus-point/1609%2C572/lmnp-ne-pas-revenir-sur-la-reforme-aurait-ete-une-trahison-de-la-parole-de-l-etat-pour-le-ministre-du-logement.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-international-droits-de-douane-pekin-met-en-garde-washington-contre-de-nouvelles",
-   "titre": "Droits de douane : Pékin met en garde Washington contre de nouvelles taxes",
-   "url": "https://www.lefigaro.fr/international/droits-de-douane-pekin-met-en-garde-washington-contre-de-nouvelles-taxes-20261125",
-   "source": "Le Figaro Économie",
-   "date": "2026-11-25T10:46:20.000Z",
-   "image": "https://i.f1g.fr/media/cms/orig/2026/11/25/290a9f52892288f89b50ea5428da1c61ac599fd6a6dc44ce24760498f59b8737.JPG",
-   "categorie": "Fiscalité",
-   "score": 6
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-impots-reforme-fiscale-franceinfo-au-congres-des-maires-les-equation",
-   "titre": "franceinfo au Congrès des maires : les équations difficiles de la fiscalité locale",
-   "url": "https://www.franceinfo.fr/economie/impots/reforme-fiscale/franceinfo-au-congres-des-maires-les-equations-difficiles-de-la-fiscalite-locale_8299326.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-11-25T10:25:00.000Z",
-   "image": "https://www.franceinfo.fr/pictures/xMevhqnkmPUOjToAsXM2N4WKYHM/0x283:5432x3339/432x243/filters:format(jpg)/2026/11/25/6b06b71bd50d5887870109.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "capital-https-www-capital-fr-economie-politique-deficit-public-le-parlement-enterine-54-du-pib-cette-annee-au-lieu-des-5",
-   "titre": "Déficit public : le Parlement entérine 5,4% du PIB cette année, au lieu des 5% prévus",
-   "url": "https://www.capital.fr/economie-politique/deficit-public-le-parlement-enterine-54-du-pib-cette-annee-au-lieu-des-5-prevus-1532150",
-   "source": "Capital",
-   "date": "2026-11-24T22:18:13.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~11~24~ab3424db-3a2d-423c-a730-96abcd9c8ac4.jpg/1200x900/quality/80/deficit-public-le-parlement-enterine-5-4-du-pib-cette-annee-au-lieu-des-5-prevus.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-social-mon-mari-a-fait-un-faux-contrat-de-travail-ces-francais-prets-a-tout-pour",
-   "titre": "« Mon mari a fait un faux contrat de travail » : ces Français prêts à tout pour décrocher un logement à louer",
-   "url": "https://www.lefigaro.fr/social/mon-mari-a-fait-un-faux-contrat-de-travail-ces-francais-prets-a-tout-pour-decrocher-un-logement-a-louer-20261124",
-   "source": "Le Figaro Économie",
-   "date": "2026-11-24T19:24:23.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/11/24/d021b26749b72a94eedfebd11c22b1046586c49c49eb656edeb8f2004bb52f0c.jpg",
-   "categorie": "Social",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-sebastien-lecornu-recevra-les-presidents-des-groupes-parlemen",
-   "titre": "Sébastien Lecornu recevra les présidents des groupes parlementaires début décembre pour prolonger les discussions sur le budget 2027",
-   "url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-recevra-les-presidents-des-groupes-parlementaires-la-semaine-prochaine-pour-prolonger-les-discussions-sur-le-budget-2027_8298285.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-11-24T19:15:27.000Z",
-   "image": "https://www.franceinfo.fr/pictures/dhfCQvs76Us4CcR2FdT6jrNS6bE/0x0:6412x3606/432x243/filters:format(jpg)/2026/11/24/6b05df50b8361275285648.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-11-24-la-commission-europeenne-se-montre-indulgente-sur-la-s",
-   "titre": "La Commission européenne se montre indulgente sur la situation budgétaire française",
-   "url": "https://www.lemonde.fr/economie/article/2026/11/24/la-commission-europeenne-se-montre-indulgente-sur-la-situation-budgetaire-francaise_6814840_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-11-24T18:42:05.000Z",
-   "image": "https://img.lemde.fr/2026/11/24/57/0/4300/2150/644/322/60/0/a5183ac_upload-1-x6dhzkxht0kb-13402451.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-politique-article-2026-11-24-budget-2027-le-senat-abaisse-le-plafond-de-l-abatteme",
-   "titre": "Budget 2027 : le Sénat abaisse le plafond de l’abattement fiscal de 10 % des retraités, refusant sa suppression totale",
-   "url": "https://www.lemonde.fr/politique/article/2026/11/24/budget-2027-le-senat-abaisse-le-plafond-de-l-abattement-fiscal-de-10-des-retraites-refusant-sa-suppression-totale_6814837_823448.html",
-   "source": "Le Monde Économie",
-   "date": "2026-11-24T18:15:05.000Z",
-   "image": "https://img.lemde.fr/2026/11/03/664/0/8000/4000/644/322/60/0/fa2aa4c_upload-1-0ngovo7atcvt-jmug261103046.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-11-24-office-depot-ferme-definitivement-ses-27-magasins-et-s",
-   "titre": "Office Depot ferme définitivement ses 27 magasins et son site Internet en France, faute d’avoir trouvé un repreneur",
-   "url": "https://www.lemonde.fr/economie/article/2026/11/24/office-depot-ferme-definitivement-ses-27-magasins-et-son-site-internet-en-france-faute-d-avoir-trouve-un-repreneur_6814829_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-11-24T17:29:19.000Z",
-   "image": "https://img.lemde.fr/2026/11/24/711/0/5476/2738/644/322/60/0/b9171e0_ftp-1-h5igittvbtb7-afp-d8gx3ke.jpg",
-   "categorie": "Social",
-   "score": 6
-  },
-  {
-   "id": "capital-https-www-capital-fr-immobilier-logements-vacants-a-paris-la-taxe-quasi-doublee-2-800-euros-pour-un-30-m-vide-15",
-   "titre": "Logements vacants à Paris : la taxe quasi doublée, 2 800 euros pour un 30 m² vide",
-   "url": "https://www.capital.fr/immobilier/logements-vacants-a-paris-la-taxe-quasi-doublee-2-800-euros-pour-un-30-m-vide-1532133",
-   "source": "Capital",
-   "date": "2026-11-24T17:00:00.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~11~24~62d88108-d43d-40b1-8043-23cfab11377d.jpg/1200x900/focus-point/1293%2C1705/logements-vacants-a-paris-la-taxe-quasi-doublee-2-800-euros-pour-un-30-m-vide.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "village-de-la-justice-https-www-village-justice-com-articles-agents-quand-outil-transforme-poste-reussir-consultation-cs",
-   "titre": "Agents IA : quand l'outil transforme le poste, réussir la consultation du CSE. Par Marc Marie-Eugénie Monteil.",
-   "url": "https://www.village-justice.com/articles/agents-quand-outil-transforme-poste-reussir-consultation-cse,60191.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
-   "source": "Village de la Justice",
-   "date": "2026-11-24T15:30:00.000Z",
-   "image": "https://www.village-justice.com/articles/local/cache-gd2/f1/c705521a851f34b8926cf4c89b7e51.jpg?1792527344",
-   "categorie": "Social",
-   "score": 6
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-on-sera-des-communes-mortes-les-maires-affichent-des-rubans-n",
-   "titre": "\"On sera des communes mortes\" : les maires affichent des rubans noirs pour manifester leur colère contre les coupes budgétaires",
-   "url": "https://www.franceinfo.fr/economie/budget/on-sera-des-communes-mortes-les-maires-affichent-des-rubans-noirs-pour-manifester-leur-colere-contre-les-coupes-budgetaires_8297790.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-11-24T14:26:44.000Z",
-   "image": "https://www.franceinfo.fr/pictures/7IjKDqnHLWPa7G67TYe2SVaDd_E/26x0:1065x584/432x243/filters:format(jpg)/2026/11/24/6b05953f0f1dd753179032.png",
-   "categorie": "Fiscalité",
-   "score": 3
   }
  ],
  "ecartes": []
