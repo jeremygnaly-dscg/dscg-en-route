@@ -1,17 +1,17 @@
 {
- "majLe": "2026-12-03T13:20:59.475Z",
+ "majLe": "2026-12-04T09:10:18.683Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
    "url": "https://www.economie.gouv.fr/rss/toutesactualites",
    "ok": true,
-   "articles": 2
+   "articles": 0
   },
   {
    "nom": "Entreprendre Service-Public",
    "url": "https://www.service-public.fr/abonnements/rss/actu-actu-pro.rss",
    "ok": true,
-   "articles": 1
+   "articles": 2
   },
   {
    "nom": "Compta Online",
@@ -22,7 +22,7 @@
    "nom": "Village de la Justice",
    "url": "https://www.village-justice.com/articles/spip.php?page=backend",
    "ok": true,
-   "articles": 1
+   "articles": 0
   },
   {
    "nom": "Le Monde du Droit",
@@ -38,13 +38,13 @@
    "nom": "CNIL",
    "url": "https://www.cnil.fr/fr/rss.xml",
    "ok": true,
-   "articles": 4
+   "articles": 7
   },
   {
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 1
+   "articles": 0
   },
   {
    "nom": "Le Figaro Économie",
@@ -56,13 +56,13 @@
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 2
+   "articles": 7
   },
   {
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 2
+   "articles": 0
   }
  ],
  "images": {
@@ -77,6 +77,86 @@
  },
  "items": [
   {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-magazine-france-2-complement-d-enquete-video-dette-de-la-france-et-si-",
+   "titre": "VIDEO. Dette de la France : et si le président Macron avait trop coupé dans les impôts ?",
+   "url": "https://www.franceinfo.fr/replay-magazine/france-2/complement-d-enquete/video-dette-de-la-france-et-si-le-president-macron-avait-trop-coupe-dans-les-impots_8311770.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-04T07:53:22.000Z",
+   "image": "https://www.franceinfo.fr/pictures/5lmETmjEkEWWaLnCxbZmdvTHrro/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11add2cb875520951012.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-impots-des-milliers-d-ultra-riches-francais-echappent-ils-a-l-impot-",
+   "titre": "Des milliers d'ultra-riches français échappent-ils à l'impôt sur le revenu ?",
+   "url": "https://www.franceinfo.fr/economie/impots/des-milliers-d-ultra-riches-francais-echappent-ils-a-l-impot-sur-le-revenu_8313870.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-04T07:45:24.000Z",
+   "image": "https://www.franceinfo.fr/pictures/SuWZwqNxkEXdEb8gUDgbt24jphY/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/04/6b126f649bac2146257383.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-le-departement-de-la-marne-s-apprete-a-voter-la-cessation-d-activite",
+   "titre": "Le Département de la Marne s'apprête à voter la cessation d'activité du site de l'aéroport de Paris-Vatry",
+   "url": "https://www.franceinfo.fr/economie/le-departement-de-la-marne-s-apprete-a-voter-la-cessation-d-activite-du-site-de-l-aeroport-de-paris-vatry_8313843.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-04T07:31:12.000Z",
+   "image": "https://www.franceinfo.fr/pictures/WqK4Q1MCVsYcPkxVKUUncO88KMU/0x449:4300x2868/432x243/filters:format(jpg)/2026/12/04/6b126bfcae5fd300465834.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-impots-jusqu-a-cinq-milliards-d-euros-et-non-imposables-ou-presque-d",
+   "titre": "Jusqu'à cinq milliards d'euros et non imposables, ou presque : de grandes fortunes françaises qui ont échappé à l'impôt en 2017 listées dans un document de Bercy",
+   "url": "https://www.franceinfo.fr/economie/impots/jusqu-a-cinq-milliards-d-euros-et-non-imposables-ou-presque-de-grandes-fortunes-francaises-qui-ont-echappe-a-l-impot-en-2017-listees-dans-un-document-de-bercy_8313333.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-03T21:21:31.000Z",
+   "image": "https://www.franceinfo.fr/pictures/fle2hs6JpssZo1vhrigV-8zEyh4/63x0:1012x534/432x243/filters:format(jpg)/2026/12/03/6b11dd4784309525900705.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-vrai-ou-fake-les-entreprises-francaises-sont-elles-les-plus-taxees-au-monde-c",
+   "titre": "Les entreprises françaises sont-elles les plus taxées au monde, comme l'affirme le président du Medef ?",
+   "url": "https://www.franceinfo.fr/vrai-ou-fake/les-entreprises-francaises-sont-elles-les-plus-taxees-au-monde-comme-l-affirme-le-president-du-medef_8313231.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-03T19:22:58.000Z",
+   "image": "https://www.franceinfo.fr/pictures/9KkLHZ5oW8S9Ac9ihfshgLaZ9fo/227x0:1439x682/432x243/filters:format(jpg)/2026/12/03/6b11b8561ac21866857304.png",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-presidentielle-2027-ce-que-proposent-les-entrepreneurs-de-croissance",
+   "titre": "Présidentielle 2027 : ce que proposent les entrepreneurs de CroissancePlus pour « libérer » l’économie",
+   "url": "https://www.lefigaro.fr/conjoncture/presidentielle-2027-ce-que-proposent-les-entrepreneurs-de-croissanceplus-pour-liberer-l-economie-20261203",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-03T18:15:18.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/03/cd4ca96833a1bc486e186a0cb12b20b7f6f6eb104a717d2f6681ac15d43f118f.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-monde-usa-le-milliardaire-qui-voulait-payer-plus-d-impots-8312769-html-xtor-r",
+   "titre": "Le milliardaire qui voulait payer plus d'impôts",
+   "url": "https://www.franceinfo.fr/monde/usa/le-milliardaire-qui-voulait-payer-plus-d-impots_8312769.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-03T16:00:02.000Z",
+   "image": "https://www.franceinfo.fr/pictures/5af64okhisLk1r8X7eV8XJJEF1k/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/03/6b1170319c169808014550.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-immobilier-est-ce-que-j-ai-bien-lu-en-baie-de-somme-les-proprietaire",
+   "titre": "\"Est-ce que j'ai bien lu ?\" : en baie de Somme, les propriétaires abasourdis par la hausse des impôts locaux",
+   "url": "https://www.franceinfo.fr/economie/immobilier/est-ce-que-j-ai-bien-lu-en-baie-de-somme-les-proprietaires-abasourdis-par-la-hausse-des-impots-locaux_8312823.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-03T14:56:31.000Z",
+   "image": "https://www.franceinfo.fr/pictures/zV1MUWCUT5tLZOecdYWr591JqGc/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11812dc5a26927943600.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
    "id": "village-de-la-justice-https-www-village-justice-com-articles-devoir-conseil-expert-comptable-matiere-sociale-arrete-miss",
    "titre": "Devoir de conseil de l'expert-comptable en matière sociale : où s'arrête la mission de paie ? Par Sabrina Henocque Chiche, Avocate.",
    "url": "https://www.village-justice.com/articles/devoir-conseil-expert-comptable-matiere-sociale-arrete-mission-paie,60374.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
@@ -85,6 +165,16 @@
    "image": "https://www.village-justice.com/articles/local/cache-gd2/78/cb5a575ff42d184f2f7cf909d07d08.jpg?1791993210",
    "categorie": "Profession",
    "score": 12
+  },
+  {
+   "id": "cnil-https-www-cnil-fr-fr-air2026",
+   "titre": "[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes",
+   "url": "https://www.cnil.fr/fr/air2026",
+   "source": "CNIL",
+   "officiel": true,
+   "date": "2026-12-03T12:00:00.000Z",
+   "categorie": "Finance",
+   "score": 4
   },
   {
    "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-impots-document-francetv-comment-certains-des-plus-hauts-patrimoines",
@@ -123,6 +213,17 @@
    "source": "economie.gouv.fr",
    "officiel": true,
    "date": "2026-12-03T09:24:36.000Z",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "entreprendre-service-public-https-entreprendre-service-public-gouv-fr-actualites-a19171-xtor-rss-112",
+   "titre": "Suppression du régime simplifié de TVA au 1er janvier 2027",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A19171?xtor=RSS-112",
+   "source": "Entreprendre Service-Public",
+   "officiel": true,
+   "date": "2026-12-02T23:00:00.000Z",
+   "image": "https://www.service-public.gouv.fr/webapp/images/actu/extralarge/Compte_Bancaire_Calcul.jpg",
    "categorie": "Fiscalité",
    "score": 3
   },
@@ -774,106 +875,6 @@
    "source": "franceinfo Économie",
    "date": "2026-11-24T14:26:44.000Z",
    "image": "https://www.franceinfo.fr/pictures/7IjKDqnHLWPa7G67TYe2SVaDd_E/26x0:1065x584/432x243/filters:format(jpg)/2026/11/24/6b05953f0f1dd753179032.png",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-budget-2027-le-senat-approuve-un-allegement-de-fiscalite-des-dons-d-",
-   "titre": "Budget 2027 : le Sénat approuve un allègement de fiscalité des dons d’argent entre générations",
-   "url": "https://www.lefigaro.fr/conjoncture/budget-2027-le-senat-approuve-un-allegement-de-fiscalite-des-dons-d-argent-entre-generations-20261124",
-   "source": "Le Figaro Économie",
-   "date": "2026-11-24T14:10:24.000Z",
-   "image": "https://i.f1g.fr/media/cms/orig/2026/11/24/6aa4bdd2cb53e7685d136cfbdf3859e05493ee7150f3e8c6c11f6ac97b505104.JPG",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "cnil-https-www-cnil-fr-fr-acteurs-secteur-livraison-responsabilites",
-   "titre": "Acteurs du secteur de la livraison : comment définir les responsabilités au regard du RGPD ?",
-   "url": "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites",
-   "source": "CNIL",
-   "officiel": true,
-   "date": "2026-11-24T12:00:00.000Z",
-   "categorie": "Numérique",
-   "score": 2
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-magazine-franceinfo-l-invite-politique-budget-2027-tout-le-monde-fait-",
-   "titre": "Budget 2027 : \"Tout le monde fait des efforts. Il n'y a pas un ciblage des retraités\", assure Serge Papin, ministre du Commerce et du Pouvoir d'achat",
-   "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/budget-2027-tout-le-monde-fait-des-efforts-il-n-y-a-pas-un-ciblage-des-retraites-assure-serge-papin-ministre-du-commerce-et-du-pouvoir-d-achat_8291498.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-11-24T10:37:21.000Z",
-   "image": "https://www.franceinfo.fr/pictures/V3S8weFrdTjuo790-uBlTmM6GfM/29x0:1153x632/432x243/filters:format(jpg)/2026/11/24/6b0568c2d08d1425276262.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "economie-gouv-fr-https-www-economie-gouv-fr-actualites-bercyinnov-2026-nantes-onze-innovations-qui-transforment-les-serv",
-   "titre": "BercyINNOV 2026 : à Nantes, onze innovations qui transforment les services publics",
-   "url": "https://www.economie.gouv.fr/actualites/bercyinnov-2026-nantes-onze-innovations-qui-transforment-les-services-publics",
-   "source": "economie.gouv.fr",
-   "officiel": true,
-   "date": "2026-11-24T09:36:45.000Z",
-   "categorie": "Numérique",
-   "score": 2
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-politique-parlement-francais-senat-le-gouvernement-essuie-un-revers-inattendu",
-   "titre": "Le gouvernement essuie un revers inattendu au Sénat sur la défiscalisation des heures supplémentaires et demande une seconde délibération",
-   "url": "https://www.franceinfo.fr/politique/parlement-francais/senat/le-gouvernement-essuie-un-revers-inattendu-au-senat-sur-la-defiscalisation-des-heures-supplementaires-et-demande-une-seconde-deliberation_8296815.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-11-23T22:04:17.000Z",
-   "image": "https://www.franceinfo.fr/pictures/NzrJNIpSv0cM9rcqr_l6LFpissA/0x32:1024x608/432x243/filters:format(jpg)/2026/11/23/6b04b714be743957952785.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-elections-retraites-droits-de-succession-niches-fiscales-dominique-de-villepi",
-   "titre": "Retraites, droits de succession, niches fiscales... Dominique de Villepin présente les premières mesures de son programme pour la présidentielle",
-   "url": "https://www.franceinfo.fr/elections/retraites-droits-de-succession-niches-fiscales-dominique-de-villepin-presente-les-premieres-mesures-de-son-programme-pour-la-presidentielle_8296785.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-11-23T21:41:27.000Z",
-   "image": "https://www.franceinfo.fr/pictures/DY2xAOWONGssIfo-ZRR53aC2DbA/0x0:1024x576/432x243/filters:format(jpg)/2026/11/23/6b04b359b09bd459194332.jpg",
-   "categorie": "Fiscalité",
-   "score": 6
-  },
-  {
-   "id": "village-de-la-justice-https-www-village-justice-com-articles-litige-fiscal-ile-reunion-saisir-tribunal-administratif-reu",
-   "titre": "Litige fiscal à l'Île de La Réunion : saisir le Tribunal administratif de La Réunion. Par Antoine Malgoyre, Avocat.",
-   "url": "https://www.village-justice.com/articles/litige-fiscal-ile-reunion-saisir-tribunal-administratif-reunion,60033.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
-   "source": "Village de la Justice",
-   "date": "2026-11-23T18:45:00.000Z",
-   "image": "https://www.village-justice.com/articles/local/cache-gd2/ee/f8a843f24290d988a3dde4a5f7f151.jpg?1794921312",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-11-23-60-millions-de-consommateurs-l-offre-de-reprise-par-xa",
-   "titre": "« 60 millions de consommateurs » : l’offre de reprise par Xavier Niel validée par l’Etat",
-   "url": "https://www.lemonde.fr/economie/article/2026/11/23/60-millions-de-consommateurs-l-offre-de-reprise-par-xavier-niel-validee-par-l-etat_6814438_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-11-23T18:13:02.000Z",
-   "image": "https://img.lemde.fr/2026/11/23/324/0/3885/1942/644/322/60/0/41f3628_ftp-1-5qlhqorkyr1f-afp-d8dz8ke.jpg",
-   "categorie": "Social",
-   "score": 4
-  },
-  {
-   "id": "village-de-la-justice-https-www-village-justice-com-articles-travail-dissimule-bulletin-paie-juge-jour-aurait-etre-remis",
-   "titre": "Travail dissimulé : le bulletin de paie se juge le jour où il aurait dû être remis, l'intention reste à prouver. Par Jean-Bernard Dutrieux, Conseiller prud'homme.",
-   "url": "https://www.village-justice.com/articles/travail-dissimule-bulletin-paie-juge-jour-aurait-etre-remis-intention-reste,60189.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
-   "source": "Village de la Justice",
-   "date": "2026-11-23T18:00:00.000Z",
-   "image": "https://www.village-justice.com/articles/local/cache-gd2/60/fd269d2e5f58e21e8c0cd9f232f3eb.jpg?1795453203",
-   "categorie": "Social",
-   "score": 3
-  },
-  {
-   "id": "economie-gouv-fr-https-www-economie-gouv-fr-particuliers-impots-et-fiscalite-gerer-mon-impot-sur-le-revenu-comment-fonct",
-   "titre": "Comment fonctionne la solidarité fiscale dans le couple ?",
-   "url": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/gerer-mon-impot-sur-le-revenu/comment-fonctionne-la-solidarite-fiscale-dans-le-couple",
-   "source": "economie.gouv.fr",
-   "officiel": true,
-   "date": "2026-11-23T16:30:34.000Z",
    "categorie": "Fiscalité",
    "score": 3
   }
