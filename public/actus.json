@@ -1,11 +1,11 @@
 {
- "majLe": "2026-12-04T19:42:54.880Z",
+ "majLe": "2026-12-05T14:20:04.532Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
    "url": "https://www.economie.gouv.fr/rss/toutesactualites",
    "ok": true,
-   "articles": 2
+   "articles": 0
   },
   {
    "nom": "Entreprendre Service-Public",
@@ -38,31 +38,31 @@
    "nom": "CNIL",
    "url": "https://www.cnil.fr/fr/rss.xml",
    "ok": true,
-   "articles": 6
+   "articles": 5
   },
   {
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 2
+   "articles": 0
   },
   {
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 1
+   "articles": 0
   },
   {
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 4
+   "articles": 0
   },
   {
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 2
+   "articles": 1
   }
  ],
  "images": {
@@ -76,6 +76,16 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "capital-https-www-capital-fr-economie-politique-csg-tva-fonctionnaires-les-34-propositions-des-patrons-de-croissanceplus",
+   "titre": "CSG, TVA, fonctionnaires : les 34 propositions des patrons de CroissancePlus pour 2027",
+   "url": "https://www.capital.fr/economie-politique/csg-tva-fonctionnaires-les-34-propositions-des-patrons-de-croissanceplus-pour-2027-1532431",
+   "source": "Capital",
+   "date": "2026-12-05T11:00:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~04~f40b7283-6291-4b0c-9259-bb6d11f9149f.jpg/1200x900/focus-point/1261%2C625/csg-tva-fonctionnaires-les-34-propositions-des-patrons-de-croissanceplus-pour-2027.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
   {
    "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-on-s-est-tire-une-balle-dans-le-pied-comment-la-taxe-sur-les-petits-",
    "titre": "«On s’est tiré une balle dans le pied» : l’aéroport de Vatry, victime collatérale de la taxe sur les petits colis",
@@ -865,16 +875,6 @@
    "source": "Le Monde Économie",
    "date": "2026-11-25T14:04:49.000Z",
    "image": "https://img.lemde.fr/2026/11/24/685/0/8225/4112/644/322/60/0/3dac54a_ftp-1-5hapjx1d3y1y-f6c999cf0f7b4c7daded4d5d29e15f89-0-b1859d1fb08648d3bcf4638b6964951a.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-international-article-2026-11-25-l-administration-trump-annonce-de-nouveaux-droits",
-   "titre": "L’administration Trump annonce de nouveaux droits de douane contre ses principaux partenaires commerciaux, dont l’Union européenne, la Chine et le Mexique",
-   "url": "https://www.lemonde.fr/international/article/2026/11/25/l-administration-trump-annonce-de-nouveaux-droits-de-douane-contre-ses-principaux-partenaires-commerciaux-dont-l-ue-la-chine-et-le-mexique_6815099_3210.html",
-   "source": "Le Monde Économie",
-   "date": "2026-11-25T13:30:49.000Z",
-   "image": "https://img.lemde.fr/2026/11/25/261/0/4000/2000/644/322/60/0/cf20530_ftp-1-jid2dapl52lr-ecf07c8f5d6049389f0fd1c2fa0e3b57-0-f81d89f7ed454229a623afa62c79432e.jpg",
    "categorie": "Fiscalité",
    "score": 4
   }
