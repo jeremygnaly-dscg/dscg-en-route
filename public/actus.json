@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-05T23:14:48.386Z",
+ "majLe": "2026-12-06T14:23:18.423Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -44,7 +44,7 @@
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Le Figaro Économie",
@@ -62,7 +62,7 @@
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 0
+   "articles": 2
   }
  ],
  "images": {
@@ -76,6 +76,36 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-idees-article-2026-12-06-plutot-que-de-pourchasser-les-oligarques-nous-devons-nous",
+   "titre": "« Plutôt que de pourchasser les oligarques, nous devons nous demander comment ces fortunes colossales se constituent, puis modifier les règles qui les permettent »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/06/plutot-que-de-pourchasser-les-oligarques-nous-devons-nous-demander-comment-ces-fortunes-colossales-se-constituent-puis-modifier-les-regles-qui-les-permettent_6818814_3232.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-06T13:00:04.000Z",
+   "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/373b59e_upload-1-poskrjrwnpsg-frame-819.jpg",
+   "categorie": "Fiscalité",
+   "score": 5
+  },
+  {
+   "id": "capital-https-www-capital-fr-votre-argent-avance-de-credit-d-impot-en-janvier-le-piege-a-eviter-avant-le-10-decembre-la-",
+   "titre": "Avance de crédit d'impôt en janvier : le piège à éviter avant le 10 décembre. La chronique de Jean-Jacques Manceau",
+   "url": "https://www.capital.fr/votre-argent/avance-de-credit-d-impot-en-janvier-le-piege-a-eviter-avant-le-10-decembre-la-chronique-de-jean-jacques-manceau-1532411",
+   "source": "Capital",
+   "date": "2026-12-06T08:00:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~04~35e7ef48-ad56-4518-89b6-4fc07a0626f1.jpg/1200x900/focus-point/1379%2C666/avance-de-credit-d-impot-en-janvier-le-piege-a-eviter-avant-le-10-decembre-la-chronique-de-jean-jacques-manceau.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "capital-https-www-capital-fr-conso-colis-non-recu-ou-en-retard-les-recours-pour-etre-rembourse-1532398",
+   "titre": "Colis non reçu ou en retard : les recours pour être remboursé",
+   "url": "https://www.capital.fr/conso/colis-non-recu-ou-en-retard-les-recours-pour-etre-rembourse-1532398",
+   "source": "Capital",
+   "date": "2026-12-06T07:00:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~03~ecb72c9a-3258-46b4-b5d9-ac4359079a87.jpg/1200x900/focus-point/1302%2C941/colis-non-recu-ou-en-retard-les-recours-pour-etre-rembourse.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "capital-https-www-capital-fr-economie-politique-csg-tva-fonctionnaires-les-34-propositions-des-patrons-de-croissanceplus",
    "titre": "CSG, TVA, fonctionnaires : les 34 propositions des patrons de CroissancePlus pour 2027",
@@ -847,36 +877,6 @@
    "image": "https://www.village-justice.com/articles/local/cache-gd2/1c/a9cecb8c4ae973743c0e3bb299c7c2.jpg?1794418205",
    "categorie": "Fiscalité",
    "score": 5
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-sebastien-lecornu-n-a-pas-de-volonte-de-passage-en-force-et-a",
-   "titre": "Sébastien Lecornu n'a pas de \"volonté de passage en force\" et appelle au \"compromis\" pour faire adopter le budget 2027",
-   "url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-n-a-pas-de-volonte-de-passage-en-force-et-appelle-au-compromis-pour-faire-adopter-le-budget-2027_8299881.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-11-25T15:23:32.000Z",
-   "image": "https://www.franceinfo.fr/pictures/BUt6P4eCmxbrgVGqTt77EQNpWhs/0x241:4121x2560/432x243/filters:format(jpg)/2026/11/25/6b06fcf2154c8315584596.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-union-europeenne-chine-mexique-washington-annonce-de-nouveaux-droits",
-   "titre": "UE, Chine, Mexique… L’administration Trump annonce de nouveaux droits de douane, Bruxelles «conteste fermement» leur bien-fondé",
-   "url": "https://www.lefigaro.fr/conjoncture/union-europeenne-chine-mexique-washington-annonce-de-nouveaux-droits-de-douane-contre-ses-principaux-partenaires-commerciaux-20261125",
-   "source": "Le Figaro Économie",
-   "date": "2026-11-25T15:18:24.000Z",
-   "image": "https://i.f1g.fr/media/cms/orig/2026/11/25/1078d085acfe908b5537b150e5db0a2e165a6e2fd75f593062a2e5045e5af5ed.JPG",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-11-25-donald-trump-persiste-avec-une-nouvelle-salve-de-droit",
-   "titre": "Donald Trump persiste avec une nouvelle salve de droits de douane, notamment contre l’UE et la Chine, malgré la claque électorale",
-   "url": "https://www.lemonde.fr/economie/article/2026/11/25/donald-trump-persiste-avec-une-nouvelle-salve-de-droits-de-douane-malgre-la-claque-electorale_6815108_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-11-25T14:04:49.000Z",
-   "image": "https://img.lemde.fr/2026/11/24/685/0/8225/4112/644/322/60/0/3dac54a_ftp-1-5hapjx1d3y1y-f6c999cf0f7b4c7daded4d5d29e15f89-0-b1859d1fb08648d3bcf4638b6964951a.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
   }
  ],
  "ecartes": []
