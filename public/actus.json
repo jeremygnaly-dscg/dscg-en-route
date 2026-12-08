@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-08T05:41:16.707Z",
+ "majLe": "2026-12-08T22:22:56.116Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -44,25 +44,25 @@
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 3
+   "articles": 1
   },
   {
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 1
+   "articles": 2
   },
   {
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 2
+   "articles": 0
   },
   {
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 1
+   "articles": 0
   }
  ],
  "images": {
@@ -76,6 +76,46 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-abattement-des-retraites-rabote-662-000-nouveaux-foyers-s-acquittera",
+   "titre": "Abattement des retraités raboté : 662.000 nouveaux foyers s’acquitteraient de l’impôt sur le revenu",
+   "url": "https://www.lefigaro.fr/conjoncture/abattement-des-retraites-rabote-662-000-nouveaux-foyers-s-acquitteraient-de-l-impot-sur-le-revenu-20261208",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-08T19:56:53.000Z",
+   "image": "https://i.f1g.fr/media/cms/2935x1651_crop/2026/12/08/c19ebce31b70e139100085107e6874f32a98ae2d2536feb44342b4f7a086a2a1.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-budget-de-la-secu-2027-avec-le-recours-au-49-3-que-devrait-prevoir-l",
+   "titre": "Budget de la Sécu 2027 : avec le recours au 49.3, que devrait prévoir la copie finale du gouvernement pour les retraités ?",
+   "url": "https://www.lefigaro.fr/conjoncture/budget-de-la-secu-2027-avec-le-recours-au-49-3-que-devrait-prevoir-la-copie-finale-du-gouvernement-pour-les-retraites-20261208",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-08T17:13:58.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/08/3378b5758e48fae5a5ea0e69df0f1b21c56002da7228c1fce196c5d9a4977fce.jpg",
+   "categorie": "Fiscalité",
+   "score": 5
+  },
+  {
+   "id": "cnil-https-www-cnil-fr-fr-paname",
+   "titre": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+   "url": "https://www.cnil.fr/fr/paname",
+   "source": "CNIL",
+   "officiel": true,
+   "date": "2026-12-08T12:00:00.000Z",
+   "categorie": "Numérique",
+   "score": 2
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-idees-article-2026-12-08-l-amerique-fait-le-deuil-de-warren-buffett-comme-la-franc",
+   "titre": "« L’Amérique fait le deuil de Warren Buffett comme la France célébrerait le père Grandet, le personnage de Balzac »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/08/l-amerique-fait-le-deuil-de-warren-buffett-comme-la-france-celebrerait-le-pere-grandet-le-personnage-de-balzac_6819443_3232.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-08T09:00:14.000Z",
+   "image": "https://img.lemde.fr/2026/12/02/921/0/5526/2763/644/322/60/0/093147c_ftp-1-o3dgwznxd41j-afp-d9av8lh.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "le-monde-conomie-https-www-lemonde-fr-vie-au-travail-article-2026-12-08-l-ancrage-des-multinationales-est-devenu-un-enje",
    "titre": "« L’ancrage des multinationales est devenu un enjeu géopolitique »",
@@ -834,46 +874,6 @@
    "source": "Capital",
    "date": "2026-11-26T20:00:00.000Z",
    "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~11~26~30bdaf9b-100d-4c76-971b-92ffeaf747e8.jpg/1200x900/focus-point/1262%2C1214/congres-des-maires-taxe-d-habitation-regle-d-or-ce-que-sebastien-lecornu-a-repondu-aux-elus.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "village-de-la-justice-https-www-village-justice-com-articles-resiliation-resolution-amiable-une-vente-immobiliere-fiscal",
-   "titre": "Résiliation ou résolution amiable d'une vente immobilière et fiscalité. Par Jonathan Durand, Avocat.",
-   "url": "https://www.village-justice.com/articles/resiliation-resolution-amiable-une-vente-immobiliere-fiscalite,60303.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
-   "source": "Village de la Justice",
-   "date": "2026-11-26T19:30:00.000Z",
-   "image": "https://www.village-justice.com/articles/local/cache-gd2/9a/e5e96668d9c31b06db72811daa8d96.jpg?1795717804",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-elections-presidentielles-operation-conviction-a-reims-marine-le-pen-propose-de-",
-   "titre": "« Opération conviction » : à Reims, Marine Le Pen propose de baisser l’impôt sur les sociétés pour les petites entreprises",
-   "url": "https://www.lefigaro.fr/elections/presidentielles/operation-conviction-a-reims-marine-le-pen-propose-de-baisser-l-impot-sur-les-societes-pour-les-petites-entreprises-20261126",
-   "source": "Le Figaro Économie",
-   "date": "2026-11-26T18:46:46.000Z",
-   "image": "https://i.f1g.fr/media/cms/1600x1066_crop/2026/11/26/6a83e03d9c8302fb459e98a36f2fd2dccc68fa794ae37ab68539d6ef1e2fe41a.jpg",
-   "categorie": "Fiscalité",
-   "score": 5
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-politique-article-2026-11-26-presidentielle-2027-marine-le-pen-courtise-les-pme-av",
-   "titre": "Présidentielle 2027 : Marine Le Pen courtise les PME avec un nouveau projet de réforme fiscale",
-   "url": "https://www.lemonde.fr/politique/article/2026/11/26/presidentielle-2027-marine-le-pen-courtise-les-pme-avec-un-nouveau-projet-de-reforme-fiscale_6815572_823448.html",
-   "source": "Le Monde Économie",
-   "date": "2026-11-26T17:00:09.000Z",
-   "image": "https://img.lemde.fr/2026/11/18/975/0/6500/3250/644/322/60/0/d13a534_upload-1-nvuaxywt7igo-kzihnioglu-paris-bardella-lepen-17112026-48.jpg",
-   "categorie": "Fiscalité",
-   "score": 5
-  },
-  {
-   "id": "capital-https-www-capital-fr-immobilier-loc-avantages-denormandie-ce-que-le-senat-a-vote-pour-les-bailleurs-1532193",
-   "titre": "Loc'Avantages, Denormandie : ce que le Sénat a voté pour les bailleurs",
-   "url": "https://www.capital.fr/immobilier/loc-avantages-denormandie-ce-que-le-senat-a-vote-pour-les-bailleurs-1532193",
-   "source": "Capital",
-   "date": "2026-11-26T13:31:46.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~11~26~ec06a64c-4789-495e-84d6-47752001e97c.jpg/1200x900/focus-point/1194%2C1455/loc-avantages-denormandie-ce-que-le-senat-a-vote-pour-les-bailleurs.jpg",
    "categorie": "Fiscalité",
    "score": 3
   }
