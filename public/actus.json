@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-07T16:57:38.752Z",
+ "majLe": "2026-12-08T05:41:16.707Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -11,7 +11,7 @@
    "nom": "Entreprendre Service-Public",
    "url": "https://www.service-public.fr/abonnements/rss/actu-actu-pro.rss",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Compta Online",
@@ -44,13 +44,13 @@
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 2
+   "articles": 3
   },
   {
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "franceinfo Économie",
@@ -76,6 +76,76 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-vie-au-travail-article-2026-12-08-l-ancrage-des-multinationales-est-devenu-un-enje",
+   "titre": "« L’ancrage des multinationales est devenu un enjeu géopolitique »",
+   "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/08/l-ancrage-des-multinationales-est-devenu-un-enjeu-geopolitique_6819397_6768900.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-08T05:00:38.000Z",
+   "image": "https://img.lemde.fr/2023/04/17/500/0/3000/1500/644/322/60/0/86f462e_1681719505156-argent-01.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-argent-article-2026-12-08-investir-en-bourse-pourquoi-le-plan-d-epargne-en-actions",
+   "titre": "Investir en Bourse : pourquoi le plan d’épargne en actions attire de plus en plus de Français",
+   "url": "https://www.lemonde.fr/argent/article/2026/12/08/investir-en-bourse-pourquoi-le-plan-d-epargne-en-actions-attire-de-plus-en-plus-de-francais_6819390_1657007.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-08T05:00:06.000Z",
+   "image": "https://img.lemde.fr/2026/12/03/397/0/2634/1317/644/322/60/0/d32d97f_upload-1-dj0mrornaqmj-monde-stocksavingsplan-final2.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-politique-budget-2027-nous-sommes-conscients-du-risque-que-ferait-courir-la-c",
+   "titre": "Budget 2027 : \"Nous sommes conscients du risque que ferait courir la chute d'un gouvernement à quelques semaines du premier tour de l'élection présidentielle\", assure Jordan Bardella",
+   "url": "https://www.franceinfo.fr/politique/budget-2027-nous-sommes-conscients-du-risque-que-ferait-courir-la-chute-d-un-gouvernement-a-quelques-semaines-du-premier-tour-de-l-election-presidentielle-assure-jordan-bardella_8318937.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-07T21:27:36.000Z",
+   "image": "https://www.franceinfo.fr/pictures/jUPjDrY0bCxVzGZIpL6AwauEfeI/0x0:1081x608/432x243/filters:format(jpg)/2026/12/07/6b172486d7901404546173.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-la-redistribution-a-evite-a-4-millions-de-personnes-de-vivre-dans-la",
+   "titre": "La redistribution des richesses par les aides sociales et la fiscalité a évité à 4 millions de personnes d'être sous le seuil de pauvreté en 2024",
+   "url": "https://www.franceinfo.fr/economie/la-redistribution-a-evite-a-4-millions-de-personnes-de-vivre-dans-la-pauvrete-en-2024-en-france-hexagonale_8318736.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-07T19:27:05.000Z",
+   "image": "https://www.franceinfo.fr/pictures/8uof2qfCWTWbJj1OtyOX2o2DsoU/0x590:3421x2515/432x243/filters:format(jpg)/2026/12/07/6b16edcf01af3722889134.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-budget-le-gouvernement-aurait-tranche-en-faveur-d-une-reindexation-t",
+   "titre": "Budget : le gouvernement aurait tranché en faveur d’une réindexation totale des pensions de retraite",
+   "url": "https://www.lefigaro.fr/conjoncture/budget-le-gouvernement-aurait-tranche-en-faveur-d-une-reindexation-totale-des-pensions-de-retraite-20261207",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-07T19:08:00.000Z",
+   "image": "https://i.f1g.fr/media/cms/orig/2026/12/07/ffc43f439f660c29caa1a79279725dc43486fbb6e616216d17b62041bae833b0.JPG",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-societe-article-2026-12-07-pauvrete-en-france-la-redistribution-a-permis-de-proteg",
+   "titre": "Pauvreté en France : la redistribution a permis de protéger 4,1 millions de personnes en 2024, selon la Drees",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/07/pauvrete-en-france-la-redistribution-a-permis-de-proteger-4-1-millions-de-personnes-en-2024-selon-la-drees_6819159_3224.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-07T18:03:49.000Z",
+   "image": "https://img.lemde.fr/2026/12/03/625/0/7490/3745/644/322/60/0/de832f4_ftp-1-9eachwjiddj4-afp-d9cv87w.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "capital-https-www-capital-fr-economie-politique-budget-2027-sebastien-lecornu-ajoute-700-millions-d-euros-pour-les-lycee",
+   "titre": "Budget 2027 : Sébastien Lecornu ajoute 700 millions d'euros pour les lycéens et les étudiants",
+   "url": "https://www.capital.fr/economie-politique/budget-2027-sebastien-lecornu-ajoute-700-millions-d-euros-pour-les-lyceens-et-les-etudiants-1532483",
+   "source": "Capital",
+   "date": "2026-12-07T17:30:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~07~fd2622e7-ef26-461a-89d0-e4233ca0317f.jpg/1200x900/focus-point/504%2C324/budget-2027-sebastien-lecornu-ajoute-700-millions-d-euros-pour-les-lyceens-et-les-etudiants.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "franceinfo-conomie-https-www-franceinfo-fr-politique-gouvernement-de-sebastien-lecornu-budget-2027-si-personne-au-parlem",
    "titre": "Interrogé sur un possible recours au 49.3 sur le budget 2027, Sébastien Lecornu affirme qu'il \"prendra\" sa responsabilité \"si personne au Parlement\" ne le fait",
@@ -806,76 +876,6 @@
    "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~11~26~ec06a64c-4789-495e-84d6-47752001e97c.jpg/1200x900/focus-point/1194%2C1455/loc-avantages-denormandie-ce-que-le-senat-a-vote-pour-les-bailleurs.jpg",
    "categorie": "Fiscalité",
    "score": 3
-  },
-  {
-   "id": "economie-gouv-fr-https-www-economie-gouv-fr-particuliers-mes-droits-conso-bien-consommer-affichage-des-prix-ce-que-vous-",
-   "titre": "Affichage des prix : ce que vous devez savoir",
-   "url": "https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/affichage-des-prix-ce-que-vous-devez-savoir",
-   "source": "economie.gouv.fr",
-   "officiel": true,
-   "date": "2026-11-26T10:56:44.000Z",
-   "categorie": "Finance",
-   "score": 2
-  },
-  {
-   "id": "economie-gouv-fr-https-www-economie-gouv-fr-particuliers-impots-et-fiscalite-gerer-mes-autres-impots-et-taxes-tout-savoi",
-   "titre": "Tout savoir sur le dispositif des aviseurs fiscaux",
-   "url": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/gerer-mes-autres-impots-et-taxes/tout-savoir-sur-le-dispositif-des-aviseurs-fiscaux",
-   "source": "economie.gouv.fr",
-   "officiel": true,
-   "date": "2026-11-26T10:01:56.000Z",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-radio-le-brief-eco-la-france-quatrieme-en-europe-en-matiere-de-depense",
-   "titre": "La France, quatrième en Europe en matière de dépenses de santé",
-   "url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/la-france-quatrieme-en-europe-en-matiere-de-depenses-de-sante_8278487.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-11-26T06:24:11.000Z",
-   "image": "https://www.franceinfo.fr/pictures/NAED44_UHvf69DAbgbspVQc2EII/0x312:2944x1968/432x243/filters:format(jpg)/2026/11/26/6b07cfef32f3b683642049.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-11-26-les-millionnaires-patriotes-ces-riches-qui-veulent-pay",
-   "titre": "Les Millionnaires patriotes, ces riches qui veulent payer des impôts, se lancent en France",
-   "url": "https://www.lemonde.fr/economie/article/2026/11/26/les-millionnaires-patriotes-ces-riches-qui-veulent-payer-des-impots-se-lancent-en-france_6815481_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-11-26T05:55:01.000Z",
-   "image": "https://img.lemde.fr/2026/11/25/602/0/5259/2629/644/322/60/0/2296c21_upload-1-zglbvlesfmol-mgl6133.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-argent-article-2026-11-26-quand-le-garant-de-l-agence-de-voyages-en-faillite-refus",
-   "titre": "Quand le garant de l’agence de voyages en faillite refuse de rembourser le CSE de Renault et 228 salariés",
-   "url": "https://www.lemonde.fr/argent/article/2026/11/26/quand-le-garant-de-l-agence-de-voyages-en-faillite-refuse-de-rembourser-le-cse-de-renault-et-228-salaries_6815473_1657007.html",
-   "source": "Le Monde Économie",
-   "date": "2026-11-26T05:00:08.000Z",
-   "image": "https://img.lemde.fr/2025/04/10/188/0/3000/1500/644/322/60/0/aabf3d8_sirius-fs-upload-1-rtewzxvvtv9y-1744297403460-frame-12.jpg",
-   "categorie": "Social",
-   "score": 6
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-11-26-un-an-apres-la-liquidation-les-licencies-d-ascometal-e",
-   "titre": "Les licenciés d’Ascométal entre galère, colère et nostalgie, un an après la liquidation : « Je suis tombée très bas. C’est comme vivre un deuil »",
-   "url": "https://www.lemonde.fr/economie/article/2026/11/26/un-an-apres-la-liquidation-les-licencies-d-ascometal-entre-galere-colere-et-nostalgie-je-suis-tombee-tres-bas-c-est-comme-vivre-un-deuil_6815464_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-11-26T04:00:09.000Z",
-   "image": "https://img.lemde.fr/2026/11/25/671/0/5472/2736/644/322/60/0/ebb3c89_upload-1-02rz2it8piwt-rea11404700.jpg",
-   "categorie": "Social",
-   "score": 6
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-politique-article-2026-11-26-budget-2027-le-senat-approuve-l-effort-de-cinq-millia",
-   "titre": "Budget 2027 : le Sénat approuve l’effort de cinq milliards d’euros demandé aux grandes entreprises",
-   "url": "https://www.lemonde.fr/politique/article/2026/11/26/budget-2027-le-senat-approuve-l-effort-de-cinq-milliards-d-euros-demande-aux-grandes-entreprises_6815197_823448.html",
-   "source": "Le Monde Économie",
-   "date": "2026-11-25T23:50:44.000Z",
-   "image": "https://img.lemde.fr/2026/11/25/484/0/5805/2902/644/322/60/0/bed23f6_upload-1-m5j7yxgkjns5-000-d6fa443.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
   }
  ],
  "ecartes": []
