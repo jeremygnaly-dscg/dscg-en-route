@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-08T22:22:56.116Z",
+ "majLe": "2026-12-09T18:57:27.980Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -11,7 +11,7 @@
    "nom": "Entreprendre Service-Public",
    "url": "https://www.service-public.fr/abonnements/rss/actu-actu-pro.rss",
    "ok": true,
-   "articles": 1
+   "articles": 2
   },
   {
    "nom": "Compta Online",
@@ -38,31 +38,31 @@
    "nom": "CNIL",
    "url": "https://www.cnil.fr/fr/rss.xml",
    "ok": true,
-   "articles": 5
+   "articles": 4
   },
   {
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 1
+   "articles": 3
   },
   {
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 2
+   "articles": 1
   },
   {
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 0
+   "articles": 3
   },
   {
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 0
+   "articles": 1
   }
  ],
  "images": {
@@ -76,6 +76,86 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "capital-https-www-capital-fr-immobilier-budget-2027-lmnp-jeanbrun-plus-values-immobilieres-ce-que-le-vote-final-du-senat",
+   "titre": "Budget 2027 : LMNP, Jeanbrun, plus-values immobilières, ce que le vote final du Sénat laisse en suspens",
+   "url": "https://www.capital.fr/immobilier/budget-2027-lmnp-jeanbrun-plus-values-immobilieres-ce-que-le-vote-final-du-senat-laisse-en-suspens-1532549",
+   "source": "Capital",
+   "date": "2026-12-09T18:28:08.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~09~38e0f469-4472-4d41-92dd-c4860d107e3e.jpg/1200x900/quality/80/budget-2027-lmnp-jeanbrun-plus-values-immobilieres-ce-que-le-vote-final-du-senat-laisse-en-suspens.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-le-rn-voulait-il-supprimer-en-2024-la-niche-fiscale-des-retra",
+   "titre": "Le RN voulait-il supprimer en 2024 la niche fiscale des retraités qu'il veut désormais sacraliser sous peine de censurer le gouvernement ?",
+   "url": "https://www.franceinfo.fr/economie/budget/le-rn-voulait-il-supprimer-en-2024-la-niche-fiscale-des-retraites-qu-il-veut-desormais-sacraliser-sous-peine-de-censurer-le-gouvernement_8321811.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-09T17:05:42.000Z",
+   "image": "https://www.franceinfo.fr/pictures/rozGVkdtwxxGXezWWJYvgyUA3qs/0x0:1024x576/432x243/filters:format(jpg)/2026/12/09/6b19764e70547466125791.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-plafonner-l-abattement-fiscal-des-retraites-a-1-000-euros-n-e",
+   "titre": "Plafonner l'abattement fiscal des retraités à 1 000 euros n'est \"pas si stupide que ça\", estime la Fédération nationale des associations de retraités",
+   "url": "https://www.franceinfo.fr/economie/budget/plafonner-l-abattement-fiscal-des-retraites-a-1-000-euros-n-est-pas-si-stupide-que-ca-estime-la-federation-nationale-des-associations-de-retraites_8321889.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-09T15:43:58.000Z",
+   "image": "https://www.franceinfo.fr/pictures/9nom4Vnb_DfQQsSIwXhasDKoRhU/0x436:4288x2848/432x243/filters:format(jpg)/2026/12/09/6b1976a1a4e71175307747.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-retraite-abaissement-a-1-000-euros-du-plafond-de-l-abattement-fiscal",
+   "titre": "Abaissement à 1 000 euros du plafond de l'abattement fiscal des retraites : qui seraient les perdants et les gagnants ?",
+   "url": "https://www.franceinfo.fr/economie/retraite/abaissement-a-1-000-euros-du-plafond-de-l-abattement-fiscal-des-retraites-qui-seraient-les-perdants-et-les-gagnants_8321709.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-09T15:00:23.000Z",
+   "image": "https://www.franceinfo.fr/pictures/twYa_hlrq5KvFZ8nQRiyWWjDW0U/0x225:4300x2643/432x243/filters:format(jpg)/2026/12/09/6b1962759c3e2502579866.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-idees-article-2026-12-09-cinq-euros-par-jour-de-prison-il-faut-plutot-reorienter-u",
+   "titre": "Cinq euros par jour de prison : « Il faut plutôt réorienter une partie du budget de l’administration pénitentiaire vers une politique sociale de prévention du crime »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/09/cinq-euros-par-jour-de-prison-il-faut-plutot-reorienter-une-partie-du-budget-de-l-administration-penitentiaire-vers-une-politique-sociale-de-prevention-du-crime_6819801_3232.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-09T14:00:07.000Z",
+   "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/7c79c9c_upload-1-rqkmynu9noh1-frame-1295.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-supprimer-l-abattement-fiscal-des-retraites-tout-comprendre-a-cette-",
+   "titre": "Un avantage «pas justifié» : tout comprendre à l’abattement fiscal des retraités, au cœur d’un bras de fer entre l’exécutif et le RN",
+   "url": "https://www.lefigaro.fr/conjoncture/supprimer-l-abattement-fiscal-des-retraites-tout-comprendre-a-cette-mesure-polemique-qui-seduit-le-gouvernement-20250418",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-09T10:46:48.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/09/14/a5dbd877d9e70d116478331594b1b4f9d448ff4d395e403ffd9c86f3d662bc6b.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-les-decodeurs-article-2026-12-09-evasion-fiscale-la-france-peut-elle-instaurer-un-",
+   "titre": "Evasion fiscale : la France peut-elle instaurer un impôt universel, comme le propose Jean-Luc Mélenchon ?",
+   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/09/evasion-fiscale-la-france-peut-elle-instaurer-un-impot-universel-comme-le-propose-jean-luc-melenchon_6819738_4355770.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-09T05:30:17.000Z",
+   "image": "https://img.lemde.fr/2026/12/05/566/0/8000/4000/644/322/60/0/b597dca_upload-1-hxczt0fr260o-jmug261205051.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-international-article-2026-12-09-le-maire-de-new-york-zohran-mamdani-veut-taxer-le",
+   "titre": "Le maire de New York, Zohran Mamdani, veut taxer les habitants les plus riches pour financer ses programmes sociaux",
+   "url": "https://www.lemonde.fr/international/article/2026/12/09/le-maire-de-new-york-zohran-mamdani-veut-taxer-les-habitants-les-plus-riches-pour-financer-ses-programmes-sociaux_6819619_3210.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-09T00:13:28.000Z",
+   "image": "https://img.lemde.fr/2026/11/11/170/0/2046/1023/644/322/60/0/9d65bd8_ftp-1-gjdcxn4mjwcd-2026-11-11t175507z-2140213670-rc2tloavvywe-rtrmadp-3-usa-veteransday-new-york.JPG",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-abattement-des-retraites-rabote-662-000-nouveaux-foyers-s-acquittera",
    "titre": "Abattement des retraités raboté : 662.000 nouveaux foyers s’acquitteraient de l’impôt sur le revenu",
@@ -134,6 +214,16 @@
    "date": "2026-12-08T05:00:06.000Z",
    "image": "https://img.lemde.fr/2026/12/03/397/0/2634/1317/644/322/60/0/d32d97f_upload-1-dj0mrornaqmj-monde-stocksavingsplan-final2.jpg",
    "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "entreprendre-service-public-https-entreprendre-service-public-gouv-fr-actualites-a18665-xtor-rss-112",
+   "titre": "Critère d’ancienneté et CSE : mise en conformité au 31 décembre 2026",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A18665?xtor=RSS-112",
+   "source": "Entreprendre Service-Public",
+   "officiel": true,
+   "date": "2026-12-07T23:00:00.000Z",
+   "categorie": "Social",
    "score": 3
   },
   {
@@ -784,96 +874,6 @@
    "source": "Le Figaro Économie",
    "date": "2026-11-28T13:53:03.000Z",
    "image": "https://i.f1g.fr/media/cms/orig/2026/11/28/202e18512b9b9281407babf9b1fd749dbddffbc52c911fd0b5e71a721db88afc.JPG",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-les-impots-avaient-calcule-sa-taxe-fonciere-en-francs-et-reclamaient",
-   "titre": "Les impôts avaient calculé sa taxe foncière en francs… et réclamaient 96 000 euros en trop à cette commune du Jura",
-   "url": "https://www.lefigaro.fr/conjoncture/les-impots-avaient-calcule-sa-taxe-fonciere-en-francs-et-reclamaient-96-000-euros-en-trop-a-cette-commune-du-jura-20261128",
-   "source": "Le Figaro Économie",
-   "date": "2026-11-28T11:09:02.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/11/28/d14ca129541f0aeb6e38fbe0c7d907638d3943644a29e0cfdee4f8b20210f665.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-economie-est-ce-que-le-pays-entre-en-gerontocratie-le-referendum-sur-le-13e-mois",
-   "titre": "«Est-ce que le pays entre en gérontocratie ?» : en Suisse, le référendum sur le 13e mois de retraite avive les fractures entre générations",
-   "url": "https://www.lefigaro.fr/economie/est-ce-que-le-pays-entre-en-gerontocratie-le-referendum-sur-le-13e-mois-de-retraite-avive-les-fractures-entre-generations-20261128",
-   "source": "Le Figaro Économie",
-   "date": "2026-11-28T09:43:40.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/11/27/2b5270967cefaa5c4d6db54284bab9effba221a82e6ef383b80af6342442eea9.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-argent-article-2026-11-28-comment-sont-taxes-les-logements-vides-et-les-residences",
-   "titre": "Comment sont taxés les logements vides et les résidences secondaires ?",
-   "url": "https://www.lemonde.fr/argent/article/2026/11/28/comment-sont-taxes-les-logements-vides-et-les-residences-secondaires_6816069_1657007.html",
-   "source": "Le Monde Économie",
-   "date": "2026-11-28T05:00:37.000Z",
-   "image": "https://img.lemde.fr/2023/04/14/250/0/3000/1500/644/322/60/0/f752a12_1681488782106-immobilier-03.jpg",
-   "categorie": "Fiscalité",
-   "score": 5
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-economie-pour-alleger-l-impot-sur-les-societes-des-pme-marine-le-pen-veut-alourd",
-   "titre": "Pour alléger l’impôt sur les sociétés des PME, Marine Le Pen veut alourdir celui des grandes entreprises",
-   "url": "https://www.lefigaro.fr/economie/pour-alleger-l-impot-sur-les-societes-des-pme-marine-le-pen-veut-alourdir-celui-des-grandes-entreprises-20261127",
-   "source": "Le Figaro Économie",
-   "date": "2026-11-27T17:30:00.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/11/27/e570d8c01c66b603d4da0df980a82fbc074fe84d03265ad67d551e5c7ebbf199.jpg",
-   "categorie": "Fiscalité",
-   "score": 5
-  },
-  {
-   "id": "capital-https-www-capital-fr-immobilier-logement-neuf-le-senat-vote-une-tva-a-55-pour-les-investisseurs-1532222",
-   "titre": "Logement neuf : le Sénat vote une TVA à 5,5% pour les investisseurs",
-   "url": "https://www.capital.fr/immobilier/logement-neuf-le-senat-vote-une-tva-a-55-pour-les-investisseurs-1532222",
-   "source": "Capital",
-   "date": "2026-11-27T13:04:34.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~11~27~66220ef3-4d1a-431a-ae2b-64457931f997.jpg/1200x900/focus-point/1459%2C1283/logement-neuf-le-senat-vote-une-tva-a-5-5-pour-les-investisseurs.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "cnil-https-www-cnil-fr-fr-ia-en-soins-guide-has-cnil",
-   "titre": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
-   "url": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
-   "source": "CNIL",
-   "officiel": true,
-   "date": "2026-11-27T12:00:00.000Z",
-   "categorie": "Numérique",
-   "score": 2
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-impots-millionnaires-patriotes-qui-souhaitent-payer-plus-d-impots-il",
-   "titre": "\"Millionnaires patriotes\" qui souhaitent payer plus d'impôts : \"Il faut vraiment les féliciter pour ça, mais il faut voir aussi que c'est très insuffisant par rapport à ce dont on aurait besoin\", pointe l'économiste Denis Durand",
-   "url": "https://www.franceinfo.fr/economie/impots/millionnaires-patriotes-qui-souhaitent-payer-plus-d-impots-il-faut-vraiment-les-feliciter-pour-ca-mais-il-faut-voir-aussi-que-c-est-tres-insuffisant-par-rapport-a-ce-dont-on-aurait-besoin-pointe-l-economiste-denis-durand_8302860.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-11-27T10:52:14.000Z",
-   "image": "https://www.franceinfo.fr/pictures/k57dGWOPz0BEkoq6oDVyulbJFMc/0x7:1239x704/432x243/filters:format(jpg)/2026/11/27/6b09608ba0e8c741746114.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-politique-article-2026-11-27-jeu-video-en-crise-le-secteur-interpelle-les-candidat",
-   "titre": "Jeu vidéo : en crise, le secteur interpelle les candidats à l’élection présidentielle",
-   "url": "https://www.lemonde.fr/politique/article/2026/11/27/jeu-video-en-crise-le-secteur-interpelle-les-candidats-a-l-election-presidentielle_6815838_823448.html",
-   "source": "Le Monde Économie",
-   "date": "2026-11-27T10:15:38.000Z",
-   "image": "https://img.lemde.fr/2026/11/26/607/0/7294/3647/644/322/60/0/9fd3528_ftp-1-rdxtswqmz4or-afp-d8pk8kc.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "capital-https-www-capital-fr-economie-politique-congres-des-maires-taxe-d-habitation-regle-d-or-ce-que-sebastien-lecornu",
-   "titre": "Congrès des maires : taxe d'habitation, règle d'or, ce que Sébastien Lecornu a répondu aux élus",
-   "url": "https://www.capital.fr/economie-politique/congres-des-maires-taxe-d-habitation-regle-d-or-ce-que-sebastien-lecornu-a-repondu-aux-elus-1532201",
-   "source": "Capital",
-   "date": "2026-11-26T20:00:00.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~11~26~30bdaf9b-100d-4c76-971b-92ffeaf747e8.jpg/1200x900/focus-point/1262%2C1214/congres-des-maires-taxe-d-habitation-regle-d-or-ce-que-sebastien-lecornu-a-repondu-aux-elus.jpg",
    "categorie": "Fiscalité",
    "score": 3
   }
