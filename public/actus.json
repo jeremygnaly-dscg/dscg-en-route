@@ -1,17 +1,17 @@
 {
- "majLe": "2026-12-09T18:57:27.980Z",
+ "majLe": "2026-12-10T20:51:27.645Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
    "url": "https://www.economie.gouv.fr/rss/toutesactualites",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Entreprendre Service-Public",
    "url": "https://www.service-public.fr/abonnements/rss/actu-actu-pro.rss",
    "ok": true,
-   "articles": 2
+   "articles": 1
   },
   {
    "nom": "Compta Online",
@@ -50,13 +50,13 @@
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 1
+   "articles": 5
   },
   {
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 3
+   "articles": 4
   },
   {
    "nom": "Capital",
@@ -76,6 +76,156 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-budget-2027-sebastien-lecornu-annonce-un-effort-supplementair",
+   "titre": "Sébastien Lecornu annonce un effort supplémentaire de 4 milliards d'euros sur le budget 2027",
+   "url": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros_8324154.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-10T19:57:18.000Z",
+   "image": "https://www.franceinfo.fr/pictures/4atG9zezdc59QcrlNFyvjJ85WXc/0x260:5000x3072/432x243/filters:format(jpg)/2026/12/10/6b1b03e72e8d8217560859.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-emploi-reforme-du-code-du-travail-la-france-possede-t-elle-le-code-d",
+   "titre": "La France possède-t-elle le Code du travail le plus volumineux au monde ?",
+   "url": "https://www.franceinfo.fr/economie/emploi/reforme-du-code-du-travail/la-france-possede-t-elle-le-code-du-travail-le-plus-volumineux-au-monde_8324169.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-10T19:52:19.000Z",
+   "image": "https://www.franceinfo.fr/pictures/Tms8m5BOCopSlK5eOpulF257L0U/0x32:902x539/432x243/filters:format(jpg)/2026/12/10/6b1b023f0b57b962763985.jpg",
+   "categorie": "Social",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-social-hausse-des-pensions-baisse-de-l-abattement-fiscal-ces-retraites-qui-seron",
+   "titre": "Hausse des pensions, baisse de l’abattement fiscal : ces retraités qui seront perdants en 2027",
+   "url": "https://www.lefigaro.fr/social/hausse-des-pensions-baisse-de-l-abattement-fiscal-ces-retraites-qui-seront-perdants-en-2027-20261210",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-10T19:20:43.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/10/f5312d5d735e3b7c34295eabe802b5323e89184f3be397268589163a4fa41285.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-magazine-franceinfo-avant-le-20h-potentielle-censure-du-budget-par-le-",
+   "titre": "Potentielle censure du budget par le RN : \"pas très responsable de faire ce chantage à ce moment de l'histoire de notre pays\", estime la porte-parole de Gabriel Attal",
+   "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/potentielle-censure-du-budget-par-le-rn-pas-tres-responsable-de-faire-ce-chantage-a-ce-moment-de-l-histoire-de-notre-pays-estime-la-porte-parole-de-gabriel-attal_8324115.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-10T18:50:22.000Z",
+   "image": "https://www.franceinfo.fr/pictures/uUAWwoiixNE_74ezQnB0Q676Ffo/0x22:1006x587/432x243/filters:format(jpg)/2026/12/10/6b1af3b67b67a271252242.png",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-info-franceinfo-budget-2027-ce-que-le-rn-reclame-pour-preserv",
+   "titre": "INFO FRANCEINFO. Budget 2027 : ce que le RN réclame pour préserver la niche fiscale des retraités",
+   "url": "https://www.franceinfo.fr/economie/budget/info-franceinfo-budget-2027-ce-que-le-rn-reclame-pour-preserver-la-niche-fiscale-des-retraites_8323857.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-10T16:45:13.000Z",
+   "image": "https://www.franceinfo.fr/pictures/6u90Nsi7jr51NLPi7kfiJIQD6m4/0x0:1024x576/432x243/filters:format(jpg)/2026/12/10/6b1ad27988b8c405515923.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-10-la-hongrie-instaure-un-impot-sur-la-fortune-et-tente-u",
+   "titre": "La Hongrie instaure un impôt sur la fortune et tente un rééquilibrage fiscal, après des années de violence sociale sous Orban",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/10/la-hongrie-instaure-un-impot-sur-la-fortune-et-tente-un-reequilibrage-fiscal-apres-des-annees-de-violence-sociale-sous-orban_6820329_3234.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-10T14:00:00.000Z",
+   "image": "https://img.lemde.fr/2026/12/09/510/0/5491/2745/644/322/60/0/5cb9b05_upload-1-lpksfn3k2gyp-2026-10-19t122550z-959141388-rc2c6oaeds69-rtrmadp-3-hungary-budget.JPG",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-politique-article-2026-12-10-paris-vers-une-probable-hausse-de-la-taxe-fonciere-68",
+   "titre": "Paris : vers une probable hausse de la taxe foncière",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/10/paris-vers-une-probable-hausse-de-la-taxe-fonciere_6820320_823448.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-10T13:00:00.000Z",
+   "image": "https://img.lemde.fr/2026/11/16/986/0/5906/2953/644/322/60/0/d7c8eac_upload-1-grrp7mcb50io-camillegharbi-le-monde-rosa-parks-7642.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "cnil-https-www-cnil-fr-fr-mise-en-demeure-dgfip",
+   "titre": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+   "url": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
+   "source": "CNIL",
+   "officiel": true,
+   "date": "2026-12-10T12:00:00.000Z",
+   "categorie": "Fiscalité",
+   "score": 5
+  },
+  {
+   "id": "economie-gouv-fr-https-www-economie-gouv-fr-entreprises-gerer-son-entreprise-au-quotidien-assurer-sa-cybersecurite-et-la",
+   "titre": "Comment assurer la sécurité économique de son entreprise ?",
+   "url": "https://www.economie.gouv.fr/entreprises/gerer-son-entreprise-au-quotidien/assurer-sa-cybersecurite-et-la-protection-de-ses-donnees/comment-assurer-la-securite-economique-de-son",
+   "source": "economie.gouv.fr",
+   "officiel": true,
+   "date": "2026-12-10T11:14:51.000Z",
+   "categorie": "Finance",
+   "score": 4
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-secteur-high-tech-piratage-du-fisc-la-cnil-met-en-demeure-la-direction-generale-",
+   "titre": "Piratage du Fisc : la Cnil met en demeure la Direction générale des finances publiques pour «de nombreux manquements»",
+   "url": "https://www.lefigaro.fr/secteur/high-tech/piratage-du-fisc-la-cnil-met-en-demeure-la-direction-generale-des-finances-publiques-pour-de-nombreux-manquements-20261210",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-10T11:10:04.000Z",
+   "image": "https://i.f1g.fr/media/cms/orig/2026/12/10/606c8cbc0d34f6a70df33df23d9b8b576e8bf1974bae897d861e0418b16b4039.JPG",
+   "categorie": "Fiscalité",
+   "score": 5
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-international-article-2026-12-10-l-ue-veut-mieux-controler-la-conformite-des-petit",
+   "titre": "L’UE veut mieux contrôler la conformité des « petits colis » importés et propose une nouvelle taxe",
+   "url": "https://www.lemonde.fr/international/article/2026/12/10/l-ue-veut-mieux-controler-la-conformite-des-petits-colis-importes-et-propose-une-nouvelle-taxe_6820308_3210.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-10T10:37:43.000Z",
+   "image": "https://img.lemde.fr/2026/12/10/161/0/5971/2985/644/322/60/0/1c15d9f_upload-1-rduyijm5ek6o-afp-20251112-83u83kf-v1-highres-franceeconomytransportdhl.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conso-bientot-une-taxe-de-plus-sur-les-petits-colis-le-plan-de-l-ue-pour-renforc",
+   "titre": "Bientôt une taxe de plus sur les petits colis ? Le plan de l’UE pour renforcer les contrôles",
+   "url": "https://www.lefigaro.fr/conso/bientot-une-taxe-de-plus-sur-les-petits-colis-le-plan-de-l-ue-pour-renforcer-les-controles-20261210",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-10T10:15:42.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/10/20d2f2ddb9005bad7f4829559955d2b3ec75c10d97ecb9484e7af0cf7a2a616a.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-croissance-proche-de-zero-deficit-incontrolable-la-france-en-zone-a-",
+   "titre": "Croissance proche de zéro, déficit incontrôlable : la France en zone à risque",
+   "url": "https://www.lefigaro.fr/conjoncture/croissance-proche-de-zero-deficit-incontrolable-la-france-en-zone-a-risque-20261209",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-10T09:58:12.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/09/98c714ef02393bffe4e421b224fc84ba206ecedbbd8e858afc3d85a5597b16af.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-budget-2027-que-sont-les-avoirs-en-desherence-ces-comptes-oublies-de",
+   "titre": "Budget 2027 : que sont les «avoirs en déshérence», ces comptes oubliés des Français qui suscitent l’appétit du gouvernement ?",
+   "url": "https://www.lefigaro.fr/conjoncture/budget-2027-que-sont-les-avoirs-en-desherence-ces-comptes-oublies-des-francais-qui-suscitent-l-appetit-du-gouvernement-20261005",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-10T09:32:27.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/10/05/3d493807bca9cc8321be02706eda7a187c51a227ef2985e22295efa7fd4f2a28.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "capital-https-www-capital-fr-economie-politique-budget-2027-la-cmp-echoue-sebastien-lecornu-face-au-mur-des-493-1532556",
+   "titre": "Budget 2027 : la CMP échoue, Sébastien Lecornu face au mur des 49.3",
+   "url": "https://www.capital.fr/economie-politique/budget-2027-la-cmp-echoue-sebastien-lecornu-face-au-mur-des-493-1532556",
+   "source": "Capital",
+   "date": "2026-12-10T06:25:23.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~10~d727b47e-adc6-46ff-bd55-30fc94c9442f.jpg/1200x900/focus-point/1930%2C660/budget-2027-la-cmp-echoue-sebastien-lecornu-face-au-mur-des-49-3.jpg",
+   "categorie": "Fiscalité",
+   "score": 5
+  },
   {
    "id": "capital-https-www-capital-fr-immobilier-budget-2027-lmnp-jeanbrun-plus-values-immobilieres-ce-que-le-vote-final-du-senat",
    "titre": "Budget 2027 : LMNP, Jeanbrun, plus-values immobilières, ce que le vote final du Sénat laisse en suspens",
@@ -724,156 +874,6 @@
    "source": "Capital",
    "date": "2026-12-01T18:20:19.000Z",
    "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~01~ad703689-3569-4ca9-ac85-f1fdcc635fbc.jpg/1200x900/focus-point/1536%2C914/apl-etudiant-vers-une-aide-degressive-selon-les-revenus-des-parents.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "economie-gouv-fr-https-www-economie-gouv-fr-actualites-video-les-rencontres-ia-de-bercy-discours-de-roland-lescure",
-   "titre": "[Vidéo] Les Rencontres IA de Bercy : discours de Roland Lescure",
-   "url": "https://www.economie.gouv.fr/actualites/video-les-rencontres-ia-de-bercy-discours-de-roland-lescure",
-   "source": "economie.gouv.fr",
-   "officiel": true,
-   "date": "2026-12-01T17:42:10.000Z",
-   "categorie": "Numérique",
-   "score": 2
-  },
-  {
-   "id": "economie-gouv-fr-https-www-economie-gouv-fr-actualites-direct-video-les-rencontres-ia-de-bercy-discours-de-roland-lescur",
-   "titre": "[Direct vidéo] Les Rencontres IA de Bercy : discours de Roland Lescure",
-   "url": "https://www.economie.gouv.fr/actualites/direct-video-les-rencontres-ia-de-bercy-discours-de-roland-lescure",
-   "source": "economie.gouv.fr",
-   "officiel": true,
-   "date": "2026-12-01T17:42:10.000Z",
-   "categorie": "Numérique",
-   "score": 2
-  },
-  {
-   "id": "economie-gouv-fr-https-www-economie-gouv-fr-entreprises-gerer-sa-fiscalite-et-ses-impots-limpot-sur-les-benefices-ir-et-",
-   "titre": "Entreprises : vos principales échéances du mois",
-   "url": "https://www.economie.gouv.fr/entreprises/gerer-sa-fiscalite-et-ses-impots/limpot-sur-les-benefices-ir-et/entreprises-vos-principales-echeances-du-mois",
-   "source": "economie.gouv.fr",
-   "officiel": true,
-   "date": "2026-12-01T10:58:18.000Z",
-   "categorie": "Fiscalité",
-   "score": 5
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-reguler-l-immigration-baisser-les-impots-batir-des-logements-ce-que-",
-   "titre": "Réguler l’immigration, baisser les impôts, bâtir des logements : ce que contiennent les programmes du Parti populaire et de Vox en Espagne",
-   "url": "https://www.lefigaro.fr/conjoncture/reguler-l-immigration-baisser-les-impots-batir-des-logements-ce-que-contiennent-les-programmes-du-parti-populaire-et-de-vox-en-espagne-20261130",
-   "source": "Le Figaro Économie",
-   "date": "2026-11-30T18:19:21.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/11/30/99cf5e6032d7d58f962d1451aeb4ce5d645b79e65b45226d92d44db8c606cef8.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "village-de-la-justice-https-www-village-justice-com-articles-clause-retour-meilleure-fortune-conseil-etat-consacre-neutr",
-   "titre": "Clause de retour à meilleure fortune : le Conseil d'État consacre la neutralité fiscale. Par Philippe Massoubre, Expert-comptable.",
-   "url": "https://www.village-justice.com/articles/clause-retour-meilleure-fortune-conseil-etat-consacre-neutralite-fiscale,60329.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
-   "source": "Village de la Justice",
-   "date": "2026-11-30T16:30:00.000Z",
-   "image": "https://www.village-justice.com/articles/local/cache-gd2/1c/82cf3da58947c70f873d31ee25f4de.jpg?1796052603",
-   "categorie": "Profession",
-   "score": 10
-  },
-  {
-   "id": "economie-gouv-fr-https-www-economie-gouv-fr-particuliers-impots-et-fiscalite-gerer-mon-impot-sur-le-revenu-impot-vos-ech",
-   "titre": "Impôt : vos échéances du mois",
-   "url": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/gerer-mon-impot-sur-le-revenu/impot-vos-echeances-du-mois",
-   "source": "economie.gouv.fr",
-   "officiel": true,
-   "date": "2026-11-30T15:25:00.000Z",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-social-retraites-combien-couterait-la-creation-d-un-13e-mois-de-pension-en-franc",
-   "titre": "Retraites : combien coûterait la création d’un 13e mois de pension en France, sur le point d’entrer en vigueur en Suisse",
-   "url": "https://www.lefigaro.fr/social/retraites-combien-couterait-la-creation-d-un-13e-mois-de-pension-en-france-sur-le-point-d-entrer-en-vigueur-en-suisse-20261130",
-   "source": "Le Figaro Économie",
-   "date": "2026-11-30T14:34:27.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/11/30/18044ff56eb52a812a66378a2fa6bbf8538469f98c559a8c9424d1e686270d7f.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "capital-https-www-capital-fr-immobilier-lmnp-ptz-plus-values-ce-que-le-senat-a-vote-pour-l-immobilier-1532264",
-   "titre": "LMNP, PTZ, plus-values : ce que le Sénat a voté pour l'immobilier",
-   "url": "https://www.capital.fr/immobilier/lmnp-ptz-plus-values-ce-que-le-senat-a-vote-pour-l-immobilier-1532264",
-   "source": "Capital",
-   "date": "2026-11-30T11:15:36.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~11~30~c9534eeb-5115-4d13-bbfd-491e0ce16ae1.png/1200x900/quality/80/lmnp-ptz-plus-values-ce-que-le-senat-a-vote-pour-l-immobilier.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-politique-compromis-sur-le-budget-2027-il-n-y-a-aucun-tabou-si-ce-n-est-l-att",
-   "titre": "Compromis sur le budget 2027 : \"Il n'y a aucun tabou, si ce n'est l'atteinte d'un déficit à 5% et le principe de stabilité fiscale\", souligne le ministre Mathieu Lefèvre",
-   "url": "https://www.franceinfo.fr/politique/compromis-sur-le-budget-2027-il-n-y-a-aucun-tabou-si-ce-n-est-l-atteinte-d-un-deficit-a-5-et-le-principe-de-stabilite-fiscale-souligne-le-ministre-mathieu-lefevre_8306595.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-11-30T08:27:41.000Z",
-   "image": "https://www.franceinfo.fr/pictures/o-P5Jh25zFBZu-4K4xUjZvaagFM/1x0:1286x723/432x243/filters:format(jpg)/2026/11/30/6b0d32f99da06635347420.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-budget-2027-en-l-etat-je-ne-vois-pas-comment-nous-ne-censurer",
-   "titre": "Budget 2027 : \"En l'état, je ne vois pas comment nous ne censurerions pas\", déclare Olivier Faure, premier secrétaire du PS",
-   "url": "https://www.franceinfo.fr/economie/budget/budget-2027-en-l-etat-je-ne-vois-pas-comment-nous-ne-censurerions-pas-declare-olivier-faure-premier-secretaire-du-ps_8306628.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-11-30T08:16:39.000Z",
-   "image": "https://www.franceinfo.fr/pictures/a6YrzinuO5S56n5wfcDVu23f1Sk/77x0:989x513/432x243/filters:format(jpg)/2026/11/30/6b0d30322d5d9627765993.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-pres-de-300-patrons-demandent-la-suppression-d-un-article-du-",
-   "titre": "Près de 300 patrons demandent la suppression d'un article du budget de la Sécurité sociale sur le partage de la valeur",
-   "url": "https://www.franceinfo.fr/economie/budget/pres-de-300-patrons-demandent-la-suppression-d-un-article-du-budget-de-la-securite-sociale-sur-le-partage-de-la-valeur_8305665.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-11-29T13:01:47.000Z",
-   "image": "https://www.franceinfo.fr/pictures/Q186TbAqmEDko2eie-JqKHSLR9k/0x0:1800x1012/432x243/filters:format(jpg)/2026/11/29/6b0c09229a6c6962948971.jpg",
-   "categorie": "Social",
-   "score": 4
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conso-les-produits-derives-du-loup-d-intermarche-deja-revendus-a-prix-d-or-sur-v",
-   "titre": "Les produits dérivés du loup d’Intermarché déjà revendus à prix d’or sur Vinted et Leboncoin",
-   "url": "https://www.lefigaro.fr/conso/les-produits-derives-du-loup-d-intermarche-deja-revendus-a-prix-d-or-sur-vinted-et-leboncoin-20261129",
-   "source": "Le Figaro Économie",
-   "date": "2026-11-29T12:33:17.000Z",
-   "image": "https://i.f1g.fr/media/cms/orig/2026/11/29/8d9b0da10b2d7af59e5bb8970ef008c57f5f445dc75e9136832f721a84b7f947.JPG",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-societes-un-surcout-de-500-a-800-euros-par-salarie-300-grands-patrons-demandent-",
-   "titre": "Un surcoût de 500 à 800 euros par salarié : 300 grands patrons demandent la suppression d'un article du budget de la Sécu",
-   "url": "https://www.lefigaro.fr/societes/un-surcout-de-500-a-800-euros-par-salarie-300-grands-patrons-demandent-la-suppression-d-un-article-du-budget-de-la-secu-20261129",
-   "source": "Le Figaro Économie",
-   "date": "2026-11-29T10:23:25.000Z",
-   "image": "https://i.f1g.fr/media/cms/orig/2026/11/29/4328df5075f6150e99d4fa2fe0500ce96d2e5112d875fcc1581b1bf92c503841.JPG",
-   "categorie": "Social",
-   "score": 4
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-francaise-article-2026-11-29-budget-de-la-securite-sociale-pres-de-300-pa",
-   "titre": "Budget de la Sécurité sociale : près de 300 patrons appellent Emmanuel Macron à préserver l’intéressement des salariés",
-   "url": "https://www.lemonde.fr/economie-francaise/article/2026/11/29/budget-de-la-securite-sociale-pres-de-300-patrons-appellent-emmanuel-macron-a-preserver-l-interessement-des-salaries_6816324_1656968.html",
-   "source": "Le Monde Économie",
-   "date": "2026-11-29T08:30:24.000Z",
-   "image": "https://img.lemde.fr/2026/11/20/125/0/1500/750/644/322/60/0/797be10_upload-1-s874vd30pobb-frame-1539.jpg",
-   "categorie": "Social",
-   "score": 4
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-cinq-euros-par-jour-de-prison-le-senat-vote-pour-taxer-les-detenus-2",
-   "titre": "Cinq euros par jour de prison : le Sénat vote pour taxer les détenus",
-   "url": "https://www.lefigaro.fr/conjoncture/cinq-euros-par-jour-de-prison-le-senat-vote-pour-taxer-les-detenus-20261128",
-   "source": "Le Figaro Économie",
-   "date": "2026-11-28T13:53:03.000Z",
-   "image": "https://i.f1g.fr/media/cms/orig/2026/11/28/202e18512b9b9281407babf9b1fd749dbddffbc52c911fd0b5e71a721db88afc.JPG",
    "categorie": "Fiscalité",
    "score": 3
   }
