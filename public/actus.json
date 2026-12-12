@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-11T21:56:36.039Z",
+ "majLe": "2026-12-12T20:42:42.455Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -11,7 +11,7 @@
    "nom": "Entreprendre Service-Public",
    "url": "https://www.service-public.fr/abonnements/rss/actu-actu-pro.rss",
    "ok": true,
-   "articles": 1
+   "articles": 2
   },
   {
    "nom": "Compta Online",
@@ -38,31 +38,31 @@
    "nom": "CNIL",
    "url": "https://www.cnil.fr/fr/rss.xml",
    "ok": true,
-   "articles": 3
+   "articles": 2
   },
   {
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 3
+   "articles": 2
   },
   {
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 3
+   "articles": 0
   },
   {
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 4
+   "articles": 6
   },
   {
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 0
+   "articles": 1
   }
  ],
  "images": {
@@ -76,6 +76,96 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-politique-article-2026-12-12-budget-2027-l-etat-et-ses-operateurs-assumeront-plus-",
+   "titre": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-12T20:05:45.000Z",
+   "image": "https://img.lemde.fr/2026/12/11/212/0/8000/4000/644/322/60/0/e916ffa_upload-1-wkyy0rxsnrs5-jmug261211091.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-l-effort-supplementaire-de-4-milliards-d-euros-pour-le-budget",
+   "titre": "L'effort supplémentaire de 4 milliards d'euros pour le budget 2027 reposera, pour \"plus de la moitié\" sur l'Etat et ses opérateurs",
+   "url": "https://www.franceinfo.fr/economie/budget/l-effort-supplementaire-de-4-milliards-d-euros-pour-le-budget-2027-reposera-pour-plus-de-la-moitie-sur-l-etat-et-ses-operateurs_8327028.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-12T19:49:38.000Z",
+   "image": "https://www.franceinfo.fr/pictures/62PWdGY9yu1ijyKJio42Byo0IGs/0x0:1024x576/432x243/filters:format(jpg)/2026/12/12/6b1da4a03e615108428906.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-vrai-ou-fake-le-code-du-travail-est-il-un-boulet-pour-les-entreprises-8326794",
+   "titre": "Le Code du travail est-il un boulet pour les entreprises ?",
+   "url": "https://www.franceinfo.fr/vrai-ou-fake/le-code-du-travail-est-il-un-boulet-pour-les-entreprises_8326794.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-12T16:19:08.000Z",
+   "image": "https://www.franceinfo.fr/pictures/Hfe5RvKs9u9Jz1S00T2swvXE6Qs/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/12/6b1d6d1c92a2a982165315.jpg",
+   "categorie": "Social",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-jt-france-2-13-heures-taxe-fonciere-qui-va-payer-davantage-8326650-htm",
+   "titre": "Taxe foncière : qui va payer davantage ?",
+   "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-fonciere-qui-va-payer-davantage_8326650.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-12T15:29:41.000Z",
+   "image": "https://www.franceinfo.fr/pictures/6gn2Y7zW6synOgv3N2ZN8sWEbjc/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/12/6b1d47baa3ff6115402966.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-idees-article-2026-12-12-le-bitcoin-n-a-tenu-aucune-de-ses-promesses-profondes-l-e",
+   "titre": "« Le bitcoin n’a tenu aucune de ses promesses profondes, l’effondrement ne fait que commencer »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-n-a-tenu-aucune-de-ses-promesses-profondes-l-effondrement-ne-fait-que-commencer_6821179_3232.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-12T15:00:09.000Z",
+   "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/31ea093_upload-1-bhaleenkmisn-frame-818.jpg",
+   "categorie": "Fiscalité",
+   "score": 5
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-radio-les-debats-de-l-eco-budget-2027-et-revision-de-la-croissance-a-l",
+   "titre": "Budget 2027 et révision de la croissance à la baisse : vers un dérapage accru des déficits publics ?",
+   "url": "https://www.franceinfo.fr/replay-radio/les-debats-de-l-eco/budget-2027-et-revision-de-la-croissance-a-la-baisse-vers-un-derapage-accru-des-deficits-publics_8303976.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-12T10:20:27.000Z",
+   "image": "https://www.franceinfo.fr/pictures/VE4DZF8PC-fpzLTGT67ZdmNm15k/0x0:7991x4494/432x243/filters:format(jpg)/2026/11/12/6af55869b65cd771139384.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-pour-le-budget-de-la-secu-le-gouvernement-fait-le-choix-de-po",
+   "titre": "Pour le budget de la Sécu, \"le gouvernement fait le choix de ponctionner le pouvoir d'achat des Français\", regrette le président de la Mutualité française",
+   "url": "https://www.franceinfo.fr/economie/budget/pour-le-budget-de-la-secu-le-gouvernement-fait-le-choix-de-ponctionner-le-pouvoir-d-achat-des-francais-regrette-le-president-de-la-mutualite-francaise_8110718.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-12T08:30:33.000Z",
+   "image": "https://www.franceinfo.fr/pictures/pvBygW4gmVJBxImhwmBYy0kKVqA/0x339:5184x3255/432x243/filters:format(jpg)/2026/12/12/6b1d061f88bca684907335.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "capital-https-www-capital-fr-votre-argent-heritage-les-francais-voudraient-l-aide-de-leurs-parents-a-37-ans-la-chronique",
+   "titre": "Héritage : les Français voudraient l'aide de leurs parents à 37 ans. La chronique de Jean-Jacques Manceau",
+   "url": "https://www.capital.fr/votre-argent/heritage-les-francais-voudraient-l-aide-de-leurs-parents-a-37-ans-la-chronique-de-jean-jacques-manceau-1532515",
+   "source": "Capital",
+   "date": "2026-12-12T08:00:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~10~2935c291-c002-4a68-83a2-2d1db2088adf.png/1200x900/focus-point/1336%2C511/heritage-les-francais-voudraient-l-aide-de-leurs-parents-a-37-ans-la-chronique-de-jean-jacques-manceau.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-sante-cela-n-envoie-pas-le-bon-signal-aux-industriels-le-gouvernement-allege-",
+   "titre": "\"Cela n'envoie pas le bon signal aux industriels\" : le gouvernement allège la taxe sur les produits sucrés et inquiète les associations",
+   "url": "https://www.franceinfo.fr/sante/cela-n-envoie-pas-le-bon-signal-aux-industriels-le-gouvernement-allege-la-taxe-sur-les-produits-sucres-et-inquiete-les-associations_8325894.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-12T06:16:50.000Z",
+   "image": "https://www.franceinfo.fr/pictures/khoSiOKFTrI0D-J3iZlf6aWj2qQ/0x224:4300x2643/432x243/filters:format(jpg)/2026/12/11/6b1c6196dab07611919752.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "franceinfo-conomie-https-www-franceinfo-fr-politique-gouvernement-de-sebastien-lecornu-budget-2027-comment-sebastien-lec",
    "titre": "Budget 2027 : comment Sébastien Lecornu a-t-il obtenu la non-censure du RN ?",
@@ -783,96 +873,6 @@
    "source": "franceinfo Économie",
    "date": "2026-12-03T19:22:58.000Z",
    "image": "https://www.franceinfo.fr/pictures/9KkLHZ5oW8S9Ac9ihfshgLaZ9fo/227x0:1439x682/432x243/filters:format(jpg)/2026/12/03/6b11b8561ac21866857304.png",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-presidentielle-2027-ce-que-proposent-les-entrepreneurs-de-croissance",
-   "titre": "Présidentielle 2027 : ce que proposent les entrepreneurs de CroissancePlus pour « libérer » l’économie",
-   "url": "https://www.lefigaro.fr/conjoncture/presidentielle-2027-ce-que-proposent-les-entrepreneurs-de-croissanceplus-pour-liberer-l-economie-20261203",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-03T18:15:18.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/03/cd4ca96833a1bc486e186a0cb12b20b7f6f6eb104a717d2f6681ac15d43f118f.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-monde-usa-le-milliardaire-qui-voulait-payer-plus-d-impots-8312769-html-xtor-r",
-   "titre": "Le milliardaire qui voulait payer plus d'impôts",
-   "url": "https://www.franceinfo.fr/monde/usa/le-milliardaire-qui-voulait-payer-plus-d-impots_8312769.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-03T16:00:02.000Z",
-   "image": "https://www.franceinfo.fr/pictures/5af64okhisLk1r8X7eV8XJJEF1k/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/03/6b1170319c169808014550.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-immobilier-est-ce-que-j-ai-bien-lu-en-baie-de-somme-les-proprietaire",
-   "titre": "\"Est-ce que j'ai bien lu ?\" : en baie de Somme, les propriétaires abasourdis par la hausse des impôts locaux",
-   "url": "https://www.franceinfo.fr/economie/immobilier/est-ce-que-j-ai-bien-lu-en-baie-de-somme-les-proprietaires-abasourdis-par-la-hausse-des-impots-locaux_8312823.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-03T14:56:31.000Z",
-   "image": "https://www.franceinfo.fr/pictures/zV1MUWCUT5tLZOecdYWr591JqGc/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11812dc5a26927943600.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "village-de-la-justice-https-www-village-justice-com-articles-devoir-conseil-expert-comptable-matiere-sociale-arrete-miss",
-   "titre": "Devoir de conseil de l'expert-comptable en matière sociale : où s'arrête la mission de paie ? Par Sabrina Henocque Chiche, Avocate.",
-   "url": "https://www.village-justice.com/articles/devoir-conseil-expert-comptable-matiere-sociale-arrete-mission-paie,60374.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
-   "source": "Village de la Justice",
-   "date": "2026-12-03T14:00:00.000Z",
-   "image": "https://www.village-justice.com/articles/local/cache-gd2/78/cb5a575ff42d184f2f7cf909d07d08.jpg?1791993210",
-   "categorie": "Profession",
-   "score": 12
-  },
-  {
-   "id": "cnil-https-www-cnil-fr-fr-air2026",
-   "titre": "[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes",
-   "url": "https://www.cnil.fr/fr/air2026",
-   "source": "CNIL",
-   "officiel": true,
-   "date": "2026-12-03T12:00:00.000Z",
-   "categorie": "Finance",
-   "score": 4
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-impots-document-francetv-comment-certains-des-plus-hauts-patrimoines",
-   "titre": "DOCUMENT. Comment certains des plus hauts patrimoines de France ont échappé à l'impôt sur le revenu il y a dix ans",
-   "url": "https://www.franceinfo.fr/economie/impots/document-francetv-comment-certains-des-plus-hauts-patrimoines-de-france-ont-echappe-a-l-impot-sur-le-revenu-il-y-a-dix-ans_8311263.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-03T11:14:18.000Z",
-   "image": "https://www.franceinfo.fr/pictures/A3PPvHoqseN-7txfDmrEKDw4oVg/0x0:6000x3375/432x243/filters:format(jpg)/2026/12/02/6b10449f3d3bb112668549.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-social-generaliser-le-per-d-entreprise-a-tous-les-salaries-les-assureurs-veulent",
-   "titre": "«Généraliser le PER d’entreprise à tous les salariés» : les assureurs veulent rendre obligatoire la retraite par capitalisation",
-   "url": "https://www.lefigaro.fr/social/generaliser-le-per-d-entreprise-a-tous-les-salaries-les-assureurs-veulent-rendre-obligatoire-la-retraite-par-capitalisation-20261203",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-03T10:21:17.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/03/daa32dea7b6a8ee29235d3686e83a08af5afcc905dfd45ef5e6291f74d177632.jpg",
-   "categorie": "Social",
-   "score": 4
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-politique-la-dinguerie-c-est-ce-qu-il-va-se-passer-pour-la-croissance-et-l-em",
-   "titre": "\"La dinguerie, c'est ce qu'il va se passer pour la croissance et l'emploi\", selon le président du Medef, Patrick Martin",
-   "url": "https://www.franceinfo.fr/politique/la-dinguerie-c-est-ce-qu-il-va-se-passer-pour-la-croissance-et-l-emploi-selon-le-president-du-medef-patrick-martin_8312403.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-03T09:35:52.000Z",
-   "image": "https://www.franceinfo.fr/pictures/YcoXiCXpZ0EcQCaXsan46h44TNc/0x0:1024x575/432x243/filters:format(jpg)/2026/01/20/patrick-martinjpg-696f2538daba2057525554.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "economie-gouv-fr-https-www-economie-gouv-fr-particuliers-impots-et-fiscalite-gerer-mon-impot-sur-le-revenu-tout-savoir-s",
-   "titre": "Tout savoir sur la contribution différentielle sur les hauts revenus (CDHR)",
-   "url": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/gerer-mon-impot-sur-le-revenu/tout-savoir-sur-la-contribution-differentielle-sur-les-hauts-revenus-cdhr",
-   "source": "economie.gouv.fr",
-   "officiel": true,
-   "date": "2026-12-03T09:24:36.000Z",
    "categorie": "Fiscalité",
    "score": 3
   }
