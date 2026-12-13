@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-12T20:42:42.455Z",
+ "majLe": "2026-12-13T19:54:27.913Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -38,13 +38,13 @@
    "nom": "CNIL",
    "url": "https://www.cnil.fr/fr/rss.xml",
    "ok": true,
-   "articles": 2
+   "articles": 3
   },
   {
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 2
+   "articles": 0
   },
   {
    "nom": "Le Figaro Économie",
@@ -56,13 +56,13 @@
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 6
+   "articles": 1
   },
   {
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 1
+   "articles": 0
   }
  ],
  "images": {
@@ -76,6 +76,16 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-radio-8h30-fauvelle-dely-la-dynamique-sondagiere-de-david-lisnard-la-c",
+   "titre": "La dynamique sondagière de David Lisnard, la campagne présidentielle en outre-mer, le budget 2027... Le \"8h30 franceinfo\" d'Othman Nasrou",
+   "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/la-dynamique-sondagiere-de-david-lisnard-la-campagne-presidentielle-en-outre-mer-le-budget-2027-le-8h30-franceinfo-d-othman-nasrou_8282969.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-13T09:16:01.000Z",
+   "image": "https://www.franceinfo.fr/pictures/kN__1l4J8Ww1XrmUTZkn8Yd8D9k/0x0:1600x900/432x243/filters:format(jpg)/2026/12/13/6b1e5eb18a297207105835.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "le-monde-conomie-https-www-lemonde-fr-politique-article-2026-12-12-budget-2027-l-etat-et-ses-operateurs-assumeront-plus-",
    "titre": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
@@ -863,16 +873,6 @@
    "source": "franceinfo Économie",
    "date": "2026-12-03T21:21:31.000Z",
    "image": "https://www.franceinfo.fr/pictures/fle2hs6JpssZo1vhrigV-8zEyh4/63x0:1012x534/432x243/filters:format(jpg)/2026/12/03/6b11dd4784309525900705.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-vrai-ou-fake-les-entreprises-francaises-sont-elles-les-plus-taxees-au-monde-c",
-   "titre": "Les entreprises françaises sont-elles les plus taxées au monde, comme l'affirme le président du Medef ?",
-   "url": "https://www.franceinfo.fr/vrai-ou-fake/les-entreprises-francaises-sont-elles-les-plus-taxees-au-monde-comme-l-affirme-le-president-du-medef_8313231.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-03T19:22:58.000Z",
-   "image": "https://www.franceinfo.fr/pictures/9KkLHZ5oW8S9Ac9ihfshgLaZ9fo/227x0:1439x682/432x243/filters:format(jpg)/2026/12/03/6b11b8561ac21866857304.png",
    "categorie": "Fiscalité",
    "score": 3
   }
