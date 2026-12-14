@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-13T19:54:27.913Z",
+ "majLe": "2026-12-14T22:32:47.720Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -44,25 +44,25 @@
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 0
+   "articles": 6
   },
   {
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 1
+   "articles": 5
   },
   {
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 0
+   "articles": 1
   }
  ],
  "images": {
@@ -76,6 +76,146 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-taxer-davantage-les-plus-riches-deux-patrons-deux-visions-de-la-just",
+   "titre": "Taxer davantage les plus riches : deux patrons, deux visions de la justice fiscale",
+   "url": "https://www.franceinfo.fr/economie/taxer-davantage-les-plus-riches-deux-patrons-deux-visions-de-la-justice-fiscale_8329410.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-14T21:42:27.000Z",
+   "image": "https://www.franceinfo.fr/pictures/jUWfudjsLNk7XPcpUe2PsjuwUrk/142x0:1298x650/432x243/filters:format(jpg)/2026/12/14/6b2061f42386b372226801.jpg",
+   "categorie": "Fiscalité",
+   "score": 5
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-taxes-les-francais-veulent-plus-de-justice-fiscale-8329359-html-xtor",
+   "titre": "Taxes : les Français veulent plus de justice fiscale",
+   "url": "https://www.franceinfo.fr/economie/taxes-les-francais-veulent-plus-de-justice-fiscale_8329359.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-14T21:22:32.000Z",
+   "image": "https://www.franceinfo.fr/pictures/TjNH1_0P0sx8pxGmXpJgWqanKas/0x55:1422x854/432x243/filters:format(jpg)/2026/12/14/6b205dd3a6366967520695.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-impots-retraites-mutuelle-donations-ce-que-le-budget-2027-pourrait-c",
+   "titre": "Impôts, retraites, mutuelle, donations… Ce que le budget 2027 pourrait changer concrètement pour les Français dès le 1er janvier",
+   "url": "https://www.lefigaro.fr/conjoncture/impots-retraites-mutuelle-donations-ce-que-le-budget-2027-pourrait-changer-concretement-pour-les-francais-des-le-1er-janvier-20261214",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-14T20:20:57.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/14/253d08bc2c9a42cad9997bd811794bd1026400b75d12b3353344500747b49cf8.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-automobile-le-prix-des-peages-en-forte-hausse-en-2027-8329290-html-x",
+   "titre": "Le prix des péages en forte hausse en 2027 ?",
+   "url": "https://www.franceinfo.fr/economie/automobile/le-prix-des-peages-en-forte-hausse-en-2027_8329290.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-14T20:17:59.000Z",
+   "image": "https://www.franceinfo.fr/pictures/G7AHec4xrrYIUMnoaXPYkjMoUi4/197x0:1542x757/432x243/filters:format(jpg)/2026/12/14/6b20440cbeae3106712183.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-vinci-voulait-augmenter-le-prix-des-peages-de-30-a-60-8329329-html-x",
+   "titre": "Vinci voulait augmenter le prix des péages de 30 à 60 %",
+   "url": "https://www.franceinfo.fr/economie/vinci-voulait-augmenter-le-prix-des-peages-de-30-a-60_8329329.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-14T20:11:50.000Z",
+   "image": "https://www.franceinfo.fr/pictures/tQSMUyrGf2EGaiiC7D1C3mdjHus/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/14/6b204d6b33963956710492.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-societes-apres-la-hausse-d-une-taxe-vinci-se-lance-dans-un-bras-de-fer-avec-l-et",
+   "titre": "Après la hausse d’une taxe, Vinci se lance dans un bras de fer avec l’État sur les autoroutes",
+   "url": "https://www.lefigaro.fr/societes/apres-la-hausse-d-une-taxe-vinci-se-lance-dans-un-bras-de-fer-avec-l-etat-sur-les-autoroutes-20261214",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-14T20:03:55.000Z",
+   "image": "https://i.f1g.fr/media/cms/2850x1604_crop/2026/12/14/170c141d1e72b389602c321dcbec05ab7e3fc60fddc05a1e111fb34958a4e9b6.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-economie-budget-2027-ces-impots-qui-vont-continuer-de-grimper-l-annee-prochaine-",
+   "titre": "Budget 2027 : ces impôts qui vont continuer de grimper l’année prochaine",
+   "url": "https://www.lefigaro.fr/economie/budget-2027-ces-impots-qui-vont-continuer-de-grimper-l-annee-prochaine-20261214",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-14T19:00:00.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/14/1dff1cd4673ae34d66a0a4a30588e0258cde310d44ddf684a10e7d126b80be1f.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-elections-presidentielles-plus-de-cdi-ni-de-cdd-le-contrat-de-travail-unique-pro",
+   "titre": "Plus de CDI ni de CDD : le contrat de travail unique proposé par David Lisnard pourrait-il vraiment faciliter les embauches ?",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/plus-de-cdi-ni-de-cdd-le-contrat-de-travail-unique-propose-par-david-lisnard-pourrait-il-vraiment-faciliter-les-embauches-20261214",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-14T18:52:49.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/14/78ca9913bdbcb48fcc1dbb414da2a29398f8a70827f33d84684194abbbb5b5c6.jpg",
+   "categorie": "Social",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-medias-budget-2027-canal-denonce-l-hostilite-persistante-du-gouvernement-qui-veu",
+   "titre": "Budget 2027 : Canal+ dénonce «l'hostilité persistante» du gouvernement, qui veut relever sa TVA",
+   "url": "https://www.lefigaro.fr/medias/budget-2027-canal-denonce-l-hostilite-persistante-du-gouvernement-qui-veut-relever-sa-tva-20261214",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-14T18:35:08.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/14/9d461c6c6029f90a91e0b4ba69c4859fcb4e59ea5ae6e7eabef4c91010148fca.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-societes-apres-60-ans-d-activites-pourquoi-le-geant-petrolier-britannique-bp-se-",
+   "titre": "Après 60 ans d’activité, pourquoi le géant pétrolier britannique BP se retire de la mer du Nord",
+   "url": "https://www.lefigaro.fr/societes/apres-60-ans-d-activites-pourquoi-le-geant-petrolier-britannique-bp-se-retire-de-la-mer-du-nord-20261214",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-14T17:36:57.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/14/7afe0bd4f90bcd4ba634e6aad1af1c3bc7053798bfa81ee85c75caeede6dadec.jpg",
+   "categorie": "Fiscalité",
+   "score": 5
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-baisse-de-l-abattement-pour-les-retraites-suppression-de-post",
+   "titre": "Baisse de l'abattement pour les retraités, suppression de postes dans la fonction publique… Comment le gouvernement compte-t-il faire des économies dans le budget 2027 ?",
+   "url": "https://www.franceinfo.fr/economie/budget/baisse-de-l-abattement-pour-les-retraites-suppression-de-postes-dans-la-fonction-publique-comment-le-gouvernement-compte-t-il-faire-des-economies-dans-le-budget-2027_8329005.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-14T16:58:16.000Z",
+   "image": "https://www.franceinfo.fr/pictures/b7WCps9loXGRoqfkYVtP9Y2KJp0/0x274:5264x3235/432x243/filters:format(jpg)/2026/12/14/6b201b1263305501701418.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "cnil-https-www-cnil-fr-fr-conseils-risques-manipulation",
+   "titre": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
+   "url": "https://www.cnil.fr/fr/conseils-risques-manipulation",
+   "source": "CNIL",
+   "officiel": true,
+   "date": "2026-12-14T12:00:00.000Z",
+   "categorie": "Droit des affaires",
+   "score": 4
+  },
+  {
+   "id": "capital-https-www-capital-fr-economie-politique-budget-2027-ce-que-sebastien-lecornu-a-change-dans-sa-copie-pour-eviter-",
+   "titre": "Budget 2027 : ce que Sébastien Lecornu a changé dans sa copie pour éviter la censure",
+   "url": "https://www.capital.fr/economie-politique/budget-2027-ce-que-sebastien-lecornu-a-change-dans-sa-copie-pour-eviter-la-censure-1532637",
+   "source": "Capital",
+   "date": "2026-12-14T09:52:34.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~14~dd2e5fd2-6954-4919-9050-2e7023f7370c.jpg/1200x900/focus-point/1254%2C508/budget-2027-ce-que-sebastien-lecornu-a-change-dans-sa-copie-pour-eviter-la-censure.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-14-avec-ses-skattelistene-la-norvege-devoile-les-revenus-",
+   "titre": "Avec ses « skattelistene », la Norvège dévoile les revenus, le patrimoine et les impôts payés par des personnalités et des citoyens ordinaires",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/14/avec-ses-skattelistene-la-norvege-devoile-les-revenus-le-patrimoine-et-les-impots-payes-par-des-personnalites-et-des-citoyens-ordinaires_6821517_3234.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-14T05:15:07.000Z",
+   "image": "https://img.lemde.fr/2026/12/14/612/0/2448/1224/644/322/60/0/72163c9_upload-1-wwnnqiyjrowg-skatteetaten-fredrik-selmers-veg-4-oslo.jpeg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-radio-8h30-fauvelle-dely-la-dynamique-sondagiere-de-david-lisnard-la-c",
    "titre": "La dynamique sondagière de David Lisnard, la campagne présidentielle en outre-mer, le budget 2027... Le \"8h30 franceinfo\" d'Othman Nasrou",
@@ -733,146 +873,6 @@
    "source": "Le Figaro Économie",
    "date": "2026-12-04T16:28:19.000Z",
    "image": "https://i.f1g.fr/media/cms/3000x1836_crop/2026/12/03/3e3aa6b763618d405c50824a356dec0961f20f4f888020ba61cfb597b5c7b411.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "economie-gouv-fr-https-www-economie-gouv-fr-actualites-un-premier-bilan-positif-pour-le-plan-notre-ia",
-   "titre": "Un premier bilan positif pour le plan « Notre IA »",
-   "url": "https://www.economie.gouv.fr/actualites/un-premier-bilan-positif-pour-le-plan-notre-ia",
-   "source": "economie.gouv.fr",
-   "officiel": true,
-   "date": "2026-12-04T16:21:51.000Z",
-   "categorie": "Numérique",
-   "score": 2
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-on-avait-100-tonnes-par-semaine-aujourd-hui-on-en-a-zero-l-aeroport-",
-   "titre": "\"On avait 100 tonnes par semaine, aujourd'hui, on en a zéro\" : l'aéroport de Vatry, dans la Marne, va cesser son activité de fret, mise à mal par la taxe sur les petits colis",
-   "url": "https://www.franceinfo.fr/economie/on-avait-100-tonnes-par-semaine-aujourd-hui-on-en-a-zero-l-aeroport-de-vatry-dans-la-marne-va-cesser-son-activite-de-fret-mise-a-mal-par-la-taxe-sur-les-petits-colis_8314905.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-04T15:06:48.000Z",
-   "image": "https://www.franceinfo.fr/pictures/rzVlaHSOLzgNpk-iZPX6K2hjVic/0x9:1223x696/432x243/filters:format(jpg)/2026/12/04/6b12d6b7d9edf553517891.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "capital-https-www-capital-fr-votre-retraite-mutuelle-senior-comment-choisir-sa-complementaire-sante-a-la-retraite-153230",
-   "titre": "Mutuelle senior : comment choisir sa complémentaire santé à la retraite",
-   "url": "https://www.capital.fr/votre-retraite/mutuelle-senior-comment-choisir-sa-complementaire-sante-a-la-retraite-1532306",
-   "source": "Capital",
-   "date": "2026-12-04T15:00:00.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~01~3ea3bd4e-0053-4351-9cd7-ed5157f09041.jpeg/1200x900/focus-point/2117%2C824/mutuelle-senior-comment-choisir-sa-complementaire-sante-a-la-retraite.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "capital-https-www-capital-fr-economie-politique-budget-2027-le-ps-et-le-rn-posent-leurs-conditions-a-lecornu-pour-eviter",
-   "titre": "Budget 2027 : le PS et le RN posent leurs conditions à Sébastien Lecornu pour éviter la censure",
-   "url": "https://www.capital.fr/economie-politique/budget-2027-le-ps-et-le-rn-posent-leurs-conditions-a-lecornu-pour-eviter-la-censure-1532417",
-   "source": "Capital",
-   "date": "2026-12-04T14:13:26.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~04~7b91af3c-f56d-4d08-84e1-ef68bf0953bb.jpg/1200x900/focus-point/662%2C231/budget-2027-le-ps-et-le-rn-posent-leurs-conditions-a-sebastien-lecornu-pour-eviter-la-censure.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "cnil-https-www-cnil-fr-fr-retour-journee-rgpd-poitiers",
-   "titre": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
-   "url": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
-   "source": "CNIL",
-   "officiel": true,
-   "date": "2026-12-04T12:00:00.000Z",
-   "categorie": "Numérique",
-   "score": 2
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-politique-article-2026-12-04-bug-informatique-a-la-dgfip-de-nouvelles-retenues-sur",
-   "titre": "Bug informatique à la DGFiP : de nouvelles retenues sur salaires à venir pour les fonctionnaires grévistes",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/04/bug-informatique-a-la-dgfip-de-nouvelles-retenues-sur-salaires-a-venir-pour-les-fonctionnaires-grevistes_6818213_823448.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-04T10:00:12.000Z",
-   "image": "https://img.lemde.fr/2024/10/10/252/0/3008/1504/644/322/60/0/5aa9a14_1728546855706-papier-271-43.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-radio-l-il-de-julie-les-wrapped-spotify-sont-sortis-et-tout-le-monde-c",
-   "titre": "Les wrapped Spotify sont sortis et tout le monde cherche son \"sosie audio\"",
-   "url": "https://www.franceinfo.fr/replay-radio/l-il-de-julie/les-wrapped-spotify-sont-sortis-et-tout-le-monde-cherche-son-sosie-audio_8290997.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-04T09:39:11.000Z",
-   "image": "https://www.franceinfo.fr/pictures/DFj0GxlKgFVsoYebBU5VKrqfGHg/0x111:2119x1303/432x243/filters:format(jpg)/2026/12/04/6b125c2b096ab232518546.jpg",
-   "categorie": "Comptabilité & audit",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-04-liquidation-de-novasco-ex-ascometal-466-licencies-recl",
-   "titre": "Liquidation de NovAsco, ex-Ascometal : 466 licenciés réclament à leur ex-actionnaire entre 20 000 et 40 000 euros de préjudice",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/04/liquidation-de-novasco-ex-ascometal-466-licencies-reclament-a-leur-ex-actionnaire-entre-20-000-et-40-000-euros-de-prejudice_6818207_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-04T09:30:08.000Z",
-   "image": "https://img.lemde.fr/2025/11/17/595/0/7146/3573/644/322/60/0/0906b81_ftp-import-images-1-fvscnoyqukpc-5455618-01-06.jpg",
-   "categorie": "Social",
-   "score": 6
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-magazine-franceinfo-l-invite-politique-le-7-40-franceinfo-du-vendredi-",
-   "titre": "Budget 2027 : \"La réforme de l'abattement de 10 % est indispensable\", estime David Amiel à propos de la fiscalité des retraités",
-   "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-vendredi-04-decembre-2026_8291138.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-04T09:15:52.000Z",
-   "image": "https://www.franceinfo.fr/pictures/bfnsGE8SwiyDdSYAMJwT3EFpmlQ/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/04/6b12febdc5fad610899271.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-radio-le-vrai-du-faux-vrai-ou-faux-le-cout-des-niches-fiscales-a-t-il-",
-   "titre": "VRAI OU FAUX. Le coût des niches fiscales a-t-il doublé en 20 ans ?",
-   "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-le-cout-des-niches-fiscales-a-t-il-double-en-20-ans_8291006.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-04T09:08:24.000Z",
-   "image": "https://www.franceinfo.fr/pictures/_NruJoFH6k_VtrI-741XIy2giJ0/0x0:1799x1011/432x243/filters:format(jpg)/2026/12/04/6b128247cdda1271598167.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-magazine-france-2-complement-d-enquete-video-dette-de-la-france-et-si-",
-   "titre": "VIDEO. Dette de la France : et si le président Macron avait trop coupé dans les impôts ?",
-   "url": "https://www.franceinfo.fr/replay-magazine/france-2/complement-d-enquete/video-dette-de-la-france-et-si-le-president-macron-avait-trop-coupe-dans-les-impots_8311770.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-04T07:53:22.000Z",
-   "image": "https://www.franceinfo.fr/pictures/5lmETmjEkEWWaLnCxbZmdvTHrro/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11add2cb875520951012.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-impots-des-milliers-d-ultra-riches-francais-echappent-ils-a-l-impot-",
-   "titre": "Des milliers d'ultra-riches français échappent-ils à l'impôt sur le revenu ?",
-   "url": "https://www.franceinfo.fr/economie/impots/des-milliers-d-ultra-riches-francais-echappent-ils-a-l-impot-sur-le-revenu_8313870.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-04T07:45:24.000Z",
-   "image": "https://www.franceinfo.fr/pictures/SuWZwqNxkEXdEb8gUDgbt24jphY/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/04/6b126f649bac2146257383.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-le-departement-de-la-marne-s-apprete-a-voter-la-cessation-d-activite",
-   "titre": "Le Département de la Marne s'apprête à voter la cessation d'activité du site de l'aéroport de Paris-Vatry",
-   "url": "https://www.franceinfo.fr/economie/le-departement-de-la-marne-s-apprete-a-voter-la-cessation-d-activite-du-site-de-l-aeroport-de-paris-vatry_8313843.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-04T07:31:12.000Z",
-   "image": "https://www.franceinfo.fr/pictures/WqK4Q1MCVsYcPkxVKUUncO88KMU/0x449:4300x2868/432x243/filters:format(jpg)/2026/12/04/6b126bfcae5fd300465834.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-impots-jusqu-a-cinq-milliards-d-euros-et-non-imposables-ou-presque-d",
-   "titre": "Jusqu'à cinq milliards d'euros et non imposables, ou presque : de grandes fortunes françaises qui ont échappé à l'impôt en 2017 listées dans un document de Bercy",
-   "url": "https://www.franceinfo.fr/economie/impots/jusqu-a-cinq-milliards-d-euros-et-non-imposables-ou-presque-de-grandes-fortunes-francaises-qui-ont-echappe-a-l-impot-en-2017-listees-dans-un-document-de-bercy_8313333.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-03T21:21:31.000Z",
-   "image": "https://www.franceinfo.fr/pictures/fle2hs6JpssZo1vhrigV-8zEyh4/63x0:1012x534/432x243/filters:format(jpg)/2026/12/03/6b11dd4784309525900705.jpg",
    "categorie": "Fiscalité",
    "score": 3
   }
