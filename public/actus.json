@@ -1,11 +1,11 @@
 {
- "majLe": "2026-12-14T22:32:47.720Z",
+ "majLe": "2026-12-16T01:08:16.245Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
    "url": "https://www.economie.gouv.fr/rss/toutesactualites",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Entreprendre Service-Public",
@@ -38,31 +38,31 @@
    "nom": "CNIL",
    "url": "https://www.cnil.fr/fr/rss.xml",
    "ok": true,
-   "articles": 3
+   "articles": 4
   },
   {
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 1
+   "articles": 3
   },
   {
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 6
+   "articles": 3
   },
   {
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 5
+   "articles": 3
   },
   {
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 1
+   "articles": 0
   }
  ],
  "images": {
@@ -76,6 +76,106 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-budget-2027-impots-taxes-qui-va-payer-le-plus-8330844-html-xt",
+   "titre": "Budget 2027 : impôts, taxes... Qui va payer le plus ?",
+   "url": "https://www.franceinfo.fr/economie/budget/budget-2027-impots-taxes-qui-va-payer-le-plus_8330844.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-15T19:58:28.000Z",
+   "image": "https://www.franceinfo.fr/pictures/-ZNn30B6xHoEeAzhVt1EUd6J__0/0x0:1521x856/432x243/filters:format(jpg)/2026/12/15/6b219b7ed63dd400766856.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-politique-article-2026-12-15-budget-2027-des-lignes-de-ter-menacees-dans-trois-reg",
+   "titre": "Budget 2027 : des lignes de TER menacées dans trois régions en raison d’une baisse des compensations annuelles versées par l’Etat",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/15/budget-2027-des-lignes-de-ter-menacees-dans-trois-regions-en-raison-d-une-baisse-des-compensations-annuelles-versees-par-l-etat_6821910_823448.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-15T19:39:22.000Z",
+   "image": "https://img.lemde.fr/2026/12/15/443/0/5321/2660/644/322/60/0/1ea3b11_upload-1-hbahle4znjpt-afp-20250515-46mf8nq-v1-highres-francetransportrail.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conso-une-epee-de-damocles-pourquoi-la-question-de-la-taxation-des-pourboires-re",
+   "titre": "Une «épée de Damoclès» : pourquoi la question de la taxation des pourboires revient sur la table chaque année",
+   "url": "https://www.lefigaro.fr/conso/une-epee-de-damocles-pourquoi-la-question-de-la-taxation-des-pourboires-revient-sur-la-table-chaque-annee-20261215",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-15T18:42:42.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/15/f7c26a86ef92851018e0b8b715a241433f8721a631ce5f1a6568d197af272486.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-les-francais-bientot-frappes-d-une-taxe-lapin-s-ils-n-honorent-pas-u",
+   "titre": "Les Français bientôt frappés d’une «taxe lapin» s’ils n’honorent pas un rendez-vous médical",
+   "url": "https://www.lefigaro.fr/conjoncture/les-francais-bientot-frappes-d-une-taxe-lapin-s-ils-n-honorent-pas-un-rendez-vous-medical-20261215",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-15T18:36:57.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/15/1e8c163919c0dcd6d29f712edcf2e559e60809abd3726827b1edfbee2ba96b51.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-les-deputes-renaissance-denoncent-des-mesures-retroactives-du",
+   "titre": "Les députés Renaissance dénoncent des mesures \"rétroactives\" du budget 2027 et veulent saisir le Conseil constitutionnel",
+   "url": "https://www.franceinfo.fr/economie/budget/les-deputes-renaissance-denoncent-des-mesures-retroactives-du-budget-2027-et-veulent-saisir-le-conseil-constitutionnel_8330679.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-15T18:26:37.000Z",
+   "image": "https://www.franceinfo.fr/pictures/kO8rwaDaTnCSpkdD14jzSIIODrw/0x0:4974x2797/432x243/filters:format(jpg)/2026/12/15/6b217fe8c6a84857904291.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-15-l-ue-veut-interdire-les-licenciements-par-l-ia-et-cons",
+   "titre": "L’UE veut interdire les licenciements par l’IA et consacrer le droit à la déconnexion, des élus de gauche restent sur leur faim",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/15/l-ue-veut-interdire-les-licenciements-par-l-ia-et-consacrer-le-droit-a-la-deconnexion-des-elus-de-gauche-restent-sur-leur-faim_6821886_3234.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-15T17:05:59.000Z",
+   "image": "https://img.lemde.fr/2026/01/22/250/0/3000/1500/644/322/60/0/92d041a_upload-1-7szya89vh1l2-fond-8.jpg",
+   "categorie": "Social",
+   "score": 5
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-comment-l-ue-veut-empecher-qu-une-ia-puisse-decider-seule-du-licenci",
+   "titre": "Comment l’UE veut empêcher qu’une IA puisse décider seule du licenciement d’un salarié",
+   "url": "https://www.lefigaro.fr/conjoncture/comment-l-ue-veut-empecher-qu-une-ia-puisse-decider-seule-du-licenciement-d-un-salarie-20261215",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-15T17:03:14.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/15/5139c7f693b4c19f5c8d6f462f5d0f6c4783ee0b27924ec72ab5e1d2d9246240.jpg",
+   "categorie": "Social",
+   "score": 6
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-15-peages-autoroutiers-philippe-tabarot-ministre-des-tran",
+   "titre": "Péages autoroutiers : Philippe Tabarot, ministre des transports, dénonce les hausses « délirantes » proposées par Vinci",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/15/peages-autoroutiers-philippe-tabarot-ministre-des-transports-denonce-les-hausses-delirantes-proposees-par-vinci_6821860_3234.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-15T15:28:53.000Z",
+   "image": "https://img.lemde.fr/2026/12/15/408/0/4928/2464/644/322/60/0/de48524_ftp-1-beuv2bdfwkdm-afp-e2jh964.jpg",
+   "categorie": "Fiscalité",
+   "score": 5
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-de-fausses-menaces-delirantes-on-vous-explique-la-passe-d-arm",
+   "titre": "\"De fausses menaces délirantes\" : on vous explique la passe d'armes entre Vinci et le gouvernement autour de la hausse des tarifs des péages",
+   "url": "https://www.franceinfo.fr/economie/budget/de-fausses-menaces-delirantes-on-vous-explique-la-passe-d-armes-entre-vinci-et-le-gouvernement-autour-de-la-hausse-des-tarifs-des-peages_8330163.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-15T14:53:11.000Z",
+   "image": "https://www.franceinfo.fr/pictures/qeRIIH6OqZJsnhs_wfEbMmRnJxE/0x471:4496x3000/432x243/filters:format(jpg)/2026/12/15/6b212e6d71b49327776875.jpg",
+   "categorie": "Fiscalité",
+   "score": 5
+  },
+  {
+   "id": "cnil-https-www-cnil-fr-fr-rapport-social-unique",
+   "titre": "Rapport social unique",
+   "url": "https://www.cnil.fr/fr/rapport-social-unique",
+   "source": "CNIL",
+   "officiel": true,
+   "date": "2026-12-15T12:00:00.000Z",
+   "categorie": "Numérique",
+   "score": 2
+  },
   {
    "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-taxer-davantage-les-plus-riches-deux-patrons-deux-visions-de-la-just",
    "titre": "Taxer davantage les plus riches : deux patrons, deux visions de la justice fiscale",
@@ -773,106 +873,6 @@
    "source": "Capital",
    "date": "2026-12-07T17:30:00.000Z",
    "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~07~fd2622e7-ef26-461a-89d0-e4233ca0317f.jpg/1200x900/focus-point/504%2C324/budget-2027-sebastien-lecornu-ajoute-700-millions-d-euros-pour-les-lyceens-et-les-etudiants.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-politique-gouvernement-de-sebastien-lecornu-budget-2027-si-personne-au-parlem",
-   "titre": "Interrogé sur un possible recours au 49.3 sur le budget 2027, Sébastien Lecornu affirme qu'il \"prendra\" sa responsabilité \"si personne au Parlement\" ne le fait",
-   "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/budget-2027-si-personne-au-parlement-ne-veut-prendre-sa-responsabilite-s-il-faut-que-je-la-prenne-je-la-prendrai-avertit-sebastien-lecornu_8318526.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-07T16:08:14.000Z",
-   "image": "https://www.franceinfo.fr/pictures/Z2DceL4c1BA3s8U0veNwSM5DKZ8/0x0:8256x4644/432x243/filters:format(jpg)/2026/12/07/6b16d3702ec46668182548.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "capital-https-www-capital-fr-votre-argent-livret-de-partage-taux-reduction-d-impot-ce-que-rapporte-vraiment-l-epargne-so",
-   "titre": "Livret de partage : taux, réduction d'impôt, ce que rapporte vraiment l'épargne solidaire",
-   "url": "https://www.capital.fr/votre-argent/livret-de-partage-taux-reduction-d-impot-ce-que-rapporte-vraiment-l-epargne-solidaire-1532468",
-   "source": "Capital",
-   "date": "2026-12-07T15:00:00.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~07~f3d3a7e9-f0d9-42f1-bd57-8276a1870460.jpg/1200x900/focus-point/957%2C939/livret-de-partage-taux-reduction-d-impot-ce-que-rapporte-vraiment-l-epargne-solidaire.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-07-au-royaume-uni-les-entreprises-subissent-la-hausse-des",
-   "titre": "Au Royaume-Uni, les entreprises subissent la hausse des prix de l’énergie : « Pour économiser sur nos factures, nous faisons la semaine de quatre jours »",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/07/au-royaume-uni-les-entreprises-subissent-la-hausse-des-prix-de-l-energie-pour-economiser-sur-nos-factures-nous-faisons-la-semaine-de-quatre-jours_6819097_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-07T10:00:13.000Z",
-   "image": "https://img.lemde.fr/2026/11/25/141/0/4758/2379/644/322/60/0/ff82a2a_ftp-1-rnbo1aybam4n-2026-11-25t125042z-1517868156-rc2yuoao9973-rtrmadp-3-britain-energy-prices.JPG",
-   "categorie": "Social",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-radio-le-decryptage-eco-sebastien-lecornu-mise-sur-un-49-3-negocie-pou",
-   "titre": "Sébastien Lecornu mise sur un 49.3 négocié pour faire adopter le budget 2027 et éviter la censure",
-   "url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/sebastien-lecornu-mise-sur-un-49-3-negocie-pour-faire-adopter-le-budget-2027-et-eviter-la-censure_8295329.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-07T08:44:28.000Z",
-   "image": "https://www.franceinfo.fr/pictures/L-hzOdys7pUXpTlze4w0fJPia-c/0x62:1200x737/432x243/filters:format(jpg)/2026/12/07/6b1664058237a720875592.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-07-a-pithiviers-l-usine-orgapharm-fragilisee-par-la-concu",
-   "titre": "A Pithiviers, l’usine Orgapharm, fragilisée par la concurrence asiatique et par la hausse des coûts de l’énergie, condamnée à la fermeture",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/07/a-pithiviers-l-usine-orgapharm-fragilisee-par-la-concurrence-asiatique-et-par-la-hausse-des-couts-de-l-energie-condamnee-a-la-fermeture_6819086_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-07T08:30:03.000Z",
-   "image": "https://img.lemde.fr/2026/12/06/408/0/4928/2464/644/322/60/0/5f0d5cd_upload-1-0e4fqesg3jna-afp-20130708-par7604216-v3002-highres.jpg",
-   "categorie": "Social",
-   "score": 4
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-idees-article-2026-12-06-plutot-que-de-pourchasser-les-oligarques-nous-devons-nous",
-   "titre": "« Plutôt que de pourchasser les oligarques, nous devons nous demander comment ces fortunes colossales se constituent, puis modifier les règles qui les permettent »",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/06/plutot-que-de-pourchasser-les-oligarques-nous-devons-nous-demander-comment-ces-fortunes-colossales-se-constituent-puis-modifier-les-regles-qui-les-permettent_6818814_3232.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-06T13:00:04.000Z",
-   "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/373b59e_upload-1-poskrjrwnpsg-frame-819.jpg",
-   "categorie": "Fiscalité",
-   "score": 5
-  },
-  {
-   "id": "capital-https-www-capital-fr-votre-argent-avance-de-credit-d-impot-en-janvier-le-piege-a-eviter-avant-le-10-decembre-la-",
-   "titre": "Avance de crédit d'impôt en janvier : le piège à éviter avant le 10 décembre. La chronique de Jean-Jacques Manceau",
-   "url": "https://www.capital.fr/votre-argent/avance-de-credit-d-impot-en-janvier-le-piege-a-eviter-avant-le-10-decembre-la-chronique-de-jean-jacques-manceau-1532411",
-   "source": "Capital",
-   "date": "2026-12-06T08:00:00.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~04~35e7ef48-ad56-4518-89b6-4fc07a0626f1.jpg/1200x900/focus-point/1379%2C666/avance-de-credit-d-impot-en-janvier-le-piege-a-eviter-avant-le-10-decembre-la-chronique-de-jean-jacques-manceau.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "capital-https-www-capital-fr-conso-colis-non-recu-ou-en-retard-les-recours-pour-etre-rembourse-1532398",
-   "titre": "Colis non reçu ou en retard : les recours pour être remboursé",
-   "url": "https://www.capital.fr/conso/colis-non-recu-ou-en-retard-les-recours-pour-etre-rembourse-1532398",
-   "source": "Capital",
-   "date": "2026-12-06T07:00:00.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~03~ecb72c9a-3258-46b4-b5d9-ac4359079a87.jpg/1200x900/focus-point/1302%2C941/colis-non-recu-ou-en-retard-les-recours-pour-etre-rembourse.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "capital-https-www-capital-fr-economie-politique-csg-tva-fonctionnaires-les-34-propositions-des-patrons-de-croissanceplus",
-   "titre": "CSG, TVA, fonctionnaires : les 34 propositions des patrons de CroissancePlus pour 2027",
-   "url": "https://www.capital.fr/economie-politique/csg-tva-fonctionnaires-les-34-propositions-des-patrons-de-croissanceplus-pour-2027-1532431",
-   "source": "Capital",
-   "date": "2026-12-05T11:00:00.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~04~f40b7283-6291-4b0c-9259-bb6d11f9149f.jpg/1200x900/focus-point/1261%2C625/csg-tva-fonctionnaires-les-34-propositions-des-patrons-de-croissanceplus-pour-2027.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-on-s-est-tire-une-balle-dans-le-pied-comment-la-taxe-sur-les-petits-",
-   "titre": "«On s’est tiré une balle dans le pied» : l’aéroport de Vatry, victime collatérale de la taxe sur les petits colis",
-   "url": "https://www.lefigaro.fr/conjoncture/on-s-est-tire-une-balle-dans-le-pied-comment-la-taxe-sur-les-petits-colis-a-tue-vatry-l-un-des-plus-grands-aeroports-de-france-20261204",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-04T16:28:19.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x1836_crop/2026/12/03/3e3aa6b763618d405c50824a356dec0961f20f4f888020ba61cfb597b5c7b411.jpg",
    "categorie": "Fiscalité",
    "score": 3
   }
