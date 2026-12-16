@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-16T15:57:43.481Z",
+ "majLe": "2026-12-16T23:26:32.266Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -11,7 +11,7 @@
    "nom": "Entreprendre Service-Public",
    "url": "https://www.service-public.fr/abonnements/rss/actu-actu-pro.rss",
    "ok": true,
-   "articles": 3
+   "articles": 2
   },
   {
    "nom": "Compta Online",
@@ -22,7 +22,7 @@
    "nom": "Village de la Justice",
    "url": "https://www.village-justice.com/articles/spip.php?page=backend",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Le Monde du Droit",
@@ -44,7 +44,7 @@
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 4
+   "articles": 1
   },
   {
    "nom": "Le Figaro Économie",
@@ -56,7 +56,7 @@
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 4
+   "articles": 2
   },
   {
    "nom": "Capital",
@@ -76,6 +76,66 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-radio-les-informes-de-france-info-budget-malgre-les-promesses-plus-d-i",
+   "titre": "Budget : malgré les promesses, plus d'impôts en 2027. Les informes du mercredi 16 décembre 2026",
+   "url": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/budget-malgre-les-promesses-plus-d-impots-en-2027-les-informes-du-mercredi-16-decembre-2026_8310297.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-16T19:29:39.000Z",
+   "image": "https://www.franceinfo.fr/pictures/imKZ-j9GETaSPfcAHOq-UKoxyRY/206x72:1073x560/432x243/filters:format(jpg)/2026/12/16/6b22e67b4e792428353037.png",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-budget-2027-ce-que-vous-pourriez-payer-en-plus-sur-les-indemnites-de",
+   "titre": "Budget 2027 : ce que vous pourriez payer en plus sur les indemnités de licenciement et de rupture conventionnelle perçues en 2026",
+   "url": "https://www.lefigaro.fr/conjoncture/budget-2027-ce-que-vous-pourriez-payer-en-plus-sur-les-indemnites-de-licenciement-et-de-rupture-conventionnelle-percues-en-2026-20261216",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-16T19:05:24.000Z",
+   "image": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/16/90058e1dce33dcdc9a6945d3a0c4d7d3bfc2d025859cc4236fe5fe3ed28cf918.jpg",
+   "categorie": "Social",
+   "score": 7
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-medias-si-elle-vise-vincent-bollore-la-hausse-de-la-tva-rate-sa-cible-le-patron-",
+   "titre": "«Si elle vise Vincent Bolloré, la hausse de la TVA rate sa cible» : le patron de Canal+ s’insurge contre le budget 2027",
+   "url": "https://www.lefigaro.fr/medias/si-elle-vise-vincent-bollore-la-hausse-de-la-tva-rate-sa-cible-le-patron-de-canal-s-insurge-contre-le-budget-2027-20261216",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-16T18:53:57.000Z",
+   "image": "https://i.f1g.fr/media/cms/2392x1346_crop/2026/12/16/ed238309e95efa283b77909649e47247130e5ffff8e78bc18f09d22cce891754.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-budget-2027-de-nombreux-senateurs-de-la-droite-et-du-centre-q",
+   "titre": "Budget 2027 : de nombreux sénateurs de la droite et du centre quittent l'hémicycle pour dénoncer la \"mascarade budgétaire\" du gouvernement",
+   "url": "https://www.franceinfo.fr/economie/budget/budget-2027-de-nombreux-senateurs-de-la-droite-et-du-centre-quittent-l-hemicycle-pour-denoncer-la-mascarade-budgetaire-du-gouvernement_8332425.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-16T18:39:27.000Z",
+   "image": "https://www.franceinfo.fr/pictures/PsT43pDhuSR5ZkbaJaLIjIdvJY8/0x0:7482x4208/432x243/filters:format(jpg)/2026/12/16/6b22d185be795915151603.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-16-au-royaume-uni-tous-les-foyers-paieront-une-taxe-pour-",
+   "titre": "Au Royaume-Uni, tous les foyers paieront une taxe pour financer la BBC",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/16/au-royaume-uni-tous-les-foyers-paieront-une-taxe-pour-financer-la-bbc_6822262_3234.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-16T18:30:02.000Z",
+   "image": "https://img.lemde.fr/2026/12/16/1247/0/7922/3961/644/322/60/0/2251caf_ftp-1-1tkvsqtg6yst-4c361ed8e40c432a8976e1cc01595d6e-0-429c15caaafc4828b105c59b0f4f642d.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "village-de-la-justice-https-www-village-justice-com-articles-comment-bien-preparer-concours-enm-48208-html-utm-source-ba",
+   "titre": "Le point sur les prépas pour le concours de l'ENM.",
+   "url": "https://www.village-justice.com/articles/comment-bien-preparer-concours-enm,48208.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+   "source": "Village de la Justice",
+   "date": "2026-12-16T18:30:00.000Z",
+   "image": "https://www.village-justice.com/articles/local/cache-gd2/d8/bdbcf11283257a456afd89f28f9772.jpg?1797442780",
+   "categorie": "Comptabilité & audit",
+   "score": 3
+  },
   {
    "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-16-taxe-de-sejour-a-oleron-l-amende-de-booking-alourdie-e",
    "titre": "Taxe de séjour à Oléron : l’amende de Booking alourdie en appel",
@@ -814,66 +874,6 @@
    "source": "franceinfo Économie",
    "date": "2026-12-09T17:05:42.000Z",
    "image": "https://www.franceinfo.fr/pictures/rozGVkdtwxxGXezWWJYvgyUA3qs/0x0:1024x576/432x243/filters:format(jpg)/2026/12/09/6b19764e70547466125791.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-plafonner-l-abattement-fiscal-des-retraites-a-1-000-euros-n-e",
-   "titre": "Plafonner l'abattement fiscal des retraités à 1 000 euros n'est \"pas si stupide que ça\", estime la Fédération nationale des associations de retraités",
-   "url": "https://www.franceinfo.fr/economie/budget/plafonner-l-abattement-fiscal-des-retraites-a-1-000-euros-n-est-pas-si-stupide-que-ca-estime-la-federation-nationale-des-associations-de-retraites_8321889.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-09T15:43:58.000Z",
-   "image": "https://www.franceinfo.fr/pictures/9nom4Vnb_DfQQsSIwXhasDKoRhU/0x436:4288x2848/432x243/filters:format(jpg)/2026/12/09/6b1976a1a4e71175307747.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-retraite-abaissement-a-1-000-euros-du-plafond-de-l-abattement-fiscal",
-   "titre": "Abaissement à 1 000 euros du plafond de l'abattement fiscal des retraites : qui seraient les perdants et les gagnants ?",
-   "url": "https://www.franceinfo.fr/economie/retraite/abaissement-a-1-000-euros-du-plafond-de-l-abattement-fiscal-des-retraites-qui-seraient-les-perdants-et-les-gagnants_8321709.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-09T15:00:23.000Z",
-   "image": "https://www.franceinfo.fr/pictures/twYa_hlrq5KvFZ8nQRiyWWjDW0U/0x225:4300x2643/432x243/filters:format(jpg)/2026/12/09/6b1962759c3e2502579866.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-idees-article-2026-12-09-cinq-euros-par-jour-de-prison-il-faut-plutot-reorienter-u",
-   "titre": "Cinq euros par jour de prison : « Il faut plutôt réorienter une partie du budget de l’administration pénitentiaire vers une politique sociale de prévention du crime »",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/09/cinq-euros-par-jour-de-prison-il-faut-plutot-reorienter-une-partie-du-budget-de-l-administration-penitentiaire-vers-une-politique-sociale-de-prevention-du-crime_6819801_3232.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-09T14:00:07.000Z",
-   "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/7c79c9c_upload-1-rqkmynu9noh1-frame-1295.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-supprimer-l-abattement-fiscal-des-retraites-tout-comprendre-a-cette-",
-   "titre": "Un avantage «pas justifié» : tout comprendre à l’abattement fiscal des retraités, au cœur d’un bras de fer entre l’exécutif et le RN",
-   "url": "https://www.lefigaro.fr/conjoncture/supprimer-l-abattement-fiscal-des-retraites-tout-comprendre-a-cette-mesure-polemique-qui-seduit-le-gouvernement-20250418",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-09T10:46:48.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/09/14/a5dbd877d9e70d116478331594b1b4f9d448ff4d395e403ffd9c86f3d662bc6b.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-les-decodeurs-article-2026-12-09-evasion-fiscale-la-france-peut-elle-instaurer-un-",
-   "titre": "Evasion fiscale : la France peut-elle instaurer un impôt universel, comme le propose Jean-Luc Mélenchon ?",
-   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/09/evasion-fiscale-la-france-peut-elle-instaurer-un-impot-universel-comme-le-propose-jean-luc-melenchon_6819738_4355770.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-09T05:30:17.000Z",
-   "image": "https://img.lemde.fr/2026/12/05/566/0/8000/4000/644/322/60/0/b597dca_upload-1-hxczt0fr260o-jmug261205051.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-international-article-2026-12-09-le-maire-de-new-york-zohran-mamdani-veut-taxer-le",
-   "titre": "Le maire de New York, Zohran Mamdani, veut taxer les habitants les plus riches pour financer ses programmes sociaux",
-   "url": "https://www.lemonde.fr/international/article/2026/12/09/le-maire-de-new-york-zohran-mamdani-veut-taxer-les-habitants-les-plus-riches-pour-financer-ses-programmes-sociaux_6819619_3210.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-09T00:13:28.000Z",
-   "image": "https://img.lemde.fr/2026/11/11/170/0/2046/1023/644/322/60/0/9d65bd8_ftp-1-gjdcxn4mjwcd-2026-11-11t175507z-2140213670-rc2tloavvywe-rtrmadp-3-usa-veteransday-new-york.JPG",
    "categorie": "Fiscalité",
    "score": 3
   }
