@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-16T01:08:16.245Z",
+ "majLe": "2026-12-16T15:57:43.481Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -11,7 +11,7 @@
    "nom": "Entreprendre Service-Public",
    "url": "https://www.service-public.fr/abonnements/rss/actu-actu-pro.rss",
    "ok": true,
-   "articles": 2
+   "articles": 3
   },
   {
    "nom": "Compta Online",
@@ -38,25 +38,25 @@
    "nom": "CNIL",
    "url": "https://www.cnil.fr/fr/rss.xml",
    "ok": true,
-   "articles": 4
+   "articles": 3
   },
   {
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 3
+   "articles": 4
   },
   {
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 3
+   "articles": 2
   },
   {
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 3
+   "articles": 4
   },
   {
    "nom": "Capital",
@@ -76,6 +76,116 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-16-taxe-de-sejour-a-oleron-l-amende-de-booking-alourdie-e",
+   "titre": "Taxe de séjour à Oléron : l’amende de Booking alourdie en appel",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/16/taxe-de-sejour-a-oleron-l-amende-de-booking-alourdie-en-appel_6822217_3234.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-16T15:09:50.000Z",
+   "image": "https://img.lemde.fr/2026/07/28/500/0/3000/1500/644/322/60/0/fe9f787_upload-1-0u8gqh3rov3p-frame-1192.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-medias-une-decision-difficile-en-grande-bretagne-la-bbc-sera-financee-par-une-ta",
+   "titre": "«Une décision difficile» : en Grande-Bretagne, la BBC sera financée par une taxe universelle à partir de 2028",
+   "url": "https://www.lefigaro.fr/medias/une-decision-difficile-en-grande-bretagne-la-bbc-sera-financee-par-une-taxe-universelle-a-partir-de-2028-20261216",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-16T14:51:33.000Z",
+   "image": "https://i.f1g.fr/media/cms/2748x1546_crop/2026/12/16/b5a75cb1e75cb78d44ef1de3ca525615fb69e61d27126181264453ba681e39c8.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-pouvoir-achat-fin-de-l-avantage-fiscal-pour-les-frais-de-scolarite-a",
+   "titre": "Fin de l'avantage fiscal pour les frais de scolarité, allocation de rentrée scolaire... Le gouvernement cible aussi les familles pour faire des économies",
+   "url": "https://www.franceinfo.fr/economie/pouvoir-achat/fin-de-l-avantage-fiscal-pour-les-frais-de-scolarite-allocation-de-rentree-scolaire-le-gouvernement-cible-aussi-les-familles-pour-faire-des-economies_8331990.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-16T14:41:27.000Z",
+   "image": "https://www.franceinfo.fr/pictures/YCgljE3Cu61DzUEDBa9-8ZCRmws/0x60:1366x829/432x243/filters:format(jpg)/2026/12/16/6b22a2d8a91e6629334033.png",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-radio-bientot-chez-vous-le-japon-supprime-pour-deux-ans-la-tva-aliment",
+   "titre": "Le Japon supprime pour deux ans la TVA alimentaire",
+   "url": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/le-japon-supprime-pour-deux-ans-la-tva-alimentaire_8310306.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-16T12:19:32.000Z",
+   "image": "https://www.franceinfo.fr/pictures/wzyHOQnkk8j54_iu0Yren2cWQg0/0x100:1920x1180/432x243/filters:format(jpg)/2026/12/16/6b22811d08df8226711438.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-argent-article-2026-12-16-location-touristique-pourquoi-multiplier-les-plateformes",
+   "titre": "Location touristique : pourquoi multiplier les plateformes peut augmenter votre imposition",
+   "url": "https://www.lemonde.fr/argent/article/2026/12/16/location-touristique-pourquoi-multiplier-les-plateformes-peut-augmenter-votre-imposition_6822192_1657007.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-16T12:00:14.000Z",
+   "image": "https://img.lemde.fr/2025/08/06/125/0/1500/750/644/322/60/0/bf47632_upload-1-js5btkc9j7ey-lmargent160.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "cnil-https-www-cnil-fr-fr-fantomapp-un-an-pour-accompagner-les-jeunes",
+   "titre": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
+   "url": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
+   "source": "CNIL",
+   "officiel": true,
+   "date": "2026-12-16T12:00:00.000Z",
+   "categorie": "Numérique",
+   "score": 2
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-magazine-franceinfo-l-invite-politique-le-7-40-franceinfo-du-mercredi-",
+   "titre": "Budget 2027 : \"Il y a eu des discussions, mais pas de négociations avec le RN\", affirme Laurent Panifous, ministre des Relations avec le Parlement",
+   "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-mercredi-16-decembre-2026_8300505.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-16T11:40:42.000Z",
+   "image": "https://www.franceinfo.fr/pictures/cQhKmah5SbTMzoypHPfu1Ax7IX4/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/16/6b2282d1ed0e3927367100.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-les-decodeurs-article-2026-12-16-affaire-cumcum-l-administration-fiscale-confortee",
+   "titre": "Dans l’affaire « Cumcum », une fraude à l’impôt sur les dividendes, une victoire nette pour l’administration fiscale face à la Société générale",
+   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/affaire-cumcum-l-administration-fiscale-confortee-face-a-la-societe-generale_6822187_4355770.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-16T11:30:05.000Z",
+   "image": "https://img.lemde.fr/2026/12/16/684/0/8192/4096/644/322/60/0/85ae39f_upload-1-7dtkvyu1dyxz-afp-20230914-33v46fy-v1-highres-francebusinessarchitectureladefence.jpg",
+   "categorie": "Fiscalité",
+   "score": 7
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-16-le-patron-de-palantir-alex-karp-grand-pourfendeur-de-l",
+   "titre": "Alex Karp, le fondateur de Palentir qui méprise l’Europe pour mieux s’y réfugier",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/16/le-patron-de-palantir-alex-karp-grand-pourfendeur-de-l-europe-se-fait-batir-une-villa-de-luxe-au-liechtenstein_6822169_3234.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-16T09:00:06.000Z",
+   "image": "https://img.lemde.fr/2026/12/14/179/0/7885/3942/644/322/60/0/665c8b5_upload-1-fo5ddvyuhj49-afp-20260929-c9q67pw-v1-highres-776570600.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-politique-budget-2027-sebastien-lecornu-doit-affronter-quatre-nouvelles-motions-",
+   "titre": "Budget 2027 : Sébastien Lecornu doit affronter quatre nouvelles motions de censure ce mercredi",
+   "url": "https://www.lefigaro.fr/politique/budget-2027-sebastien-lecornu-doit-affronter-quatre-nouvelles-motions-de-censure-ce-mercredi-20261216",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-16T08:28:00.000Z",
+   "image": "https://i.f1g.fr/media/cms/orig/2026/12/16/f13d7280e3c8ca9fb1b2a13aa221b456a4fd3c28ba66bbcf2f8ac5860d1fe408.JPG",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-budget-le-president-du-senat-denonce-une-rupture-de-confiance",
+   "titre": "Budget : le président du Sénat dénonce une \"rupture de confiance\" avec le gouvernement, \"ce budget ne nous convient pas\"",
+   "url": "https://www.franceinfo.fr/economie/budget/budget-le-president-du-senat-denonce-une-rupture-de-confiance-avec-le-gouvernement-ce-budget-ne-nous-convient-pas_8331498.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-16T07:57:18.000Z",
+   "image": "https://www.franceinfo.fr/pictures/HloPSsdE5DFFTbjNa9ybjO_jkYw/56x0:972x515/432x243/filters:format(jpg)/2026/12/16/6b22428fe7313488838192.png",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-budget-2027-impots-taxes-qui-va-payer-le-plus-8330844-html-xt",
    "titre": "Budget 2027 : impôts, taxes... Qui va payer le plus ?",
@@ -175,6 +285,17 @@
    "date": "2026-12-15T12:00:00.000Z",
    "categorie": "Numérique",
    "score": 2
+  },
+  {
+   "id": "entreprendre-service-public-https-entreprendre-service-public-gouv-fr-actualites-a19190-xtor-rss-112",
+   "titre": "Les micro-entrepreneurs ne peuvent pas payer l’Urssaf par carte bancaire au-delà de 1 000 euros",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A19190?xtor=RSS-112",
+   "source": "Entreprendre Service-Public",
+   "officiel": true,
+   "date": "2026-12-14T23:00:00.000Z",
+   "image": "https://www.service-public.gouv.fr/webapp/images/actu/extralarge/null",
+   "categorie": "Social",
+   "score": 3
   },
   {
    "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-taxer-davantage-les-plus-riches-deux-patrons-deux-visions-de-la-just",
@@ -753,126 +874,6 @@
    "source": "Le Monde Économie",
    "date": "2026-12-09T00:13:28.000Z",
    "image": "https://img.lemde.fr/2026/11/11/170/0/2046/1023/644/322/60/0/9d65bd8_ftp-1-gjdcxn4mjwcd-2026-11-11t175507z-2140213670-rc2tloavvywe-rtrmadp-3-usa-veteransday-new-york.JPG",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-abattement-des-retraites-rabote-662-000-nouveaux-foyers-s-acquittera",
-   "titre": "Abattement des retraités raboté : 662.000 nouveaux foyers s’acquitteraient de l’impôt sur le revenu",
-   "url": "https://www.lefigaro.fr/conjoncture/abattement-des-retraites-rabote-662-000-nouveaux-foyers-s-acquitteraient-de-l-impot-sur-le-revenu-20261208",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-08T19:56:53.000Z",
-   "image": "https://i.f1g.fr/media/cms/2935x1651_crop/2026/12/08/c19ebce31b70e139100085107e6874f32a98ae2d2536feb44342b4f7a086a2a1.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-budget-de-la-secu-2027-avec-le-recours-au-49-3-que-devrait-prevoir-l",
-   "titre": "Budget de la Sécu 2027 : avec le recours au 49.3, que devrait prévoir la copie finale du gouvernement pour les retraités ?",
-   "url": "https://www.lefigaro.fr/conjoncture/budget-de-la-secu-2027-avec-le-recours-au-49-3-que-devrait-prevoir-la-copie-finale-du-gouvernement-pour-les-retraites-20261208",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-08T17:13:58.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/08/3378b5758e48fae5a5ea0e69df0f1b21c56002da7228c1fce196c5d9a4977fce.jpg",
-   "categorie": "Fiscalité",
-   "score": 5
-  },
-  {
-   "id": "cnil-https-www-cnil-fr-fr-paname",
-   "titre": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
-   "url": "https://www.cnil.fr/fr/paname",
-   "source": "CNIL",
-   "officiel": true,
-   "date": "2026-12-08T12:00:00.000Z",
-   "categorie": "Numérique",
-   "score": 2
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-idees-article-2026-12-08-l-amerique-fait-le-deuil-de-warren-buffett-comme-la-franc",
-   "titre": "« L’Amérique fait le deuil de Warren Buffett comme la France célébrerait le père Grandet, le personnage de Balzac »",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/08/l-amerique-fait-le-deuil-de-warren-buffett-comme-la-france-celebrerait-le-pere-grandet-le-personnage-de-balzac_6819443_3232.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-08T09:00:14.000Z",
-   "image": "https://img.lemde.fr/2026/12/02/921/0/5526/2763/644/322/60/0/093147c_ftp-1-o3dgwznxd41j-afp-d9av8lh.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-vie-au-travail-article-2026-12-08-l-ancrage-des-multinationales-est-devenu-un-enje",
-   "titre": "« L’ancrage des multinationales est devenu un enjeu géopolitique »",
-   "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/08/l-ancrage-des-multinationales-est-devenu-un-enjeu-geopolitique_6819397_6768900.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-08T05:00:38.000Z",
-   "image": "https://img.lemde.fr/2023/04/17/500/0/3000/1500/644/322/60/0/86f462e_1681719505156-argent-01.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-argent-article-2026-12-08-investir-en-bourse-pourquoi-le-plan-d-epargne-en-actions",
-   "titre": "Investir en Bourse : pourquoi le plan d’épargne en actions attire de plus en plus de Français",
-   "url": "https://www.lemonde.fr/argent/article/2026/12/08/investir-en-bourse-pourquoi-le-plan-d-epargne-en-actions-attire-de-plus-en-plus-de-francais_6819390_1657007.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-08T05:00:06.000Z",
-   "image": "https://img.lemde.fr/2026/12/03/397/0/2634/1317/644/322/60/0/d32d97f_upload-1-dj0mrornaqmj-monde-stocksavingsplan-final2.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "entreprendre-service-public-https-entreprendre-service-public-gouv-fr-actualites-a18665-xtor-rss-112",
-   "titre": "Critère d’ancienneté et CSE : mise en conformité au 31 décembre 2026",
-   "url": "https://entreprendre.service-public.gouv.fr/actualites/A18665?xtor=RSS-112",
-   "source": "Entreprendre Service-Public",
-   "officiel": true,
-   "date": "2026-12-07T23:00:00.000Z",
-   "categorie": "Social",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-politique-budget-2027-nous-sommes-conscients-du-risque-que-ferait-courir-la-c",
-   "titre": "Budget 2027 : \"Nous sommes conscients du risque que ferait courir la chute d'un gouvernement à quelques semaines du premier tour de l'élection présidentielle\", assure Jordan Bardella",
-   "url": "https://www.franceinfo.fr/politique/budget-2027-nous-sommes-conscients-du-risque-que-ferait-courir-la-chute-d-un-gouvernement-a-quelques-semaines-du-premier-tour-de-l-election-presidentielle-assure-jordan-bardella_8318937.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-07T21:27:36.000Z",
-   "image": "https://www.franceinfo.fr/pictures/jUPjDrY0bCxVzGZIpL6AwauEfeI/0x0:1081x608/432x243/filters:format(jpg)/2026/12/07/6b172486d7901404546173.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-la-redistribution-a-evite-a-4-millions-de-personnes-de-vivre-dans-la",
-   "titre": "La redistribution des richesses par les aides sociales et la fiscalité a évité à 4 millions de personnes d'être sous le seuil de pauvreté en 2024",
-   "url": "https://www.franceinfo.fr/economie/la-redistribution-a-evite-a-4-millions-de-personnes-de-vivre-dans-la-pauvrete-en-2024-en-france-hexagonale_8318736.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-07T19:27:05.000Z",
-   "image": "https://www.franceinfo.fr/pictures/8uof2qfCWTWbJj1OtyOX2o2DsoU/0x590:3421x2515/432x243/filters:format(jpg)/2026/12/07/6b16edcf01af3722889134.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-budget-le-gouvernement-aurait-tranche-en-faveur-d-une-reindexation-t",
-   "titre": "Budget : le gouvernement aurait tranché en faveur d’une réindexation totale des pensions de retraite",
-   "url": "https://www.lefigaro.fr/conjoncture/budget-le-gouvernement-aurait-tranche-en-faveur-d-une-reindexation-totale-des-pensions-de-retraite-20261207",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-07T19:08:00.000Z",
-   "image": "https://i.f1g.fr/media/cms/orig/2026/12/07/ffc43f439f660c29caa1a79279725dc43486fbb6e616216d17b62041bae833b0.JPG",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-societe-article-2026-12-07-pauvrete-en-france-la-redistribution-a-permis-de-proteg",
-   "titre": "Pauvreté en France : la redistribution a permis de protéger 4,1 millions de personnes en 2024, selon la Drees",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/07/pauvrete-en-france-la-redistribution-a-permis-de-proteger-4-1-millions-de-personnes-en-2024-selon-la-drees_6819159_3224.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-07T18:03:49.000Z",
-   "image": "https://img.lemde.fr/2026/12/03/625/0/7490/3745/644/322/60/0/de832f4_ftp-1-9eachwjiddj4-afp-d9cv87w.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "capital-https-www-capital-fr-economie-politique-budget-2027-sebastien-lecornu-ajoute-700-millions-d-euros-pour-les-lycee",
-   "titre": "Budget 2027 : Sébastien Lecornu ajoute 700 millions d'euros pour les lycéens et les étudiants",
-   "url": "https://www.capital.fr/economie-politique/budget-2027-sebastien-lecornu-ajoute-700-millions-d-euros-pour-les-lyceens-et-les-etudiants-1532483",
-   "source": "Capital",
-   "date": "2026-12-07T17:30:00.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~07~fd2622e7-ef26-461a-89d0-e4233ca0317f.jpg/1200x900/focus-point/504%2C324/budget-2027-sebastien-lecornu-ajoute-700-millions-d-euros-pour-les-lyceens-et-les-etudiants.jpg",
    "categorie": "Fiscalité",
    "score": 3
   }
