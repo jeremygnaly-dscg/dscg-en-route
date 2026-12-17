@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-17T11:39:42.266Z",
+ "majLe": "2026-12-17T21:11:39.717Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -22,7 +22,7 @@
    "nom": "Village de la Justice",
    "url": "https://www.village-justice.com/articles/spip.php?page=backend",
    "ok": true,
-   "articles": 2
+   "articles": 0
   },
   {
    "nom": "Le Monde du Droit",
@@ -38,13 +38,13 @@
    "nom": "CNIL",
    "url": "https://www.cnil.fr/fr/rss.xml",
    "ok": true,
-   "articles": 3
+   "articles": 2
   },
   {
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 1
+   "articles": 2
   },
   {
    "nom": "Le Figaro Économie",
@@ -56,7 +56,7 @@
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 1
+   "articles": 2
   },
   {
    "nom": "Capital",
@@ -76,6 +76,56 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-budget-2027-le-gouvernement-veut-taxer-les-indemnites-de-lice",
+   "titre": "Budget 2027 : le gouvernement veut taxer les indemnités de licenciement au-delà de 48 060 euros",
+   "url": "https://www.franceinfo.fr/economie/budget/budget-2027-le-gouvernement-veut-taxer-les-indemnites-de-licenciement-au-dela-de-48-060-euros_8334123.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-17T20:22:37.000Z",
+   "image": "https://www.franceinfo.fr/pictures/VYufgN0UiTXJhgNUqfOBX7gQqzE/0x0:1520x855/432x243/filters:format(jpg)/2026/12/17/6b24443e0635a577696196.jpg",
+   "categorie": "Social",
+   "score": 7
+  },
+  {
+   "id": "capital-https-www-capital-fr-immobilier-apl-2027-le-gel-confirme-ce-qui-change-pour-les-etudiants-1532757",
+   "titre": "APL 2027 : le gel confirmé, ce qui change pour les étudiants",
+   "url": "https://www.capital.fr/immobilier/apl-2027-le-gel-confirme-ce-qui-change-pour-les-etudiants-1532757",
+   "source": "Capital",
+   "date": "2026-12-17T18:23:03.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~17~65aef560-77c2-4b2e-b97e-3f8b2559b46b.jpg/1200x900/focus-point/849%2C950/apl-2027-le-gel-confirme-ce-qui-change-pour-les-etudiants.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-edito-budget-2027-avez-vous-deja-vu-un-senateur-centriste-en-",
+   "titre": "ÉDITO. Budget 2027 : avez-vous déjà vu un sénateur centriste en colère ?",
+   "url": "https://www.franceinfo.fr/economie/budget/edito-budget-2027-avez-vous-deja-vu-un-senateur-centriste-en-colere_8333709.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-17T14:18:58.000Z",
+   "image": "https://www.franceinfo.fr/pictures/3z3uJhu7SJCsOKq1r5hRFIFxI9s/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/17/6b23ee5b04236178240927.png",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-idees-article-2026-12-17-autoroutes-le-peage-est-il-devenu-un-impot-que-personne-n",
+   "titre": "Autoroutes : « Le péage est-il devenu un impôt que personne n’a voté ? »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/17/autoroutes-le-peage-est-il-devenu-un-impot-que-personne-n-a-vote_6822551_3232.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-17T14:00:09.000Z",
+   "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/42f3164_upload-1-wxnr86mtjzcp-frame-1290.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-17-au-bresil-lula-degaine-sa-taxe-contre-les-plateformes-",
+   "titre": "Au Brésil, Lula dégaine sa taxe contre les plateformes numériques",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/17/au-bresil-lula-degaine-sa-taxe-contre-les-plateformes-numeriques_6822545_3234.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-17T13:00:04.000Z",
+   "image": "https://img.lemde.fr/2026/12/17/188/0/8256/4128/644/322/60/0/83c06dd_upload-1-c3r077tfdgrx-afp-20261215-e2l929d-v1-highres-776603215.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "village-de-la-justice-https-www-village-justice-com-articles-licenciement-verbal-plus-projet-une-decision-irrevocable-em",
    "titre": "Licenciement verbal : plus qu'un projet, une décision irrévocable de l'employeur. Par Jonathan Kochel, Avocat.",
@@ -824,56 +874,6 @@
    "source": "Le Monde Économie",
    "date": "2026-12-10T13:00:00.000Z",
    "image": "https://img.lemde.fr/2026/11/16/986/0/5906/2953/644/322/60/0/d7c8eac_upload-1-grrp7mcb50io-camillegharbi-le-monde-rosa-parks-7642.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "cnil-https-www-cnil-fr-fr-mise-en-demeure-dgfip",
-   "titre": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
-   "url": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
-   "source": "CNIL",
-   "officiel": true,
-   "date": "2026-12-10T12:00:00.000Z",
-   "categorie": "Fiscalité",
-   "score": 5
-  },
-  {
-   "id": "economie-gouv-fr-https-www-economie-gouv-fr-entreprises-gerer-son-entreprise-au-quotidien-assurer-sa-cybersecurite-et-la",
-   "titre": "Comment assurer la sécurité économique de son entreprise ?",
-   "url": "https://www.economie.gouv.fr/entreprises/gerer-son-entreprise-au-quotidien/assurer-sa-cybersecurite-et-la-protection-de-ses-donnees/comment-assurer-la-securite-economique-de-son",
-   "source": "economie.gouv.fr",
-   "officiel": true,
-   "date": "2026-12-10T11:14:51.000Z",
-   "categorie": "Finance",
-   "score": 4
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-secteur-high-tech-piratage-du-fisc-la-cnil-met-en-demeure-la-direction-generale-",
-   "titre": "Piratage du Fisc : la Cnil met en demeure la Direction générale des finances publiques pour «de nombreux manquements»",
-   "url": "https://www.lefigaro.fr/secteur/high-tech/piratage-du-fisc-la-cnil-met-en-demeure-la-direction-generale-des-finances-publiques-pour-de-nombreux-manquements-20261210",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-10T11:10:04.000Z",
-   "image": "https://i.f1g.fr/media/cms/orig/2026/12/10/606c8cbc0d34f6a70df33df23d9b8b576e8bf1974bae897d861e0418b16b4039.JPG",
-   "categorie": "Fiscalité",
-   "score": 5
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-international-article-2026-12-10-l-ue-veut-mieux-controler-la-conformite-des-petit",
-   "titre": "L’UE veut mieux contrôler la conformité des « petits colis » importés et propose une nouvelle taxe",
-   "url": "https://www.lemonde.fr/international/article/2026/12/10/l-ue-veut-mieux-controler-la-conformite-des-petits-colis-importes-et-propose-une-nouvelle-taxe_6820308_3210.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-10T10:37:43.000Z",
-   "image": "https://img.lemde.fr/2026/12/10/161/0/5971/2985/644/322/60/0/1c15d9f_upload-1-rduyijm5ek6o-afp-20251112-83u83kf-v1-highres-franceeconomytransportdhl.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conso-bientot-une-taxe-de-plus-sur-les-petits-colis-le-plan-de-l-ue-pour-renforc",
-   "titre": "Bientôt une taxe de plus sur les petits colis ? Le plan de l’UE pour renforcer les contrôles",
-   "url": "https://www.lefigaro.fr/conso/bientot-une-taxe-de-plus-sur-les-petits-colis-le-plan-de-l-ue-pour-renforcer-les-controles-20261210",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-10T10:15:42.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/10/20d2f2ddb9005bad7f4829559955d2b3ec75c10d97ecb9484e7af0cf7a2a616a.jpg",
    "categorie": "Fiscalité",
    "score": 3
   }
