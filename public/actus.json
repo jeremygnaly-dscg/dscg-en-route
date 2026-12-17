@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-16T23:26:32.266Z",
+ "majLe": "2026-12-17T11:39:42.266Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -22,7 +22,7 @@
    "nom": "Village de la Justice",
    "url": "https://www.village-justice.com/articles/spip.php?page=backend",
    "ok": true,
-   "articles": 1
+   "articles": 2
   },
   {
    "nom": "Le Monde du Droit",
@@ -50,19 +50,19 @@
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 2
+   "articles": 0
   },
   {
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 2
+   "articles": 1
   },
   {
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 0
+   "articles": 1
   }
  ],
  "images": {
@@ -76,6 +76,56 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "village-de-la-justice-https-www-village-justice-com-articles-licenciement-verbal-plus-projet-une-decision-irrevocable-em",
+   "titre": "Licenciement verbal : plus qu'un projet, une décision irrévocable de l'employeur. Par Jonathan Kochel, Avocat.",
+   "url": "https://www.village-justice.com/articles/licenciement-verbal-plus-projet-une-decision-irrevocable-employeur,60706.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+   "source": "Village de la Justice",
+   "date": "2026-12-17T11:30:00.000Z",
+   "image": "https://www.village-justice.com/articles/local/cache-gd2/ce/dd4c0c963a3b5f3bfc1329b4069d66.jpg?1797503404",
+   "categorie": "Social",
+   "score": 4
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-idees-article-2026-12-17-autoroutes-le-prix-de-la-defiance-entre-l-etat-et-les-exp",
+   "titre": "Autoroutes : le prix de la défiance entre l’Etat et les exploitants privés",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/17/autoroutes-le-prix-de-la-defiance-entre-l-etat-et-les-exploitants-prives_6822529_3232.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-17T11:00:03.000Z",
+   "image": "https://img.lemde.fr/2026/07/14/458/0/5500/2750/644/322/60/0/ff844c5_ftp-1-yqaab1j53kyk-2026-07-14t141123z-808486358-rc2pdma1s0ib-rtrmadp-3-europe-weather-france-wildfire.JPG",
+   "categorie": "Fiscalité",
+   "score": 5
+  },
+  {
+   "id": "village-de-la-justice-https-www-village-justice-com-articles-factures-fictives-fausses-factures-amende-article-1737-cgi-",
+   "titre": "Factures fictives et fausses factures : l'amende de 50 % de l'article 1737 du CGI ne frappe que celui qui délivre la facture. Par Frédéric Naïm, Avocat.",
+   "url": "https://www.village-justice.com/articles/factures-fictives-fausses-factures-amende-article-1737-cgi-frappe-que-celui-qui,60699.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+   "source": "Village de la Justice",
+   "date": "2026-12-17T11:00:00.000Z",
+   "image": "https://www.village-justice.com/articles/local/cache-gd2/06/4fb5ff7af118f923f54b68f48567b4.jpg?1794553203",
+   "categorie": "Comptabilité & audit",
+   "score": 6
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-mauvaise-surprise-pour-les-salaries-en-situation-de-licenciem",
+   "titre": "Mauvaise surprise pour les salariés en situation de licenciement ou de rupture conventionnelle : le gouvernement veut instaurer une taxe sur les indemnités... et la rendre rétroactive",
+   "url": "https://www.franceinfo.fr/economie/budget/mauvaise-surprise-pour-les-salaries-en-situation-de-licenciement-ou-de-rupture-conventionnelle-le-gouvernement-veut-instaurer-une-taxe-sur-les-indemnites-et-la-rendre-retroactive_8333109.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-17T09:38:46.000Z",
+   "image": "https://www.franceinfo.fr/pictures/WoqmSW5B8XRt9cUEJhRPpSSPXSY/0x0:1200x675/432x243/filters:format(jpg)/2026/12/17/6b239fa0d33ae760254377.jpg",
+   "categorie": "Social",
+   "score": 7
+  },
+  {
+   "id": "capital-https-www-capital-fr-votre-argent-introduction-en-bourse-ipo-comment-acheter-des-actions-quand-on-est-particulie",
+   "titre": "Introduction en Bourse (IPO) : comment acheter des actions quand on est particulier",
+   "url": "https://www.capital.fr/votre-argent/introduction-en-bourse-ipo-comment-acheter-des-actions-quand-on-est-particulier-1532693",
+   "source": "Capital",
+   "date": "2026-12-17T05:45:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~15~af3f7dfd-abc2-425c-a600-87112e76500c.jpg/1200x900/focus-point/1100%2C769/introduction-en-bourse-ipo-comment-acheter-des-actions-quand-on-est-particulier.jpg",
+   "categorie": "Fiscalité",
+   "score": 5
+  },
   {
    "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-radio-les-informes-de-france-info-budget-malgre-les-promesses-plus-d-i",
    "titre": "Budget : malgré les promesses, plus d'impôts en 2027. Les informes du mercredi 16 décembre 2026",
@@ -824,56 +874,6 @@
    "source": "Le Figaro Économie",
    "date": "2026-12-10T10:15:42.000Z",
    "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/10/20d2f2ddb9005bad7f4829559955d2b3ec75c10d97ecb9484e7af0cf7a2a616a.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-croissance-proche-de-zero-deficit-incontrolable-la-france-en-zone-a-",
-   "titre": "Croissance proche de zéro, déficit incontrôlable : la France en zone à risque",
-   "url": "https://www.lefigaro.fr/conjoncture/croissance-proche-de-zero-deficit-incontrolable-la-france-en-zone-a-risque-20261209",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-10T09:58:12.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/09/98c714ef02393bffe4e421b224fc84ba206ecedbbd8e858afc3d85a5597b16af.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-budget-2027-que-sont-les-avoirs-en-desherence-ces-comptes-oublies-de",
-   "titre": "Budget 2027 : que sont les «avoirs en déshérence», ces comptes oubliés des Français qui suscitent l’appétit du gouvernement ?",
-   "url": "https://www.lefigaro.fr/conjoncture/budget-2027-que-sont-les-avoirs-en-desherence-ces-comptes-oublies-des-francais-qui-suscitent-l-appetit-du-gouvernement-20261005",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-10T09:32:27.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/10/05/3d493807bca9cc8321be02706eda7a187c51a227ef2985e22295efa7fd4f2a28.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "capital-https-www-capital-fr-economie-politique-budget-2027-la-cmp-echoue-sebastien-lecornu-face-au-mur-des-493-1532556",
-   "titre": "Budget 2027 : la CMP échoue, Sébastien Lecornu face au mur des 49.3",
-   "url": "https://www.capital.fr/economie-politique/budget-2027-la-cmp-echoue-sebastien-lecornu-face-au-mur-des-493-1532556",
-   "source": "Capital",
-   "date": "2026-12-10T06:25:23.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~10~d727b47e-adc6-46ff-bd55-30fc94c9442f.jpg/1200x900/focus-point/1930%2C660/budget-2027-la-cmp-echoue-sebastien-lecornu-face-au-mur-des-49-3.jpg",
-   "categorie": "Fiscalité",
-   "score": 5
-  },
-  {
-   "id": "capital-https-www-capital-fr-immobilier-budget-2027-lmnp-jeanbrun-plus-values-immobilieres-ce-que-le-vote-final-du-senat",
-   "titre": "Budget 2027 : LMNP, Jeanbrun, plus-values immobilières, ce que le vote final du Sénat laisse en suspens",
-   "url": "https://www.capital.fr/immobilier/budget-2027-lmnp-jeanbrun-plus-values-immobilieres-ce-que-le-vote-final-du-senat-laisse-en-suspens-1532549",
-   "source": "Capital",
-   "date": "2026-12-09T18:28:08.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~09~38e0f469-4472-4d41-92dd-c4860d107e3e.jpg/1200x900/quality/80/budget-2027-lmnp-jeanbrun-plus-values-immobilieres-ce-que-le-vote-final-du-senat-laisse-en-suspens.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-le-rn-voulait-il-supprimer-en-2024-la-niche-fiscale-des-retra",
-   "titre": "Le RN voulait-il supprimer en 2024 la niche fiscale des retraités qu'il veut désormais sacraliser sous peine de censurer le gouvernement ?",
-   "url": "https://www.franceinfo.fr/economie/budget/le-rn-voulait-il-supprimer-en-2024-la-niche-fiscale-des-retraites-qu-il-veut-desormais-sacraliser-sous-peine-de-censurer-le-gouvernement_8321811.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-09T17:05:42.000Z",
-   "image": "https://www.franceinfo.fr/pictures/rozGVkdtwxxGXezWWJYvgyUA3qs/0x0:1024x576/432x243/filters:format(jpg)/2026/12/09/6b19764e70547466125791.jpg",
    "categorie": "Fiscalité",
    "score": 3
   }
