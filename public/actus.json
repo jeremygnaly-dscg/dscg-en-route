@@ -1,11 +1,11 @@
 {
- "majLe": "2026-12-17T21:11:39.717Z",
+ "majLe": "2026-12-18T11:16:50.914Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
    "url": "https://www.economie.gouv.fr/rss/toutesactualites",
    "ok": true,
-   "articles": 1
+   "articles": 2
   },
   {
    "nom": "Entreprendre Service-Public",
@@ -38,19 +38,19 @@
    "nom": "CNIL",
    "url": "https://www.cnil.fr/fr/rss.xml",
    "ok": true,
-   "articles": 2
+   "articles": 3
   },
   {
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 2
+   "articles": 1
   },
   {
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 0
+   "articles": 2
   },
   {
    "nom": "franceinfo Économie",
@@ -62,7 +62,7 @@
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 1
+   "articles": 0
   }
  ],
  "images": {
@@ -76,6 +76,56 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-en-direct-budget-2027-sebastien-lecornu-article-49-3-impots-mesures-",
+   "titre": "EN DIRECT - Budget 2027 : Sébastien Lecornu face aux ultimes motions de censure, l’adoption définitive des textes en passe d’être entérinée",
+   "url": "https://www.lefigaro.fr/conjoncture/en-direct-budget-2027-sebastien-lecornu-article-49-3-impots-mesures-retraites-contrats-indemnites-rupture-20261218",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-18T10:29:03.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/18/3b7969da27d766456d8c364cf5c79c862b31674a805e49d6909b2ab701a1ba58.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-politique-taxe-sur-les-indemnites-de-licenciement-au-dela-de-48-060-euros-bea",
+   "titre": "Taxe sur les indemnités de licenciement au-delà de 48 060 euros : \"Beaucoup de gens se sentent concernés, en réalité, 95% ne le sont pas\", assure David Amiel, ministre des Comptes publics",
+   "url": "https://www.franceinfo.fr/politique/taxe-sur-les-indemnites-de-licenciement-au-dela-de-48-060-euros-beaucoup-de-gens-se-sentent-concernes-en-realite-95-ne-le-sont-pas-assure-david-amiel-ministre-des-comptes-publics_8334678.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-18T08:07:16.000Z",
+   "image": "https://www.franceinfo.fr/pictures/-3bJIryrsQjsuRfSIB6tEVhDkTw/0x30:1239x726/432x243/filters:format(jpg)/2026/12/18/6b24e995685a9621302979.jpg",
+   "categorie": "Fiscalité",
+   "score": 6
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-emmanuel-moulin-au-figaro-l-ajustement-budgetaire-passe-tres-largeme",
+   "titre": "Emmanuel Moulin au Figaro : « L’ajustement budgétaire passe très largement par des hausses d’impôts, il faut rééquilibrer »",
+   "url": "https://www.lefigaro.fr/conjoncture/emmanuel-moulin-au-figaro-l-ajustement-budgetaire-passe-tres-largement-par-des-hausses-d-impots-il-faut-reequilibrer-20261218",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-18T07:29:36.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x2002_crop/2026/12/18/9805eb97aac58982f379e935cbdeeb597bb59a75174aab1b7b67ba2f4c58f123.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-radio-le-decryptage-eco-retraites-etudiants-entreprises-ce-qui-va-chan",
+   "titre": "Retraités, étudiants, entreprises... Ce qui va changer avec l'adoption du budget 2027",
+   "url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/retraites-etudiants-entreprises-ce-qui-va-changer-avec-l-adoption-du-budget-2027_8313543.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-18T07:14:04.000Z",
+   "image": "https://www.franceinfo.fr/pictures/dmfHEPwDkhcYO82tkNWB4TVNsM0/0x208:4000x2458/432x243/filters:format(jpg)/2026/12/18/6b24d94957508043166884.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-idees-article-2026-12-18-la-taxation-des-plus-hauts-patrimoines-est-a-la-fois-nece",
+   "titre": "« La taxation des plus hauts patrimoines est à la fois nécessaire et juste »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/18/la-taxation-des-plus-hauts-patrimoines-est-a-la-fois-necessaire-et-juste_6822773_3232.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-18T05:47:44.000Z",
+   "image": "https://img.lemde.fr/2025/01/17/6/0/4371/2185/644/322/60/0/34b052b_ftp-import-images-1-7g42vfxq2b19-2025-01-17t102354z-1175087521-rc2lbcavjsgd-rtrmadp-3-france-politics.JPG",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-budget-2027-le-gouvernement-veut-taxer-les-indemnites-de-lice",
    "titre": "Budget 2027 : le gouvernement veut taxer les indemnités de licenciement au-delà de 48 060 euros",
@@ -825,56 +875,6 @@
    "date": "2026-12-10T19:52:19.000Z",
    "image": "https://www.franceinfo.fr/pictures/Tms8m5BOCopSlK5eOpulF257L0U/0x32:902x539/432x243/filters:format(jpg)/2026/12/10/6b1b023f0b57b962763985.jpg",
    "categorie": "Social",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-social-hausse-des-pensions-baisse-de-l-abattement-fiscal-ces-retraites-qui-seron",
-   "titre": "Hausse des pensions, baisse de l’abattement fiscal : ces retraités qui seront perdants en 2027",
-   "url": "https://www.lefigaro.fr/social/hausse-des-pensions-baisse-de-l-abattement-fiscal-ces-retraites-qui-seront-perdants-en-2027-20261210",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-10T19:20:43.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/10/f5312d5d735e3b7c34295eabe802b5323e89184f3be397268589163a4fa41285.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-magazine-franceinfo-avant-le-20h-potentielle-censure-du-budget-par-le-",
-   "titre": "Potentielle censure du budget par le RN : \"pas très responsable de faire ce chantage à ce moment de l'histoire de notre pays\", estime la porte-parole de Gabriel Attal",
-   "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/potentielle-censure-du-budget-par-le-rn-pas-tres-responsable-de-faire-ce-chantage-a-ce-moment-de-l-histoire-de-notre-pays-estime-la-porte-parole-de-gabriel-attal_8324115.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-10T18:50:22.000Z",
-   "image": "https://www.franceinfo.fr/pictures/uUAWwoiixNE_74ezQnB0Q676Ffo/0x22:1006x587/432x243/filters:format(jpg)/2026/12/10/6b1af3b67b67a271252242.png",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-info-franceinfo-budget-2027-ce-que-le-rn-reclame-pour-preserv",
-   "titre": "INFO FRANCEINFO. Budget 2027 : ce que le RN réclame pour préserver la niche fiscale des retraités",
-   "url": "https://www.franceinfo.fr/economie/budget/info-franceinfo-budget-2027-ce-que-le-rn-reclame-pour-preserver-la-niche-fiscale-des-retraites_8323857.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-10T16:45:13.000Z",
-   "image": "https://www.franceinfo.fr/pictures/6u90Nsi7jr51NLPi7kfiJIQD6m4/0x0:1024x576/432x243/filters:format(jpg)/2026/12/10/6b1ad27988b8c405515923.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-10-la-hongrie-instaure-un-impot-sur-la-fortune-et-tente-u",
-   "titre": "La Hongrie instaure un impôt sur la fortune et tente un rééquilibrage fiscal, après des années de violence sociale sous Orban",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/10/la-hongrie-instaure-un-impot-sur-la-fortune-et-tente-un-reequilibrage-fiscal-apres-des-annees-de-violence-sociale-sous-orban_6820329_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-10T14:00:00.000Z",
-   "image": "https://img.lemde.fr/2026/12/09/510/0/5491/2745/644/322/60/0/5cb9b05_upload-1-lpksfn3k2gyp-2026-10-19t122550z-959141388-rc2c6oaeds69-rtrmadp-3-hungary-budget.JPG",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-politique-article-2026-12-10-paris-vers-une-probable-hausse-de-la-taxe-fonciere-68",
-   "titre": "Paris : vers une probable hausse de la taxe foncière",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/10/paris-vers-une-probable-hausse-de-la-taxe-fonciere_6820320_823448.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-10T13:00:00.000Z",
-   "image": "https://img.lemde.fr/2026/11/16/986/0/5906/2953/644/322/60/0/d7c8eac_upload-1-grrp7mcb50io-camillegharbi-le-monde-rosa-parks-7642.jpg",
-   "categorie": "Fiscalité",
    "score": 3
   }
  ],
