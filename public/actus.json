@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-18T11:16:50.914Z",
+ "majLe": "2026-12-18T21:08:40.320Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -38,7 +38,7 @@
    "nom": "CNIL",
    "url": "https://www.cnil.fr/fr/rss.xml",
    "ok": true,
-   "articles": 3
+   "articles": 4
   },
   {
    "nom": "Le Monde Économie",
@@ -56,13 +56,13 @@
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 2
+   "articles": 3
   },
   {
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 0
+   "articles": 2
   }
  ],
  "images": {
@@ -76,6 +76,106 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-face-a-lisnard-francois-hollande-veut-afficher-sur-la-declaration-d-",
+   "titre": "Face à Lisnard, François Hollande veut afficher sur la déclaration d’impôts ce que les Français reçoivent de la Sécurité sociale",
+   "url": "https://www.lefigaro.fr/conjoncture/face-a-lisnard-francois-hollande-veut-afficher-sur-la-declaration-d-impots-ce-que-les-francais-recoivent-de-la-securite-sociale-20261218",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-18T21:05:52.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/18/ece07577c249d852cd251a8ace634c250027d7b89a4997b674f9799e7ce514e5.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-budget-2027-155-000-proprietaires-de-panneaux-solaires-affect",
+   "titre": "Budget 2027 : 155 000 propriétaires de panneaux solaires affectés par la résiliation des contrats avec l'Etat",
+   "url": "https://www.franceinfo.fr/economie/budget/budget-2027-155-000-proprietaires-de-panneaux-solaires-affectes-par-la-resiliation-des-contrats-avec-l-etat_8335749.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-18T19:23:15.000Z",
+   "image": "https://www.franceinfo.fr/pictures/Jyb_Ajm4xmkec5eZq1X-DZJAMVM/0x193:5000x3006/432x243/filters:format(jpg)/2026/12/18/6b2587b60330e124302868.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-un-assommoir-fiscal-le-marathon-budgetaire-se-solde-par-de-lourdes-h",
+   "titre": "« Un assommoir fiscal » : le marathon budgétaire se solde par de lourdes hausses d’impôts pour 2027",
+   "url": "https://www.lefigaro.fr/conjoncture/un-assommoir-fiscal-le-marathon-budgetaire-se-solde-par-de-lourdes-hausses-d-impots-pour-2027-20261218",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-18T19:19:29.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/18/a22126abb4ee4439f9906ae659ffe8f889b6971df98bd7cf93a19706040de0c4.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-18-le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vo",
+   "titre": "Le BHV sera liquidé en janvier, près de 660 salariés vont être licenciés",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vont-etre-licencies_6822882_3234.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-18T18:52:15.000Z",
+   "image": "https://img.lemde.fr/2026/12/18/1197/0/7490/3745/644/322/60/0/8dd6c8c_upload-1-fk3t02symce9-afp-20251006-77uy8g4-v1-highres-franceeconomy.jpg",
+   "categorie": "Social",
+   "score": 6
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-budget-2027-on-est-inquiets-du-doublement-de-la-tva-pour-cana",
+   "titre": "Budget 2027 : \"On est inquiets\" du doublement de la TVA pour Canal+, réagit la Société des réalisatrices et réalisateurs de films",
+   "url": "https://www.franceinfo.fr/economie/budget/budget-2027-on-est-inquiets-du-doublement-de-la-tva-pour-canal-reagit-la-societe-des-realisatrices-et-realisateurs-de-films_8335650.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-18T17:40:57.000Z",
+   "image": "https://www.franceinfo.fr/pictures/D6WkTfgWUqPITOL40QtcFHnLQtM/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/18/6b256feb9d688109839442.jpg",
+   "categorie": "Fiscalité",
+   "score": 5
+  },
+  {
+   "id": "capital-https-www-capital-fr-votre-carriere-indemnite-de-licenciement-imposee-en-2026-combien-d-impot-et-quels-recours-1",
+   "titre": "Indemnité de licenciement imposée en 2026 : combien d'impôt et quels recours ?",
+   "url": "https://www.capital.fr/votre-carriere/indemnite-de-licenciement-imposee-en-2026-combien-d-impot-et-quels-recours-1532780",
+   "source": "Capital",
+   "date": "2026-12-18T17:00:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~18~31e1b1ec-7301-4269-bf05-e1b0585ac55a.jpg/1200x900/focus-point/1101%2C628/indemnite-de-licenciement-imposee-en-2026-combien-d-impot-et-quels-recours.jpg",
+   "categorie": "Fiscalité",
+   "score": 6
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-l",
+   "titre": "Abattement fiscal des retraités, gel des APL, moyens pour les lycéens et étudiants… Voici les principales mesures qui vous concernent dans le budget 2027",
+   "url": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-18T16:03:06.000Z",
+   "image": "https://www.franceinfo.fr/pictures/iOYBy9CbyF1mkxAgN4RqJUZP4gY/0x0:1200x675/432x243/filters:format(jpg)/2026/12/18/6b24f87c8ffbc953788811.jpg",
+   "categorie": "Fiscalité",
+   "score": 5
+  },
+  {
+   "id": "capital-https-www-capital-fr-immobilier-lmnp-2027-combien-d-impot-en-plus-apres-la-reforme-trois-simulations-1532773",
+   "titre": "LMNP 2027 : combien d'impôt en plus après la réforme ? Trois simulations",
+   "url": "https://www.capital.fr/immobilier/lmnp-2027-combien-d-impot-en-plus-apres-la-reforme-trois-simulations-1532773",
+   "source": "Capital",
+   "date": "2026-12-18T15:00:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~18~ece27168-e5f4-4fdc-9935-7de4987480cf.jpg/1200x900/focus-point/844%2C1805/lmnp-2027-combien-d-impot-en-plus-apres-la-reforme-trois-simulations.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "cnil-https-www-cnil-fr-fr-webinaire-sanction-simplifiee",
+   "titre": "Revoir le webinaire - La procédure de sanction simplifiée",
+   "url": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee",
+   "source": "CNIL",
+   "officiel": true,
+   "date": "2026-12-18T12:00:00.000Z",
+   "categorie": "Numérique",
+   "score": 2
+  },
+  {
+   "id": "cnil-https-www-cnil-fr-fr-cepd-avis-donnees-infractions-penales",
+   "titre": "Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL",
+   "url": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales",
+   "source": "CNIL",
+   "officiel": true,
+   "date": "2026-12-18T12:00:00.000Z",
+   "categorie": "Numérique",
+   "score": 2
+  },
   {
    "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-en-direct-budget-2027-sebastien-lecornu-article-49-3-impots-mesures-",
    "titre": "EN DIRECT - Budget 2027 : Sébastien Lecornu face aux ultimes motions de censure, l’adoption définitive des textes en passe d’être entérinée",
@@ -776,106 +876,6 @@
    "image": "https://www.franceinfo.fr/pictures/xEMpjyouuQq_eRKWnQPV6kevrNc/0x128:1244x827/432x243/filters:format(jpg)/2026/12/11/6b1c01fecb7e3858760534.png",
    "categorie": "Fiscalité",
    "score": 4
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-a-new-york-la-nouvelle-offensive-fiscale-de-zohran-mamdani-va-t-elle",
-   "titre": "À New York, la nouvelle offensive fiscale de Zohran Mamdani va-t-elle briser son idylle avec les milieux d’affaires ?",
-   "url": "https://www.lefigaro.fr/conjoncture/a-new-york-la-nouvelle-offensive-fiscale-de-zohran-mamdani-va-t-elle-briser-son-idylle-avec-les-milieux-d-affaires-20261211",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-11T15:30:00.000Z",
-   "image": "https://i.f1g.fr/media/cms/2847x1602_crop/2026/12/11/e4541e60557927eff595fbb7a89af8ce4d7d9b86701b1e846469f4ab6802f295.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-economie-contribution-generale-taxe-netflix-le-gouvernement-britannique-face-a-d",
-   "titre": "Contribution générale, « taxe Netflix »… Le gouvernement britannique face à des choix politiquement délicats pour sauver la BBC",
-   "url": "https://www.lefigaro.fr/economie/contribution-generale-taxe-netflix-le-gouvernement-britannique-face-a-des-choix-politiquement-delicats-pour-sauver-la-bbc-20261211",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-11T14:45:00.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x2076_crop/2026/12/11/9de7d1c77dce29021c72390fa768e651fe175c900ce972eb9bd604989c277f8d.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-budget-2027-le-gouvernement-envisage-d-alourdir-de-700-millions-d-eu",
-   "titre": "Budget 2027 : le gouvernement envisage d’alourdir de 700 millions d’euros la surtaxe sur les grandes entreprises",
-   "url": "https://www.lefigaro.fr/conjoncture/budget-2027-le-gouvernement-envisage-d-alourdir-de-700-millions-d-euros-la-surtaxe-sur-les-grandes-entreprises-20261211",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-11T12:15:45.000Z",
-   "image": "https://i.f1g.fr/media/cms/orig/2026/12/11/219756b1da38b1324942f534a0ac7aa0b2eeace5ce74dbc66d1ddc455039a2b4.JPG",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-societe-article-2026-12-11-l-union-europeenne-releve-les-taxes-sur-le-tabac-et-en-",
-   "titre": "L’UE relève les taxes sur le tabac et en instaure sur le vapotage et d’autres produits nicotiniques, à partir de juillet 2028",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/11/l-union-europeenne-releve-les-taxes-sur-le-tabac-et-en-instaure-sur-le-vapotage-et-d-autres-produits-nicotiniques-a-partir-de-juillet-2028_6820705_3224.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-11T12:15:27.000Z",
-   "image": "https://img.lemde.fr/2026/12/11/440/0/5280/2640/644/322/60/0/dbbe634_ftp-1-qjkdqyncoin9-afp-e28j2wf.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-le-gouvernement-envisage-700-millions-d-euros-supplementaires",
-   "titre": "Le gouvernement envisage 700 millions d'euros supplémentaires de surtaxe sur les grandes entreprises pour tenir le déficit dans le budget de l'Etat",
-   "url": "https://www.franceinfo.fr/economie/budget/le-gouvernement-envisage-700-millions-d-euros-supplementaires-de-surtaxe-sur-les-grandes-entreprises-pour-tenir-le-deficit-dans-le-budget-de-l-etat_8325195.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-11T12:13:13.000Z",
-   "image": "https://www.franceinfo.fr/pictures/cnz1v4xIXhiYiTqou9x3fbZxJuk/0x0:7707x4335/432x243/filters:format(jpg)/2026/12/11/6b1be7a99a3c1222250201.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-retraite-le-taux-de-pauvrete-des-retraites-reaugmente-a-cause-des-re",
-   "titre": "\"Le taux de pauvreté des retraités réaugmente à cause des réformes libérales\" explique l'économiste Christophe Ramaux",
-   "url": "https://www.franceinfo.fr/economie/retraite/le-taux-de-pauvrete-des-retraites-reaugmente-a-cause-des-reformes-liberales-explique-l-economiste-christophe-ramaux_8325147.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-11T12:00:02.000Z",
-   "image": "https://www.franceinfo.fr/pictures/FEwxAFy0XNwLJBCBx0JWT2fZ-W0/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/11/6b1bdfa151417175885591.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "cnil-https-www-cnil-fr-fr-decisions-automatisees-quelles-regles",
-   "titre": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
-   "url": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
-   "source": "CNIL",
-   "officiel": true,
-   "date": "2026-12-11T12:00:00.000Z",
-   "categorie": "Numérique",
-   "score": 2
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-11-dans-le-nord-la-liquidation-de-cba-meubles-symbole-de-",
-   "titre": "Dans le Nord, la liquidation de CBA Meubles, symbole de la crise du marché de l’ameublement",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/11/dans-le-nord-la-liquidation-de-cba-meubles-symbole-de-la-crise-du-marche-de-l-ameublement_6820697_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-11T11:00:03.000Z",
-   "image": "https://img.lemde.fr/2026/12/11/811/0/6000/3000/644/322/60/0/2ff8dfb_upload-1-7iz2tgwafojt-20250129vdn9478.jpg",
-   "categorie": "Social",
-   "score": 6
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-budget-2027-sebastien-lecornu-annonce-un-effort-supplementair",
-   "titre": "Sébastien Lecornu annonce un effort supplémentaire de 4 milliards d'euros sur le budget 2027",
-   "url": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros_8324154.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-10T19:57:18.000Z",
-   "image": "https://www.franceinfo.fr/pictures/4atG9zezdc59QcrlNFyvjJ85WXc/0x260:5000x3072/432x243/filters:format(jpg)/2026/12/10/6b1b03e72e8d8217560859.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-emploi-reforme-du-code-du-travail-la-france-possede-t-elle-le-code-d",
-   "titre": "La France possède-t-elle le Code du travail le plus volumineux au monde ?",
-   "url": "https://www.franceinfo.fr/economie/emploi/reforme-du-code-du-travail/la-france-possede-t-elle-le-code-du-travail-le-plus-volumineux-au-monde_8324169.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-10T19:52:19.000Z",
-   "image": "https://www.franceinfo.fr/pictures/Tms8m5BOCopSlK5eOpulF257L0U/0x32:902x539/432x243/filters:format(jpg)/2026/12/10/6b1b023f0b57b962763985.jpg",
-   "categorie": "Social",
-   "score": 3
   }
  ],
  "ecartes": []
