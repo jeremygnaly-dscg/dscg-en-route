@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-18T21:08:40.320Z",
+ "majLe": "2026-12-19T10:44:58.471Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -11,7 +11,7 @@
    "nom": "Entreprendre Service-Public",
    "url": "https://www.service-public.fr/abonnements/rss/actu-actu-pro.rss",
    "ok": true,
-   "articles": 2
+   "articles": 3
   },
   {
    "nom": "Compta Online",
@@ -38,7 +38,7 @@
    "nom": "CNIL",
    "url": "https://www.cnil.fr/fr/rss.xml",
    "ok": true,
-   "articles": 4
+   "articles": 3
   },
   {
    "nom": "Le Monde Économie",
@@ -50,19 +50,19 @@
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 2
+   "articles": 0
   },
   {
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 3
+   "articles": 1
   },
   {
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 2
+   "articles": 1
   }
  ],
  "images": {
@@ -76,6 +76,36 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-ce-qui-change-pour-les-entreprises-dans-le-budget-2027-833580",
+   "titre": "Ce qui change pour les entreprises dans le budget 2027",
+   "url": "https://www.franceinfo.fr/economie/budget/ce-qui-change-pour-les-entreprises-dans-le-budget-2027_8335800.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-19T07:07:59.000Z",
+   "image": "https://www.franceinfo.fr/pictures/1bvfMvWpEzOifwr34fd90IyVBxY/0x328:6302x3872/432x243/filters:format(jpg)/2026/12/18/6b259dc47068d431526866.jpg",
+   "categorie": "Fiscalité",
+   "score": 5
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-idees-article-2026-12-19-dominique-meda-a-droite-la-competition-est-engagee-pour-s",
+   "titre": "Dominique Méda : « A droite, la compétition est engagée pour savoir qui amputera le plus les ressources de la Sécurité sociale »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/19/dominique-meda-a-droite-la-competition-est-engagee-pour-savoir-qui-amputera-le-plus-les-ressources-de-la-securite-sociale_6823354_3232.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-19T05:00:43.000Z",
+   "image": "https://img.lemde.fr/2026/12/11/184/0/4724/2362/644/322/60/0/32a9872_upload-1-bhoueljhu6cp-mmagnin-lheure-de-verite-david-lisnard-6.jpg",
+   "categorie": "Social",
+   "score": 6
+  },
+  {
+   "id": "capital-https-www-capital-fr-economie-politique-budget-2027-adopte-lecornu-echappe-aux-dernieres-motions-de-censure-1532",
+   "titre": "Budget 2027 adopté : Sébastien Lecornu échappe aux dernières motions de censure",
+   "url": "https://www.capital.fr/economie-politique/budget-2027-adopte-lecornu-echappe-aux-dernieres-motions-de-censure-1532797",
+   "source": "Capital",
+   "date": "2026-12-18T23:37:33.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~18~c2f18ada-91a4-44a7-bbf3-d9635c17c210.jpg/1200x900/focus-point/1249%2C956/budget-2027-adopte-sebastien-lecornu-echappe-aux-dernieres-motions-de-censure.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
   {
    "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-face-a-lisnard-francois-hollande-veut-afficher-sur-la-declaration-d-",
    "titre": "Face à Lisnard, François Hollande veut afficher sur la déclaration d’impôts ce que les Français reçoivent de la Sécurité sociale",
@@ -225,6 +255,17 @@
    "image": "https://img.lemde.fr/2025/01/17/6/0/4371/2185/644/322/60/0/34b052b_ftp-import-images-1-7g42vfxq2b19-2025-01-17t102354z-1175087521-rc2lbcavjsgd-rtrmadp-3-france-politics.JPG",
    "categorie": "Fiscalité",
    "score": 3
+  },
+  {
+   "id": "entreprendre-service-public-https-entreprendre-service-public-gouv-fr-actualites-a19192-xtor-rss-112",
+   "titre": "Bulletins de paie : changements à anticiper au 1er janvier 2027",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A19192?xtor=RSS-112",
+   "source": "Entreprendre Service-Public",
+   "officiel": true,
+   "date": "2026-12-17T23:00:00.000Z",
+   "image": "https://www.service-public.gouv.fr/webapp/images/actu/extralarge/null",
+   "categorie": "Finance",
+   "score": 2
   },
   {
    "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-budget-2027-le-gouvernement-veut-taxer-les-indemnites-de-lice",
@@ -836,46 +877,6 @@
    "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~10~2935c291-c002-4a68-83a2-2d1db2088adf.png/1200x900/focus-point/1336%2C511/heritage-les-francais-voudraient-l-aide-de-leurs-parents-a-37-ans-la-chronique-de-jean-jacques-manceau.jpg",
    "categorie": "Fiscalité",
    "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-sante-cela-n-envoie-pas-le-bon-signal-aux-industriels-le-gouvernement-allege-",
-   "titre": "\"Cela n'envoie pas le bon signal aux industriels\" : le gouvernement allège la taxe sur les produits sucrés et inquiète les associations",
-   "url": "https://www.franceinfo.fr/sante/cela-n-envoie-pas-le-bon-signal-aux-industriels-le-gouvernement-allege-la-taxe-sur-les-produits-sucres-et-inquiete-les-associations_8325894.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-12T06:16:50.000Z",
-   "image": "https://www.franceinfo.fr/pictures/khoSiOKFTrI0D-J3iZlf6aWj2qQ/0x224:4300x2643/432x243/filters:format(jpg)/2026/12/11/6b1c6196dab07611919752.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-politique-gouvernement-de-sebastien-lecornu-budget-2027-comment-sebastien-lec",
-   "titre": "Budget 2027 : comment Sébastien Lecornu a-t-il obtenu la non-censure du RN ?",
-   "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/budget-2027-comment-sebastien-lecornu-a-t-il-obtenu-la-non-censure-du-rn_8325903.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-11T21:05:02.000Z",
-   "image": "https://www.franceinfo.fr/pictures/eZcHJj8rPmDa50SQkaKRUnaYA_k/2x0:1251x703/432x243/filters:format(jpg)/2026/12/11/6b1c6568031b4587960719.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-11-le-vapotage-bientot-taxe-dans-toute-l-europe-6820771-3",
-   "titre": "Le vapotage bientôt taxé dans toute l’Europe",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/11/le-vapotage-bientot-taxe-dans-toute-l-europe_6820771_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-11T19:24:25.000Z",
-   "image": "https://img.lemde.fr/2026/12/11/788/0/9520/4760/644/322/60/0/3c87dcf_upload-1-5r3ao4fcgjqw-afp-20250302-36yx8mv-v1-highres-francelifestylecarnival.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-budget-2027-le-rn-n-a-pas-censure-le-plfss-d-autres-49-3-atte",
-   "titre": "Budget 2027 : les motions de censure de la gauche rejetées, d'autres 49.3 attendus à l'Assemblée",
-   "url": "https://www.franceinfo.fr/economie/budget/budget-2027-le-rn-n-a-pas-censure-le-plfss-d-autres-49-3-attendus-a-l-assemblee_8325300.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-11T16:04:16.000Z",
-   "image": "https://www.franceinfo.fr/pictures/xEMpjyouuQq_eRKWnQPV6kevrNc/0x128:1244x827/432x243/filters:format(jpg)/2026/12/11/6b1c01fecb7e3858760534.png",
-   "categorie": "Fiscalité",
-   "score": 4
   }
  ],
  "ecartes": []
