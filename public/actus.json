@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-19T20:15:33.482Z",
+ "majLe": "2026-12-20T10:48:11.725Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -56,13 +56,13 @@
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 0
+   "articles": 1
   }
  ],
  "images": {
@@ -76,6 +76,26 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "capital-https-www-capital-fr-immobilier-ptz-lmnp-maprimerenov-tout-ce-qui-change-dans-l-immobilier-en-2027-1532785",
+   "titre": "PTZ, LMNP, MaPrimeRénov' : tout ce qui change dans l'immobilier en 2027",
+   "url": "https://www.capital.fr/immobilier/ptz-lmnp-maprimerenov-tout-ce-qui-change-dans-l-immobilier-en-2027-1532785",
+   "source": "Capital",
+   "date": "2026-12-20T09:00:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~18~aa6297e6-b6a7-4b55-8bf9-6947249f75bc.jpg/1200x900/quality/80/ptz-lmnp-maprimerenov-tout-ce-qui-change-dans-l-immobilier-en-2027.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-le-gouvernement-pourrait-geler-de-nouveaux-credits-debut-2027",
+   "titre": "Le gouvernement pourrait geler de nouveaux crédits début 2027 si la situation économique se dégrade, affirme le ministre des Comptes publics",
+   "url": "https://www.franceinfo.fr/economie/budget/le-gouvernement-pourrait-geler-de-nouveaux-credits-debut-2027-si-la-situation-economique-se-degrade-affirme-le-ministre-des-comptes-publics_8337216.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-20T06:59:55.000Z",
+   "image": "https://www.franceinfo.fr/pictures/1FDVkeh84RTM1bSw2rqqmrCsQjw/0x0:5878x3306/432x243/filters:format(jpg)/2026/12/20/6b277c40abe8d047737490.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "le-monde-conomie-https-www-lemonde-fr-politique-article-2026-12-19-frontieres-un-organe-d-influence-a-but-lucratif-pour-",
    "titre": "« Frontières », un organe d’influence à but très lucratif pour Erik Tegnér : « Je suis plus chef d’entreprise que journaliste »",
@@ -857,26 +877,6 @@
    "image": "https://www.franceinfo.fr/pictures/Hfe5RvKs9u9Jz1S00T2swvXE6Qs/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/12/6b1d6d1c92a2a982165315.jpg",
    "categorie": "Social",
    "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-jt-france-2-13-heures-taxe-fonciere-qui-va-payer-davantage-8326650-htm",
-   "titre": "Taxe foncière : qui va payer davantage ?",
-   "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-fonciere-qui-va-payer-davantage_8326650.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-12T15:29:41.000Z",
-   "image": "https://www.franceinfo.fr/pictures/6gn2Y7zW6synOgv3N2ZN8sWEbjc/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/12/6b1d47baa3ff6115402966.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-idees-article-2026-12-12-le-bitcoin-n-a-tenu-aucune-de-ses-promesses-profondes-l-e",
-   "titre": "« Le bitcoin n’a tenu aucune de ses promesses profondes, l’effondrement ne fait que commencer »",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-n-a-tenu-aucune-de-ses-promesses-profondes-l-effondrement-ne-fait-que-commencer_6821179_3232.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-12T15:00:09.000Z",
-   "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/31ea093_upload-1-bhaleenkmisn-frame-818.jpg",
-   "categorie": "Fiscalité",
-   "score": 5
   }
  ],
  "ecartes": []
