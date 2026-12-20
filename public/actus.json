@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-20T10:48:11.725Z",
+ "majLe": "2026-12-20T16:07:56.925Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -50,7 +50,7 @@
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "franceinfo Économie",
@@ -62,7 +62,7 @@
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 1
+   "articles": 0
   }
  ],
  "images": {
@@ -76,6 +76,26 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-jt-france-2-13-heures-taxe-lapin-faudra-t-il-bientot-payer-si-l-on-ne-",
+   "titre": "\"Taxe lapin\" : faudra-t-il bientôt payer si l'on ne se rend pas à un rendez-vous médical ?",
+   "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-lapin-faudra-t-il-bientot-payer-si-l-on-ne-se-rend-pas-a-un-rendez-vous-medical_8337597.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-20T15:19:00.000Z",
+   "image": "https://www.franceinfo.fr/pictures/8DEXLcTUFjJ-tEIG-IqYEWOdBUs/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/20/6b27de179b366440390354.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-le-budget-2027-a-peine-adopte-bercy-n-exclut-pas-de-nouvelles-econom",
+   "titre": "Le budget 2027 à peine adopté, Bercy n’exclut pas de nouvelles économies dès le début de l’année",
+   "url": "https://www.lefigaro.fr/conjoncture/le-budget-2027-a-peine-adopte-bercy-n-exclut-pas-de-nouvelles-economies-des-le-debut-de-l-annee-20261220",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-20T14:10:01.000Z",
+   "image": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/20/f3b0df14901ea376adcae53db55573b4cdaaa9c1027eebf939740ddf816945d3.JPG",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
   {
    "id": "capital-https-www-capital-fr-immobilier-ptz-lmnp-maprimerenov-tout-ce-qui-change-dans-l-immobilier-en-2027-1532785",
    "titre": "PTZ, LMNP, MaPrimeRénov' : tout ce qui change dans l'immobilier en 2027",
@@ -856,26 +876,6 @@
    "date": "2026-12-12T20:05:45.000Z",
    "image": "https://img.lemde.fr/2026/12/11/212/0/8000/4000/644/322/60/0/e916ffa_upload-1-wkyy0rxsnrs5-jmug261211091.jpg",
    "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-l-effort-supplementaire-de-4-milliards-d-euros-pour-le-budget",
-   "titre": "L'effort supplémentaire de 4 milliards d'euros pour le budget 2027 reposera, pour \"plus de la moitié\" sur l'Etat et ses opérateurs",
-   "url": "https://www.franceinfo.fr/economie/budget/l-effort-supplementaire-de-4-milliards-d-euros-pour-le-budget-2027-reposera-pour-plus-de-la-moitie-sur-l-etat-et-ses-operateurs_8327028.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-12T19:49:38.000Z",
-   "image": "https://www.franceinfo.fr/pictures/62PWdGY9yu1ijyKJio42Byo0IGs/0x0:1024x576/432x243/filters:format(jpg)/2026/12/12/6b1da4a03e615108428906.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-vrai-ou-fake-le-code-du-travail-est-il-un-boulet-pour-les-entreprises-8326794",
-   "titre": "Le Code du travail est-il un boulet pour les entreprises ?",
-   "url": "https://www.franceinfo.fr/vrai-ou-fake/le-code-du-travail-est-il-un-boulet-pour-les-entreprises_8326794.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-12T16:19:08.000Z",
-   "image": "https://www.franceinfo.fr/pictures/Hfe5RvKs9u9Jz1S00T2swvXE6Qs/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/12/6b1d6d1c92a2a982165315.jpg",
-   "categorie": "Social",
    "score": 3
   }
  ],
