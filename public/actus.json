@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-20T16:07:56.925Z",
+ "majLe": "2026-12-20T20:34:38.809Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -44,19 +44,18 @@
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 1
+   "articles": 0
   },
   {
    "nom": "franceinfo Économie",
-   "url": "https://www.francetvinfo.fr/economie.rss",
-   "ok": true,
-   "articles": 1
+   "ok": false,
+   "articles": 0
   },
   {
    "nom": "Capital",
@@ -76,6 +75,16 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-20-la-circulation-du-rer-b-restera-fortement-perturbee-da",
+   "titre": "La circulation du RER B restera « fortement perturbée » dans les prochains jours après un incendie à Massy-Palaiseau",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/20/la-circulation-du-rer-b-restera-fortement-perturbee-dans-les-prochains-jours-apres-un-incendie-a-massy-palaiseau_6823776_3234.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-20T17:25:34.000Z",
+   "image": "https://img.lemde.fr/2026/12/20/602/0/7223/3611/644/322/60/0/6671bed_upload-1-d7mvm5iqjk56-afp-20231218-34874xw-v1-highres-francetransportstrike.jpg",
+   "categorie": "Social",
+   "score": 3
+  },
   {
    "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-jt-france-2-13-heures-taxe-lapin-faudra-t-il-bientot-payer-si-l-on-ne-",
    "titre": "\"Taxe lapin\" : faudra-t-il bientôt payer si l'on ne se rend pas à un rendez-vous médical ?",
@@ -865,16 +874,6 @@
    "source": "franceinfo Économie",
    "date": "2026-12-13T09:16:01.000Z",
    "image": "https://www.franceinfo.fr/pictures/kN__1l4J8Ww1XrmUTZkn8Yd8D9k/0x0:1600x900/432x243/filters:format(jpg)/2026/12/13/6b1e5eb18a297207105835.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-politique-article-2026-12-12-budget-2027-l-etat-et-ses-operateurs-assumeront-plus-",
-   "titre": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-12T20:05:45.000Z",
-   "image": "https://img.lemde.fr/2026/12/11/212/0/8000/4000/644/322/60/0/e916ffa_upload-1-wkyy0rxsnrs5-jmug261211091.jpg",
    "categorie": "Fiscalité",
    "score": 3
   }
