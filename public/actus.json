@@ -1,11 +1,11 @@
 {
- "majLe": "2026-12-20T20:34:38.809Z",
+ "majLe": "2026-12-21T12:56:37.176Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
    "url": "https://www.economie.gouv.fr/rss/toutesactualites",
    "ok": true,
-   "articles": 2
+   "articles": 3
   },
   {
    "nom": "Entreprendre Service-Public",
@@ -44,7 +44,7 @@
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 1
+   "articles": 0
   },
   {
    "nom": "Le Figaro Économie",
@@ -54,14 +54,15 @@
   },
   {
    "nom": "franceinfo Économie",
-   "ok": false,
+   "url": "https://www.francetvinfo.fr/economie.rss",
+   "ok": true,
    "articles": 0
   },
   {
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 0
+   "articles": 1
   }
  ],
  "images": {
@@ -75,6 +76,36 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "capital-https-www-capital-fr-immobilier-lmnp-la-reforme-de-la-location-meublee-contestee-devant-le-conseil-constitutionn",
+   "titre": "LMNP : la réforme de la location meublée contestée devant le Conseil constitutionnel",
+   "url": "https://www.capital.fr/immobilier/lmnp-la-reforme-de-la-location-meublee-contestee-devant-le-conseil-constitutionnel-1532831",
+   "source": "Capital",
+   "date": "2026-12-21T12:38:02.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~21~657ce5d4-a7b6-4bd7-97bb-280257444bee.jpg/1200x900/focus-point/552%2C247/lmnp-la-reforme-de-la-location-meublee-contestee-devant-le-conseil-constitutionnel.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "economie-gouv-fr-https-www-economie-gouv-fr-actualites-impots-mise-en-place-dune-cellule-de-regularisation-fiscale-au-1e",
+   "titre": "Impôts : mise en place d’une cellule de régularisation fiscale au 1er janvier 2027",
+   "url": "https://www.economie.gouv.fr/actualites/impots-mise-en-place-dune-cellule-de-regularisation-fiscale-au-1er-janvier-2027",
+   "source": "economie.gouv.fr",
+   "officiel": true,
+   "date": "2026-12-21T11:40:46.000Z",
+   "categorie": "Fiscalité",
+   "score": 5
+  },
+  {
+   "id": "economie-gouv-fr-https-www-economie-gouv-fr-actualites-participation-du-public-sur-la-demande-de-prolongation-de-la-conc",
+   "titre": "Participation du public sur la demande de prolongation de la concession d’hydrocarbures de Coulommes-Vaucourtois (Seine-et-Marne), à la société SPPE SAS",
+   "url": "https://www.economie.gouv.fr/actualites/participation-du-public-sur-la-demande-de-prolongation-de-la-concession-dhydrocarbures-de-coulommes-vaucourtois-seine-et-marne-la-societe",
+   "source": "economie.gouv.fr",
+   "officiel": true,
+   "date": "2026-12-21T09:46:23.000Z",
+   "categorie": "Droit des affaires",
+   "score": 2
+  },
   {
    "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-20-la-circulation-du-rer-b-restera-fortement-perturbee-da",
    "titre": "La circulation du RER B restera « fortement perturbée » dans les prochains jours après un incendie à Massy-Palaiseau",
@@ -846,36 +877,6 @@
    "date": "2026-12-14T12:00:00.000Z",
    "categorie": "Droit des affaires",
    "score": 4
-  },
-  {
-   "id": "capital-https-www-capital-fr-economie-politique-budget-2027-ce-que-sebastien-lecornu-a-change-dans-sa-copie-pour-eviter-",
-   "titre": "Budget 2027 : ce que Sébastien Lecornu a changé dans sa copie pour éviter la censure",
-   "url": "https://www.capital.fr/economie-politique/budget-2027-ce-que-sebastien-lecornu-a-change-dans-sa-copie-pour-eviter-la-censure-1532637",
-   "source": "Capital",
-   "date": "2026-12-14T09:52:34.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~14~dd2e5fd2-6954-4919-9050-2e7023f7370c.jpg/1200x900/focus-point/1254%2C508/budget-2027-ce-que-sebastien-lecornu-a-change-dans-sa-copie-pour-eviter-la-censure.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-14-avec-ses-skattelistene-la-norvege-devoile-les-revenus-",
-   "titre": "Avec ses « skattelistene », la Norvège dévoile les revenus, le patrimoine et les impôts payés par des personnalités et des citoyens ordinaires",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/14/avec-ses-skattelistene-la-norvege-devoile-les-revenus-le-patrimoine-et-les-impots-payes-par-des-personnalites-et-des-citoyens-ordinaires_6821517_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-14T05:15:07.000Z",
-   "image": "https://img.lemde.fr/2026/12/14/612/0/2448/1224/644/322/60/0/72163c9_upload-1-wwnnqiyjrowg-skatteetaten-fredrik-selmers-veg-4-oslo.jpeg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-radio-8h30-fauvelle-dely-la-dynamique-sondagiere-de-david-lisnard-la-c",
-   "titre": "La dynamique sondagière de David Lisnard, la campagne présidentielle en outre-mer, le budget 2027... Le \"8h30 franceinfo\" d'Othman Nasrou",
-   "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/la-dynamique-sondagiere-de-david-lisnard-la-campagne-presidentielle-en-outre-mer-le-budget-2027-le-8h30-franceinfo-d-othman-nasrou_8282969.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-13T09:16:01.000Z",
-   "image": "https://www.franceinfo.fr/pictures/kN__1l4J8Ww1XrmUTZkn8Yd8D9k/0x0:1600x900/432x243/filters:format(jpg)/2026/12/13/6b1e5eb18a297207105835.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
   }
  ],
  "ecartes": []
