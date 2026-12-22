@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-22T12:40:10.994Z",
+ "majLe": "2026-12-22T21:56:58.849Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -50,13 +50,13 @@
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 1
+   "articles": 2
   },
   {
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 0
+   "articles": 2
   },
   {
    "nom": "Capital",
@@ -76,6 +76,46 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-medias-ce-budget-va-porter-un-coup-au-cinema-francais-apres-la-hausse-de-tva-le-",
+   "titre": "« Ce budget va porter un coup au cinéma français » : après la hausse de TVA, le courrier de Canal+ inquiète la filière",
+   "url": "https://www.lefigaro.fr/medias/ce-budget-va-porter-un-coup-au-cinema-francais-apres-la-hausse-de-tva-le-courrier-de-canal-inquiete-la-filiere-20261222",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-22T19:15:00.000Z",
+   "image": "https://i.f1g.fr/media/cms/2048x1365_crop/2026/12/22/f3eb764b8aae5ac0532cdb2c6edf344378152f4647e072ba8b97784e24382e89.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-medias-canal-va-augmenter-ses-tarifs-a-cause-de-la-hausse-de-tva-sur-les-chaines",
+   "titre": "Hausse de la TVA sur les chaînes de télévision payantes : Canal+ va augmenter ses tarifs en février",
+   "url": "https://www.lefigaro.fr/medias/canal-va-augmenter-ses-tarifs-a-cause-de-la-hausse-de-tva-sur-les-chaines-de-television-payantes-20261222",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-22T19:05:19.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x1685_crop/2026/12/22/b9e1a658fce85d5d298de6315053fe22f17fcd857652bc476dd4a0a0cde7587b.JPG",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-culture-cinema-danger-pour-le-cinema-la-hausse-de-la-tva-de-canal-peut-destab",
+   "titre": "Danger pour le cinéma : la hausse de la TVA de Canal+ peut \"déstabiliser le système\", déplore un sénateur chargé de la culture",
+   "url": "https://www.franceinfo.fr/culture/cinema/danger-pour-le-cinema-la-hausse-de-la-tva-de-canal-peut-destabiliser-le-systeme-deplore-un-senateur-charge-de-la-culture_8340341.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-22T16:55:54.000Z",
+   "image": "https://www.franceinfo.fr/pictures/HZgVxyLiTcNdI0nlbzfZfpJhonw/0x0:5418x3047/432x243/filters:format(jpg)/2026/12/22/6b2aa76023776704289062.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-la-taxation-retroactive-des-indemnites-de-licenciement-dans-l",
+   "titre": "La taxation rétroactive des indemnités de licenciement adoptée dans le budget 2027 est \"un changement radical\", dénonce la sénatrice LR Christine Lavarde",
+   "url": "https://www.franceinfo.fr/economie/budget/la-taxation-retroactive-des-indemnites-de-licenciement-dans-le-budget-2027-est-un-changement-radical-denonce-la-senatrice-lr-des-hauts-de-seine-christine-lavarde_8340128.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-22T14:01:55.000Z",
+   "image": "https://www.franceinfo.fr/pictures/pG3m_b5uWJiWc-FYHuaQSjLCQzA/0x0:5136x2889/432x243/filters:format(jpg)/2026/12/22/6b2a824949e08354597366.jpg",
+   "categorie": "Fiscalité",
+   "score": 6
+  },
   {
    "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-etats-unis-donald-trump-impose-100-de-droits-de-douane-sur-le-charbo",
    "titre": "États-Unis : Donald Trump impose 100% de droits de douane sur le charbon anthracite",
@@ -836,47 +876,6 @@
    "image": "https://www.franceinfo.fr/pictures/qeRIIH6OqZJsnhs_wfEbMmRnJxE/0x471:4496x3000/432x243/filters:format(jpg)/2026/12/15/6b212e6d71b49327776875.jpg",
    "categorie": "Fiscalité",
    "score": 5
-  },
-  {
-   "id": "cnil-https-www-cnil-fr-fr-rapport-social-unique",
-   "titre": "Rapport social unique",
-   "url": "https://www.cnil.fr/fr/rapport-social-unique",
-   "source": "CNIL",
-   "officiel": true,
-   "date": "2026-12-15T12:00:00.000Z",
-   "categorie": "Numérique",
-   "score": 2
-  },
-  {
-   "id": "entreprendre-service-public-https-entreprendre-service-public-gouv-fr-actualites-a19190-xtor-rss-112",
-   "titre": "Les micro-entrepreneurs ne peuvent pas payer l’Urssaf par carte bancaire au-delà de 1 000 euros",
-   "url": "https://entreprendre.service-public.gouv.fr/actualites/A19190?xtor=RSS-112",
-   "source": "Entreprendre Service-Public",
-   "officiel": true,
-   "date": "2026-12-14T23:00:00.000Z",
-   "image": "https://www.service-public.gouv.fr/webapp/images/actu/extralarge/null",
-   "categorie": "Social",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-taxer-davantage-les-plus-riches-deux-patrons-deux-visions-de-la-just",
-   "titre": "Taxer davantage les plus riches : deux patrons, deux visions de la justice fiscale",
-   "url": "https://www.franceinfo.fr/economie/taxer-davantage-les-plus-riches-deux-patrons-deux-visions-de-la-justice-fiscale_8329410.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-14T21:42:27.000Z",
-   "image": "https://www.franceinfo.fr/pictures/jUWfudjsLNk7XPcpUe2PsjuwUrk/142x0:1298x650/432x243/filters:format(jpg)/2026/12/14/6b2061f42386b372226801.jpg",
-   "categorie": "Fiscalité",
-   "score": 5
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-taxes-les-francais-veulent-plus-de-justice-fiscale-8329359-html-xtor",
-   "titre": "Taxes : les Français veulent plus de justice fiscale",
-   "url": "https://www.franceinfo.fr/economie/taxes-les-francais-veulent-plus-de-justice-fiscale_8329359.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-14T21:22:32.000Z",
-   "image": "https://www.franceinfo.fr/pictures/TjNH1_0P0sx8pxGmXpJgWqanKas/0x55:1422x854/432x243/filters:format(jpg)/2026/12/14/6b205dd3a6366967520695.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
   }
  ],
  "ecartes": []
