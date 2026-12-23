@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-22T21:56:58.849Z",
+ "majLe": "2026-12-23T12:16:37.286Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -11,7 +11,7 @@
    "nom": "Entreprendre Service-Public",
    "url": "https://www.service-public.fr/abonnements/rss/actu-actu-pro.rss",
    "ok": true,
-   "articles": 2
+   "articles": 3
   },
   {
    "nom": "Compta Online",
@@ -22,7 +22,7 @@
    "nom": "Village de la Justice",
    "url": "https://www.village-justice.com/articles/spip.php?page=backend",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Le Monde du Droit",
@@ -38,7 +38,7 @@
    "nom": "CNIL",
    "url": "https://www.cnil.fr/fr/rss.xml",
    "ok": true,
-   "articles": 3
+   "articles": 4
   },
   {
    "nom": "Le Monde Économie",
@@ -50,13 +50,13 @@
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 2
+   "articles": 0
   },
   {
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 2
+   "articles": 4
   },
   {
    "nom": "Capital",
@@ -76,6 +76,56 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "village-de-la-justice-https-www-village-justice-com-articles-regularisation-fiscale-2027-que-change-guichet-mise-conform",
+   "titre": "Régularisation fiscale 2027 : ce que change le guichet de mise en conformité. Par Ronan de Beauchamp, Avocat.",
+   "url": "https://www.village-justice.com/articles/regularisation-fiscale-2027-que-change-guichet-mise-conformite,60783.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+   "source": "Village de la Justice",
+   "date": "2026-12-23T12:30:00.000Z",
+   "image": "https://www.village-justice.com/articles/local/cache-gd2/9d/0ca36204c41e88eeaf8395e010bb29.jpg?1798025402",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-dans-son-budget-2027-le-gouvernement-impose-un-gel-de-pres-de",
+   "titre": "Dans son budget 2027, le gouvernement impose un gel de près de deux milliards d'euros supplémentaires aux ministères",
+   "url": "https://www.franceinfo.fr/economie/budget/dans-son-budget-2027-le-gouvernement-impose-un-gel-de-pres-de-deux-milliards-d-euros-supplementaires-aux-ministeres_8341271.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-23T09:56:47.000Z",
+   "image": "https://www.franceinfo.fr/pictures/tFRoP5qVIFfVcT5-e0sk79fP-Ms/0x0:3128x1759/432x243/filters:format(jpg)/2026/12/23/6b2b9a0f52854074256731.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-le-budget-2027-est-mauvais-et-recessif-estime-agnes-pannier-r",
+   "titre": "Le budget 2027 est \"mauvais\", et \"récessif\", estime Agnès Pannier-Runacher, députée EPR, dont le groupe saisit le Conseil constitutionnel",
+   "url": "https://www.franceinfo.fr/economie/budget/le-budget-2027-est-mauvais-et-recessif-estime-agnes-pannier-runacher-deputee-epr-dont-le-groupe-saisit-le-conseil-constitutionnel_8341199.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-23T08:59:29.000Z",
+   "image": "https://www.franceinfo.fr/pictures/u4qqmUJERQyY537xcULM042uWig/131x0:1148x572/432x243/filters:format(jpg)/2026/12/23/6b2b8c45310c6158828567.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-politique-budget-2027-il-y-a-quand-meme-27-milliards-d-impots-et-de-taxes-reg",
+   "titre": "Budget 2027 : \"Il y a quand même 27 milliards d'impôts et de taxes\", regrette le sénateur Hervé Marseille",
+   "url": "https://www.franceinfo.fr/politique/budget-2027-il-y-a-quand-meme-27-milliards-d-impots-et-de-taxes-regrette-le-senateur-herve-marseille_8341148.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-23T08:22:37.000Z",
+   "image": "https://www.franceinfo.fr/pictures/q2DAhYDfI2ljxsHjSda3vOOifvg/0x0:1372x771/432x243/filters:format(jpg)/2026/12/23/6b2b839b04387981918882.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-gel-de-pres-de-deux-milliards-d-euros-supplementaires-pour-le",
+   "titre": "Gel de près de deux milliards d'euros supplémentaires pour les ministères : Eric Coquerel dénonce \"un coup de rabot dans le dos\"",
+   "url": "https://www.franceinfo.fr/economie/budget/gel-de-pres-de-deux-milliards-d-euros-supplementaires-pour-les-ministeres-eric-coquerel-denonce-un-coup-de-rabot-dans-le-dos_8341127.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-23T07:33:41.000Z",
+   "image": "https://www.franceinfo.fr/pictures/ncn9K3k43D7dJ_yhp9vz3ipLeqA/0x198:6181x3675/432x243/filters:format(jpg)/2026/12/23/6b2b783e4b608570694268.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "le-figaro-conomie-https-www-lefigaro-fr-medias-ce-budget-va-porter-un-coup-au-cinema-francais-apres-la-hausse-de-tva-le-",
    "titre": "« Ce budget va porter un coup au cinéma français » : après la hausse de TVA, le courrier de Canal+ inquiète la filière",
@@ -826,56 +876,6 @@
    "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/15/1e8c163919c0dcd6d29f712edcf2e559e60809abd3726827b1edfbee2ba96b51.jpg",
    "categorie": "Fiscalité",
    "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-les-deputes-renaissance-denoncent-des-mesures-retroactives-du",
-   "titre": "Les députés Renaissance dénoncent des mesures \"rétroactives\" du budget 2027 et veulent saisir le Conseil constitutionnel",
-   "url": "https://www.franceinfo.fr/economie/budget/les-deputes-renaissance-denoncent-des-mesures-retroactives-du-budget-2027-et-veulent-saisir-le-conseil-constitutionnel_8330679.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-15T18:26:37.000Z",
-   "image": "https://www.franceinfo.fr/pictures/kO8rwaDaTnCSpkdD14jzSIIODrw/0x0:4974x2797/432x243/filters:format(jpg)/2026/12/15/6b217fe8c6a84857904291.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-15-l-ue-veut-interdire-les-licenciements-par-l-ia-et-cons",
-   "titre": "L’UE veut interdire les licenciements par l’IA et consacrer le droit à la déconnexion, des élus de gauche restent sur leur faim",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/15/l-ue-veut-interdire-les-licenciements-par-l-ia-et-consacrer-le-droit-a-la-deconnexion-des-elus-de-gauche-restent-sur-leur-faim_6821886_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-15T17:05:59.000Z",
-   "image": "https://img.lemde.fr/2026/01/22/250/0/3000/1500/644/322/60/0/92d041a_upload-1-7szya89vh1l2-fond-8.jpg",
-   "categorie": "Social",
-   "score": 5
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-comment-l-ue-veut-empecher-qu-une-ia-puisse-decider-seule-du-licenci",
-   "titre": "Comment l’UE veut empêcher qu’une IA puisse décider seule du licenciement d’un salarié",
-   "url": "https://www.lefigaro.fr/conjoncture/comment-l-ue-veut-empecher-qu-une-ia-puisse-decider-seule-du-licenciement-d-un-salarie-20261215",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-15T17:03:14.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/15/5139c7f693b4c19f5c8d6f462f5d0f6c4783ee0b27924ec72ab5e1d2d9246240.jpg",
-   "categorie": "Social",
-   "score": 6
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-15-peages-autoroutiers-philippe-tabarot-ministre-des-tran",
-   "titre": "Péages autoroutiers : Philippe Tabarot, ministre des transports, dénonce les hausses « délirantes » proposées par Vinci",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/15/peages-autoroutiers-philippe-tabarot-ministre-des-transports-denonce-les-hausses-delirantes-proposees-par-vinci_6821860_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-15T15:28:53.000Z",
-   "image": "https://img.lemde.fr/2026/12/15/408/0/4928/2464/644/322/60/0/de48524_ftp-1-beuv2bdfwkdm-afp-e2jh964.jpg",
-   "categorie": "Fiscalité",
-   "score": 5
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-de-fausses-menaces-delirantes-on-vous-explique-la-passe-d-arm",
-   "titre": "\"De fausses menaces délirantes\" : on vous explique la passe d'armes entre Vinci et le gouvernement autour de la hausse des tarifs des péages",
-   "url": "https://www.franceinfo.fr/economie/budget/de-fausses-menaces-delirantes-on-vous-explique-la-passe-d-armes-entre-vinci-et-le-gouvernement-autour-de-la-hausse-des-tarifs-des-peages_8330163.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-15T14:53:11.000Z",
-   "image": "https://www.franceinfo.fr/pictures/qeRIIH6OqZJsnhs_wfEbMmRnJxE/0x471:4496x3000/432x243/filters:format(jpg)/2026/12/15/6b212e6d71b49327776875.jpg",
-   "categorie": "Fiscalité",
-   "score": 5
   }
  ],
  "ecartes": []
