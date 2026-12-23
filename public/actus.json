@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-23T12:16:37.286Z",
+ "majLe": "2026-12-23T21:55:57.095Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -22,7 +22,7 @@
    "nom": "Village de la Justice",
    "url": "https://www.village-justice.com/articles/spip.php?page=backend",
    "ok": true,
-   "articles": 1
+   "articles": 0
   },
   {
    "nom": "Le Monde du Droit",
@@ -44,7 +44,7 @@
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Le Figaro Économie",
@@ -56,7 +56,7 @@
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 4
+   "articles": 1
   },
   {
    "nom": "Capital",
@@ -76,6 +76,26 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-politique-budget-peut-etre-aurait-on-pu-resister-au-rn-sur-les-retraites-decl",
+   "titre": "Budget : \"peut-être aurait-on pu résister au RN sur les retraites\", déclare Agnès Pannier-Runacher",
+   "url": "https://www.franceinfo.fr/politique/budget-peut-etre-aurait-on-pu-resister-au-rn-sur-les-retraites-declare-agnes-pannier-runacher_8341826.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-23T16:47:46.000Z",
+   "image": "https://www.franceinfo.fr/pictures/3psWsOjAN8jPThpNwXoRpQLnUr4/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/23/6b2bfb128f1df680110885.jpg",
+   "categorie": "Social",
+   "score": 7
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-23-la-garantie-emeutes-un-nouveau-dispositif-d-indemnisat",
+   "titre": "La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-23T14:51:27.000Z",
+   "image": "https://img.lemde.fr/2026/10/21/610/0/7325/3662/644/322/60/0/c20cb06_ftp-1-60ocz4bknerr-dd28da1a28704b6aac29c454ef75253a-0-06c5d68b7b5448c2aad20f8d0c507e68.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "village-de-la-justice-https-www-village-justice-com-articles-regularisation-fiscale-2027-que-change-guichet-mise-conform",
    "titre": "Régularisation fiscale 2027 : ce que change le guichet de mise en conformité. Par Ronan de Beauchamp, Avocat.",
@@ -854,26 +874,6 @@
    "source": "Le Monde Économie",
    "date": "2026-12-15T19:39:22.000Z",
    "image": "https://img.lemde.fr/2026/12/15/443/0/5321/2660/644/322/60/0/1ea3b11_upload-1-hbahle4znjpt-afp-20250515-46mf8nq-v1-highres-francetransportrail.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conso-une-epee-de-damocles-pourquoi-la-question-de-la-taxation-des-pourboires-re",
-   "titre": "Une «épée de Damoclès» : pourquoi la question de la taxation des pourboires revient sur la table chaque année",
-   "url": "https://www.lefigaro.fr/conso/une-epee-de-damocles-pourquoi-la-question-de-la-taxation-des-pourboires-revient-sur-la-table-chaque-annee-20261215",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-15T18:42:42.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/15/f7c26a86ef92851018e0b8b715a241433f8721a631ce5f1a6568d197af272486.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-les-francais-bientot-frappes-d-une-taxe-lapin-s-ils-n-honorent-pas-u",
-   "titre": "Les Français bientôt frappés d’une «taxe lapin» s’ils n’honorent pas un rendez-vous médical",
-   "url": "https://www.lefigaro.fr/conjoncture/les-francais-bientot-frappes-d-une-taxe-lapin-s-ils-n-honorent-pas-un-rendez-vous-medical-20261215",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-15T18:36:57.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/15/1e8c163919c0dcd6d29f712edcf2e559e60809abd3726827b1edfbee2ba96b51.jpg",
    "categorie": "Fiscalité",
    "score": 3
   }
