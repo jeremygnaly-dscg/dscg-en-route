@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-24T12:24:56.880Z",
+ "majLe": "2026-12-24T21:58:25.473Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -22,7 +22,7 @@
    "nom": "Village de la Justice",
    "url": "https://www.village-justice.com/articles/spip.php?page=backend",
    "ok": true,
-   "articles": 1
+   "articles": 2
   },
   {
    "nom": "Le Monde du Droit",
@@ -50,7 +50,7 @@
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 1
+   "articles": 0
   },
   {
    "nom": "franceinfo Économie",
@@ -62,7 +62,7 @@
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 1
+   "articles": 0
   }
  ],
  "images": {
@@ -76,6 +76,36 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "village-de-la-justice-https-www-village-justice-com-articles-inapte-son-metier-apres-accident-perte-gains-integrale-part",
+   "titre": "Inapte à son métier après un accident : perte de gains intégrale ou partielle ? Ce que disent les arrêts du 3 juin 2026. Par Benjamin Doukhan, Avocat.",
+   "url": "https://www.village-justice.com/articles/inapte-son-metier-apres-accident-perte-gains-integrale-partielle-que-disent-les,60639.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+   "source": "Village de la Justice",
+   "date": "2026-12-24T16:30:00.000Z",
+   "image": "https://www.village-justice.com/articles/local/cache-gd2/80/c690f108e3bf456bc7584fe7dd4579.jpg?1797330602",
+   "categorie": "Social",
+   "score": 3
+  },
+  {
+   "id": "village-de-la-justice-https-www-village-justice-com-articles-lfss-loi-finances-pour-2027-que-les-textes-adoptes-changera",
+   "titre": "LFSS et loi de finances pour 2027 : ce que les textes adoptés changeraient pour les charges sociales. Par Sabrina Henocque Chiche, Avocate.",
+   "url": "https://www.village-justice.com/articles/lfss-loi-finances-pour-2027-que-les-textes-adoptes-changeraient-pour-les,60853.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+   "source": "Village de la Justice",
+   "date": "2026-12-24T16:00:00.000Z",
+   "image": "https://www.village-justice.com/articles/local/cache-gd2/78/cb5a575ff42d184f2f7cf909d07d08.jpg?1791993210",
+   "categorie": "Social",
+   "score": 7
+  },
+  {
+   "id": "economie-gouv-fr-https-www-economie-gouv-fr-particuliers-voyager-et-se-deplacer-achat-dun-vehicule-dans-un-autre-pays-de",
+   "titre": "Achat d'un véhicule dans un autre pays de l'UE : comment obtenir un quitus fiscal ?",
+   "url": "https://www.economie.gouv.fr/particuliers/voyager-et-se-deplacer/achat-dun-vehicule-dans-un-autre-pays-de-lue-comment-obtenir-un-quitus-fiscal",
+   "source": "economie.gouv.fr",
+   "officiel": true,
+   "date": "2026-12-24T15:48:42.000Z",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "village-de-la-justice-https-www-village-justice-com-articles-comptes-avoirs-non-declares-etranger-points-cles-pour-compr",
    "titre": "Comptes et avoirs non déclarés à l'étranger : 6 points clés pour comprendre le guichet de régularisation fiscale de 2027. Par Aurélie Sultan, Avocat.",
@@ -844,36 +874,6 @@
    "source": "franceinfo Économie",
    "date": "2026-12-16T11:40:42.000Z",
    "image": "https://www.franceinfo.fr/pictures/cQhKmah5SbTMzoypHPfu1Ax7IX4/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/16/6b2282d1ed0e3927367100.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-les-decodeurs-article-2026-12-16-affaire-cumcum-l-administration-fiscale-confortee",
-   "titre": "Dans l’affaire « Cumcum », une fraude à l’impôt sur les dividendes, une victoire nette pour l’administration fiscale face à la Société générale",
-   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/affaire-cumcum-l-administration-fiscale-confortee-face-a-la-societe-generale_6822187_4355770.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-16T11:30:05.000Z",
-   "image": "https://img.lemde.fr/2026/12/16/684/0/8192/4096/644/322/60/0/85ae39f_upload-1-7dtkvyu1dyxz-afp-20230914-33v46fy-v1-highres-francebusinessarchitectureladefence.jpg",
-   "categorie": "Fiscalité",
-   "score": 7
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-16-le-patron-de-palantir-alex-karp-grand-pourfendeur-de-l",
-   "titre": "Alex Karp, le fondateur de Palentir qui méprise l’Europe pour mieux s’y réfugier",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/16/le-patron-de-palantir-alex-karp-grand-pourfendeur-de-l-europe-se-fait-batir-une-villa-de-luxe-au-liechtenstein_6822169_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-16T09:00:06.000Z",
-   "image": "https://img.lemde.fr/2026/12/14/179/0/7885/3942/644/322/60/0/665c8b5_upload-1-fo5ddvyuhj49-afp-20260929-c9q67pw-v1-highres-776570600.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-politique-budget-2027-sebastien-lecornu-doit-affronter-quatre-nouvelles-motions-",
-   "titre": "Budget 2027 : Sébastien Lecornu doit affronter quatre nouvelles motions de censure ce mercredi",
-   "url": "https://www.lefigaro.fr/politique/budget-2027-sebastien-lecornu-doit-affronter-quatre-nouvelles-motions-de-censure-ce-mercredi-20261216",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-16T08:28:00.000Z",
-   "image": "https://i.f1g.fr/media/cms/orig/2026/12/16/f13d7280e3c8ca9fb1b2a13aa221b456a4fd3c28ba66bbcf2f8ac5860d1fe408.JPG",
    "categorie": "Fiscalité",
    "score": 3
   }
