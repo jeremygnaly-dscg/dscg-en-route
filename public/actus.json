@@ -1,11 +1,11 @@
 {
- "majLe": "2026-12-24T21:58:25.473Z",
+ "majLe": "2026-12-25T12:11:12.296Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
    "url": "https://www.economie.gouv.fr/rss/toutesactualites",
    "ok": true,
-   "articles": 1
+   "articles": 0
   },
   {
    "nom": "Entreprendre Service-Public",
@@ -22,7 +22,7 @@
    "nom": "Village de la Justice",
    "url": "https://www.village-justice.com/articles/spip.php?page=backend",
    "ok": true,
-   "articles": 2
+   "articles": 0
   },
   {
    "nom": "Le Monde du Droit",
@@ -56,7 +56,7 @@
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 0
+   "articles": 2
   },
   {
    "nom": "Capital",
@@ -76,6 +76,26 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-emploi-metiers-agriculture-ils-sont-en-train-d-essayer-de-voler-notr",
+   "titre": "\"Ils sont en train d'essayer de voler notre gastronomie\" : la Fédération française des producteurs de lait accuse les Etats-Unis de vouloir \"rayer\" la France \"aux mille fromages\"",
+   "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-25T11:57:53.000Z",
+   "image": "https://www.franceinfo.fr/pictures/66oFPjALtBLxiv-FlHXCDFCqf5I/0x0:5315x2989/432x243/filters:format(jpg)/2026/12/25/6b2e59f772d6b326953028.jpg",
+   "categorie": "Fiscalité",
+   "score": 5
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-radio-le-tour-de-la-question-lyon-instaure-une-taxe-jusqu-a-60-pour-re",
+   "titre": "Lyon instaure une taxe jusqu’à 60% pour remettre les logements vacants sur le marché",
+   "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/lyon-instaure-une-taxe-jusqu-a-60-pour-remettre-les-logements-vacants-sur-le-marche_8343986.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-25T08:59:11.000Z",
+   "image": "https://www.franceinfo.fr/pictures/YoP0XaDORHzRNQEFHy6EFrc8kNQ/0x187:1800x1200/432x243/filters:format(jpg)/2026/12/25/6b2e301465481922509350.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "village-de-la-justice-https-www-village-justice-com-articles-inapte-son-metier-apres-accident-perte-gains-integrale-part",
    "titre": "Inapte à son métier après un accident : perte de gains intégrale ou partielle ? Ce que disent les arrêts du 3 juin 2026. Par Benjamin Doukhan, Avocat.",
@@ -854,26 +874,6 @@
    "source": "Le Monde Économie",
    "date": "2026-12-16T12:00:14.000Z",
    "image": "https://img.lemde.fr/2025/08/06/125/0/1500/750/644/322/60/0/bf47632_upload-1-js5btkc9j7ey-lmargent160.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "cnil-https-www-cnil-fr-fr-fantomapp-un-an-pour-accompagner-les-jeunes",
-   "titre": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
-   "url": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
-   "source": "CNIL",
-   "officiel": true,
-   "date": "2026-12-16T12:00:00.000Z",
-   "categorie": "Numérique",
-   "score": 2
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-magazine-franceinfo-l-invite-politique-le-7-40-franceinfo-du-mercredi-",
-   "titre": "Budget 2027 : \"Il y a eu des discussions, mais pas de négociations avec le RN\", affirme Laurent Panifous, ministre des Relations avec le Parlement",
-   "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-mercredi-16-decembre-2026_8300505.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-16T11:40:42.000Z",
-   "image": "https://www.franceinfo.fr/pictures/cQhKmah5SbTMzoypHPfu1Ax7IX4/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/16/6b2282d1ed0e3927367100.jpg",
    "categorie": "Fiscalité",
    "score": 3
   }
