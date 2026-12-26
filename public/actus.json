@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-25T21:57:10.645Z",
+ "majLe": "2026-12-26T11:40:01.266Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -44,7 +44,7 @@
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Le Figaro Économie",
@@ -62,7 +62,7 @@
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 1
+   "articles": 0
   }
  ],
  "images": {
@@ -76,6 +76,16 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-argent-article-2026-12-26-etf-les-fonds-internationaux-eligibles-au-pea-tiennent-l",
+   "titre": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
+   "url": "https://www.lemonde.fr/argent/article/2026/12/26/etf-les-fonds-internationaux-eligibles-au-pea-tiennent-leurs-promesses_6825473_1657007.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-26T05:01:00.000Z",
+   "image": "https://img.lemde.fr/2025/09/19/125/0/1500/750/644/322/60/0/11391d6_upload-1-17bb2ojbhp1w-mei-dia-2.png",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "capital-https-www-capital-fr-votre-retraite-retraite-au-portugal-ou-en-espagne-fiscalite-sante-et-demarches-1532766",
    "titre": "Vivre sa retraite au Portugal ou en Espagne : impôts, santé et démarches",
@@ -864,16 +874,6 @@
    "source": "franceinfo Économie",
    "date": "2026-12-16T14:41:27.000Z",
    "image": "https://www.franceinfo.fr/pictures/YCgljE3Cu61DzUEDBa9-8ZCRmws/0x60:1366x829/432x243/filters:format(jpg)/2026/12/16/6b22a2d8a91e6629334033.png",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-radio-bientot-chez-vous-le-japon-supprime-pour-deux-ans-la-tva-aliment",
-   "titre": "Le Japon supprime pour deux ans la TVA alimentaire",
-   "url": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/le-japon-supprime-pour-deux-ans-la-tva-alimentaire_8310306.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-16T12:19:32.000Z",
-   "image": "https://www.franceinfo.fr/pictures/wzyHOQnkk8j54_iu0Yren2cWQg0/0x100:1920x1180/432x243/filters:format(jpg)/2026/12/16/6b22811d08df8226711438.jpg",
    "categorie": "Fiscalité",
    "score": 3
   }
