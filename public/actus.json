@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-26T20:51:48.985Z",
+ "majLe": "2026-12-27T11:46:35.011Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -50,7 +50,7 @@
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "franceinfo Économie",
@@ -62,7 +62,7 @@
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 1
+   "articles": 0
   }
  ],
  "images": {
@@ -76,6 +76,16 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "le-figaro-conomie-https-video-lefigaro-fr-figaro-economie-l-argent-recu-a-noel-doit-il-faire-l-objet-d-une-declaration-f",
+   "titre": "L'argent reçu à Noël doit-il faire l'objet d'une déclaration fiscale ?",
+   "url": "https://video.lefigaro.fr/figaro/economie/l-argent-recu-a-noel-doit-il-faire-l-objet-d-une-declaration-fiscale-20261226",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-26T16:51:15.000Z",
+   "image": "https://i.f1g.fr/media/ext/1200x630_crop/api-video-public.lefigaro.fr/assets/c8/95/9f/c8959fac796b50d18a6db61e833e349e.jpeg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "capital-https-www-capital-fr-votre-argent-acheter-de-l-or-lingots-napoleon-frais-et-fiscalite-a-la-revente-1532876",
    "titre": "Acheter de l'or : lingots, Napoléon, frais et fiscalité à la revente",
@@ -864,16 +874,6 @@
    "source": "Le Monde Économie",
    "date": "2026-12-16T15:09:50.000Z",
    "image": "https://img.lemde.fr/2026/07/28/500/0/3000/1500/644/322/60/0/fe9f787_upload-1-0u8gqh3rov3p-frame-1192.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-medias-une-decision-difficile-en-grande-bretagne-la-bbc-sera-financee-par-une-ta",
-   "titre": "«Une décision difficile» : en Grande-Bretagne, la BBC sera financée par une taxe universelle à partir de 2028",
-   "url": "https://www.lefigaro.fr/medias/une-decision-difficile-en-grande-bretagne-la-bbc-sera-financee-par-une-taxe-universelle-a-partir-de-2028-20261216",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-16T14:51:33.000Z",
-   "image": "https://i.f1g.fr/media/cms/2748x1546_crop/2026/12/16/b5a75cb1e75cb78d44ef1de3ca525615fb69e61d27126181264453ba681e39c8.jpg",
    "categorie": "Fiscalité",
    "score": 3
   }
