@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-27T11:46:35.011Z",
+ "majLe": "2026-12-27T21:27:07.582Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -50,7 +50,7 @@
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 1
+   "articles": 0
   },
   {
    "nom": "franceinfo Économie",
