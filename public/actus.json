@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-27T21:27:07.582Z",
+ "majLe": "2026-12-28T14:13:19.596Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -22,7 +22,7 @@
    "nom": "Village de la Justice",
    "url": "https://www.village-justice.com/articles/spip.php?page=backend",
    "ok": true,
-   "articles": 0
+   "articles": 2
   },
   {
    "nom": "Le Monde du Droit",
@@ -56,7 +56,7 @@
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 0
+   "articles": 2
   },
   {
    "nom": "Capital",
@@ -76,6 +76,46 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "village-de-la-justice-https-www-village-justice-com-articles-delais-prescription-bareme-macron-depot-garantie-comment-in",
+   "titre": "Délais de prescription, barème Macron, dépôt de garantie : comment l'information juridique structurée prépare mieux le premier rendez-vous avocat-client.",
+   "url": "https://www.village-justice.com/articles/delais-prescription-bareme-macron-depot-garantie-comment-information-juridique,60594.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+   "source": "Village de la Justice",
+   "date": "2026-12-28T14:30:00.000Z",
+   "image": "https://www.village-justice.com/articles/local/cache-gd2/db/60b001f5676040ca7e6cefea204f06.jpg?1797244201",
+   "categorie": "Social",
+   "score": 3
+  },
+  {
+   "id": "village-de-la-justice-https-www-village-justice-com-articles-avocat-enqueteur-attention-aux-conflits-interets-60792-html",
+   "titre": "Avocat enquêteur : attention aux conflits d'intérêts. Par Yann-Maël Larher, Avocat.",
+   "url": "https://www.village-justice.com/articles/avocat-enqueteur-attention-aux-conflits-interets,60792.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+   "source": "Village de la Justice",
+   "date": "2026-12-28T14:00:00.000Z",
+   "image": "https://www.village-justice.com/articles/local/cache-gd2/7e/596234eb805d8495912ea673a149a5.jpg?1798016523",
+   "categorie": "Social",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-entreprises-reportage-c-est-toute-notre-vie-au-dernier-jour-du-bhv-c",
+   "titre": "REPORTAGE. \"C'est toute notre vie\" : au dernier jour du BHV, clients et salariés ne cachent pas leur \"tristesse énorme\" au moment de quitter les lieux",
+   "url": "https://www.franceinfo.fr/economie/entreprises/reportage-c-est-toute-notre-vie-au-dernier-jour-du-bhv-clients-et-salaries-ne-cachent-pas-leur-tristesse-enorme-au-moment-de-quitter-les-lieux_8346731.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-28T11:43:08.000Z",
+   "image": "https://www.franceinfo.fr/pictures/jGIQGyJXSkCg66MKG92HgmB18ys/0x535:5712x3748/432x243/filters:format(jpg)/2026/12/28/6b3218362e2a1077780740.jpg",
+   "categorie": "Social",
+   "score": 6
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-impots-une-cellule-de-regularisation-ouverte-sur-le-site-des-impots-",
+   "titre": "Une cellule de régularisation ouverte sur le site des impôts dès le 1er janvier pour les repentis fiscaux",
+   "url": "https://www.franceinfo.fr/economie/impots/une-cellule-de-regularisation-ouverte-sur-le-site-des-impots-des-le-1er-janvier-pour-les-repentis-fiscaux_8346797.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-28T08:23:15.000Z",
+   "image": "https://www.franceinfo.fr/pictures/7P7o2KzCRoXqtDriBscJQgNb6TU/0x149:5000x2962/432x243/filters:format(jpg)/2026/12/28/6b321c1b9e9fc383290546.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "le-figaro-conomie-https-video-lefigaro-fr-figaro-economie-l-argent-recu-a-noel-doit-il-faire-l-objet-d-une-declaration-f",
    "titre": "L'argent reçu à Noël doit-il faire l'objet d'une déclaration fiscale ?",
@@ -834,46 +874,6 @@
    "source": "Le Figaro Économie",
    "date": "2026-12-16T18:53:57.000Z",
    "image": "https://i.f1g.fr/media/cms/2392x1346_crop/2026/12/16/ed238309e95efa283b77909649e47247130e5ffff8e78bc18f09d22cce891754.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-budget-2027-de-nombreux-senateurs-de-la-droite-et-du-centre-q",
-   "titre": "Budget 2027 : de nombreux sénateurs de la droite et du centre quittent l'hémicycle pour dénoncer la \"mascarade budgétaire\" du gouvernement",
-   "url": "https://www.franceinfo.fr/economie/budget/budget-2027-de-nombreux-senateurs-de-la-droite-et-du-centre-quittent-l-hemicycle-pour-denoncer-la-mascarade-budgetaire-du-gouvernement_8332425.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-16T18:39:27.000Z",
-   "image": "https://www.franceinfo.fr/pictures/PsT43pDhuSR5ZkbaJaLIjIdvJY8/0x0:7482x4208/432x243/filters:format(jpg)/2026/12/16/6b22d185be795915151603.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-16-au-royaume-uni-tous-les-foyers-paieront-une-taxe-pour-",
-   "titre": "Au Royaume-Uni, tous les foyers paieront une taxe pour financer la BBC",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/16/au-royaume-uni-tous-les-foyers-paieront-une-taxe-pour-financer-la-bbc_6822262_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-16T18:30:02.000Z",
-   "image": "https://img.lemde.fr/2026/12/16/1247/0/7922/3961/644/322/60/0/2251caf_ftp-1-1tkvsqtg6yst-4c361ed8e40c432a8976e1cc01595d6e-0-429c15caaafc4828b105c59b0f4f642d.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "village-de-la-justice-https-www-village-justice-com-articles-comment-bien-preparer-concours-enm-48208-html-utm-source-ba",
-   "titre": "Le point sur les prépas pour le concours de l'ENM.",
-   "url": "https://www.village-justice.com/articles/comment-bien-preparer-concours-enm,48208.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
-   "source": "Village de la Justice",
-   "date": "2026-12-16T18:30:00.000Z",
-   "image": "https://www.village-justice.com/articles/local/cache-gd2/d8/bdbcf11283257a456afd89f28f9772.jpg?1797442780",
-   "categorie": "Comptabilité & audit",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-16-taxe-de-sejour-a-oleron-l-amende-de-booking-alourdie-e",
-   "titre": "Taxe de séjour à Oléron : l’amende de Booking alourdie en appel",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/16/taxe-de-sejour-a-oleron-l-amende-de-booking-alourdie-en-appel_6822217_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-16T15:09:50.000Z",
-   "image": "https://img.lemde.fr/2026/07/28/500/0/3000/1500/644/322/60/0/fe9f787_upload-1-0u8gqh3rov3p-frame-1192.jpg",
    "categorie": "Fiscalité",
    "score": 3
   }
