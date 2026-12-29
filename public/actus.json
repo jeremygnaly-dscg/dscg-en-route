@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-29T13:30:11.936Z",
+ "majLe": "2026-12-29T22:42:40.059Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -11,7 +11,7 @@
    "nom": "Entreprendre Service-Public",
    "url": "https://www.service-public.fr/abonnements/rss/actu-actu-pro.rss",
    "ok": true,
-   "articles": 1
+   "articles": 2
   },
   {
    "nom": "Compta Online",
@@ -22,7 +22,7 @@
    "nom": "Village de la Justice",
    "url": "https://www.village-justice.com/articles/spip.php?page=backend",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Le Monde du Droit",
@@ -44,7 +44,7 @@
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 1
+   "articles": 0
   },
   {
    "nom": "Le Figaro Économie",
@@ -56,7 +56,7 @@
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Capital",
@@ -76,6 +76,46 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-immobilier-deauville-vote-en-faveur-d-une-taxe-sur-les-residences-se",
+   "titre": "Deauville vote en faveur d'une taxe sur les résidences secondaires vides",
+   "url": "https://www.franceinfo.fr/economie/immobilier/deauville-vote-en-faveur-d-une-taxe-sur-les-residences-secondaires-vides_8349098.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-29T21:31:11.000Z",
+   "image": "https://www.franceinfo.fr/pictures/rY6pIi38qg4FnU2ggr0cKrnrYrY/0x73:5000x2885/432x243/filters:format(jpg)/2026/12/29/6b3425940b507360484383.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "capital-https-www-capital-fr-immobilier-loi-logement-sebastien-lecornu-veut-une-promulgation-avant-la-fin-de-l-hiver-153",
+   "titre": "Loi logement : Sébastien Lecornu veut une promulgation avant la fin de l'hiver",
+   "url": "https://www.capital.fr/immobilier/loi-logement-sebastien-lecornu-veut-une-promulgation-avant-la-fin-de-l-hiver-1532953",
+   "source": "Capital",
+   "date": "2026-12-29T19:00:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~29~770a9fd8-ed17-4ee2-bdce-2bf27fedc6bd.jpg/1200x900/focus-point/516%2C207/loi-logement-sebastien-lecornu-veut-une-promulgation-avant-la-fin-de-l-hiver.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-l-italie-de-giorgia-meloni-adopte-un-budget-2027-aux-accents-elector",
+   "titre": "L’Italie de Giorgia Meloni adopte un budget 2027 aux accents électoraux",
+   "url": "https://www.lefigaro.fr/conjoncture/l-italie-de-giorgia-meloni-adopte-un-budget-2027-aux-accents-electoraux-20261229",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-29T17:15:00.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/29/48bfd5c59728a29e4285bfe7d08a49845249a6cf727dbf58c257bb80a6eb5c15.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "village-de-la-justice-https-www-village-justice-com-articles-contestation-rupture-conventionnelle-salarie-protege-delai-",
+   "titre": "Contestation de la rupture conventionnelle d'un salarié protégé : le délai de prescription court à compter de l'homologation, même en l'absence d'autorisation de l'inspecteur du travail. Par Frédéric Chhum, Avocat et Léa Fakhreddine, Étudiante en Droit.",
+   "url": "https://www.village-justice.com/articles/contestation-rupture-conventionnelle-salarie-protege-delai-prescription-court,60668.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+   "source": "Village de la Justice",
+   "date": "2026-12-29T16:30:00.000Z",
+   "image": "https://www.village-justice.com/articles/local/cache-gd2/73/2e09fdf830ffba33dbff1f58254309.jpg?1791978744",
+   "categorie": "Social",
+   "score": 4
+  },
   {
    "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-bercy-accorde-un-delai-de-tolerance-pour-payer-les-amendes-en-ligne-",
    "titre": "Bercy accorde un «délai de tolérance» pour payer les amendes en ligne après une suspicion de cyberattaque",
@@ -105,6 +145,17 @@
    "image": "https://img.lemde.fr/2026/12/28/242/0/3246/1623/644/322/60/0/8b5e39a_upload-1-h9w3qkquxoov-2026-11-24t054058z-1359775028-mt1sopaimg5638-rtrmadp-3-sopa.JPG",
    "categorie": "Fiscalité",
    "score": 3
+  },
+  {
+   "id": "entreprendre-service-public-https-entreprendre-service-public-gouv-fr-actualites-a19205-xtor-rss-112",
+   "titre": "Attestation France Travail : simplification des modalités de remise au salarié",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A19205?xtor=RSS-112",
+   "source": "Entreprendre Service-Public",
+   "officiel": true,
+   "date": "2026-12-28T23:00:00.000Z",
+   "image": "https://www.service-public.gouv.fr/webapp/images/actu/extralarge/null",
+   "categorie": "Social",
+   "score": 4
   },
   {
    "id": "franceinfo-conomie-https-www-franceinfo-fr-societe-education-avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-cho",
@@ -826,56 +877,6 @@
    "image": "https://www.franceinfo.fr/pictures/VYufgN0UiTXJhgNUqfOBX7gQqzE/0x0:1520x855/432x243/filters:format(jpg)/2026/12/17/6b24443e0635a577696196.jpg",
    "categorie": "Social",
    "score": 7
-  },
-  {
-   "id": "capital-https-www-capital-fr-immobilier-apl-2027-le-gel-confirme-ce-qui-change-pour-les-etudiants-1532757",
-   "titre": "APL 2027 : le gel confirmé, ce qui change pour les étudiants",
-   "url": "https://www.capital.fr/immobilier/apl-2027-le-gel-confirme-ce-qui-change-pour-les-etudiants-1532757",
-   "source": "Capital",
-   "date": "2026-12-17T18:23:03.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~17~65aef560-77c2-4b2e-b97e-3f8b2559b46b.jpg/1200x900/focus-point/849%2C950/apl-2027-le-gel-confirme-ce-qui-change-pour-les-etudiants.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-edito-budget-2027-avez-vous-deja-vu-un-senateur-centriste-en-",
-   "titre": "ÉDITO. Budget 2027 : avez-vous déjà vu un sénateur centriste en colère ?",
-   "url": "https://www.franceinfo.fr/economie/budget/edito-budget-2027-avez-vous-deja-vu-un-senateur-centriste-en-colere_8333709.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-17T14:18:58.000Z",
-   "image": "https://www.franceinfo.fr/pictures/3z3uJhu7SJCsOKq1r5hRFIFxI9s/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/17/6b23ee5b04236178240927.png",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-idees-article-2026-12-17-autoroutes-le-peage-est-il-devenu-un-impot-que-personne-n",
-   "titre": "Autoroutes : « Le péage est-il devenu un impôt que personne n’a voté ? »",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/17/autoroutes-le-peage-est-il-devenu-un-impot-que-personne-n-a-vote_6822551_3232.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-17T14:00:09.000Z",
-   "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/42f3164_upload-1-wxnr86mtjzcp-frame-1290.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-17-au-bresil-lula-degaine-sa-taxe-contre-les-plateformes-",
-   "titre": "Au Brésil, Lula dégaine sa taxe contre les plateformes numériques",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/17/au-bresil-lula-degaine-sa-taxe-contre-les-plateformes-numeriques_6822545_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-17T13:00:04.000Z",
-   "image": "https://img.lemde.fr/2026/12/17/188/0/8256/4128/644/322/60/0/83c06dd_upload-1-c3r077tfdgrx-afp-20261215-e2l929d-v1-highres-776603215.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "village-de-la-justice-https-www-village-justice-com-articles-licenciement-verbal-plus-projet-une-decision-irrevocable-em",
-   "titre": "Licenciement verbal : plus qu'un projet, une décision irrévocable de l'employeur. Par Jonathan Kochel, Avocat.",
-   "url": "https://www.village-justice.com/articles/licenciement-verbal-plus-projet-une-decision-irrevocable-employeur,60706.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
-   "source": "Village de la Justice",
-   "date": "2026-12-17T11:30:00.000Z",
-   "image": "https://www.village-justice.com/articles/local/cache-gd2/ce/dd4c0c963a3b5f3bfc1329b4069d66.jpg?1797503404",
-   "categorie": "Social",
-   "score": 4
   }
  ],
  "ecartes": []
