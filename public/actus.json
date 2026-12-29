@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-28T14:13:19.596Z",
+ "majLe": "2026-12-29T01:04:55.338Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -11,7 +11,7 @@
    "nom": "Entreprendre Service-Public",
    "url": "https://www.service-public.fr/abonnements/rss/actu-actu-pro.rss",
    "ok": true,
-   "articles": 2
+   "articles": 1
   },
   {
    "nom": "Compta Online",
@@ -22,7 +22,7 @@
    "nom": "Village de la Justice",
    "url": "https://www.village-justice.com/articles/spip.php?page=backend",
    "ok": true,
-   "articles": 2
+   "articles": 1
   },
   {
    "nom": "Le Monde du Droit",
@@ -62,7 +62,7 @@
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 0
+   "articles": 1
   }
  ],
  "images": {
@@ -76,6 +76,46 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-societe-education-avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-cho",
+   "titre": "Avec l'adoption du budget, 173 000 étudiants vont devoir choisir entre les aides au logement ou un avantage fiscal pour leurs parents à la rentrée 2027",
+   "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-28T19:26:02.000Z",
+   "image": "https://www.franceinfo.fr/pictures/phNjg_SfsfdQ7aNiGucSjtxvIOs/0x219:4256x2613/432x243/filters:format(jpg)/2026/12/28/6b32b798ee5a0341951325.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-emploi-pole-emploi-suppression-de-postes-a-france-travail-les-salari",
+   "titre": "Suppression de postes à France Travail : les salariés en colère",
+   "url": "https://www.franceinfo.fr/economie/emploi/pole-emploi/suppression-de-postes-a-france-travail-les-salaries-en-colere_8347163.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-28T19:00:02.000Z",
+   "image": "https://www.franceinfo.fr/pictures/pgIjTDpF1hnY5-Fyhd5wJgeQMyU/0x656:1080x1263/432x243/filters:format(jpg)/2026/12/28/6b3265a870a1e613493230.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "village-de-la-justice-https-www-village-justice-com-articles-contrainte-urssaf-executoire-apres-deux-jours-que-peut-fair",
+   "titre": "Contrainte URSSAF exécutoire après deux jours : que peut faire le cotisant ? Par Hakim Razouane.",
+   "url": "https://www.village-justice.com/articles/contrainte-urssaf-executoire-apres-deux-jours-que-peut-faire-cotisant,60862.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+   "source": "Village de la Justice",
+   "date": "2026-12-28T18:30:00.000Z",
+   "image": "https://www.village-justice.com/articles/local/cache-gd2/b7/af58e134a416e9bcd06fd45fd2dc4e.jpg?1798479003",
+   "categorie": "Social",
+   "score": 3
+  },
+  {
+   "id": "capital-https-www-capital-fr-votre-argent-bitcoin-faut-il-vendre-garder-ou-racheter-apres-60-de-chute-1532849",
+   "titre": "Bitcoin : faut-il vendre, garder ou racheter après 60% de chute ?",
+   "url": "https://www.capital.fr/votre-argent/bitcoin-faut-il-vendre-garder-ou-racheter-apres-60-de-chute-1532849",
+   "source": "Capital",
+   "date": "2026-12-28T17:00:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~28~deae3a45-fb2f-4eae-bd1a-93b46f5abfe2.jpg/1200x900/focus-point/1099%2C896/bitcoin-faut-il-vendre-garder-ou-racheter-apres-60-de-chute.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "village-de-la-justice-https-www-village-justice-com-articles-delais-prescription-bareme-macron-depot-garantie-comment-in",
    "titre": "Délais de prescription, barème Macron, dépôt de garantie : comment l'information juridique structurée prépare mieux le premier rendez-vous avocat-client.",
@@ -836,46 +876,6 @@
    "image": "https://www.franceinfo.fr/pictures/WoqmSW5B8XRt9cUEJhRPpSSPXSY/0x0:1200x675/432x243/filters:format(jpg)/2026/12/17/6b239fa0d33ae760254377.jpg",
    "categorie": "Social",
    "score": 7
-  },
-  {
-   "id": "capital-https-www-capital-fr-votre-argent-introduction-en-bourse-ipo-comment-acheter-des-actions-quand-on-est-particulie",
-   "titre": "Introduction en Bourse (IPO) : comment acheter des actions quand on est particulier",
-   "url": "https://www.capital.fr/votre-argent/introduction-en-bourse-ipo-comment-acheter-des-actions-quand-on-est-particulier-1532693",
-   "source": "Capital",
-   "date": "2026-12-17T05:45:00.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~15~af3f7dfd-abc2-425c-a600-87112e76500c.jpg/1200x900/focus-point/1100%2C769/introduction-en-bourse-ipo-comment-acheter-des-actions-quand-on-est-particulier.jpg",
-   "categorie": "Fiscalité",
-   "score": 5
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-radio-les-informes-de-france-info-budget-malgre-les-promesses-plus-d-i",
-   "titre": "Budget : malgré les promesses, plus d'impôts en 2027. Les informes du mercredi 16 décembre 2026",
-   "url": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/budget-malgre-les-promesses-plus-d-impots-en-2027-les-informes-du-mercredi-16-decembre-2026_8310297.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-16T19:29:39.000Z",
-   "image": "https://www.franceinfo.fr/pictures/imKZ-j9GETaSPfcAHOq-UKoxyRY/206x72:1073x560/432x243/filters:format(jpg)/2026/12/16/6b22e67b4e792428353037.png",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-budget-2027-ce-que-vous-pourriez-payer-en-plus-sur-les-indemnites-de",
-   "titre": "Budget 2027 : ce que vous pourriez payer en plus sur les indemnités de licenciement et de rupture conventionnelle perçues en 2026",
-   "url": "https://www.lefigaro.fr/conjoncture/budget-2027-ce-que-vous-pourriez-payer-en-plus-sur-les-indemnites-de-licenciement-et-de-rupture-conventionnelle-percues-en-2026-20261216",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-16T19:05:24.000Z",
-   "image": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/16/90058e1dce33dcdc9a6945d3a0c4d7d3bfc2d025859cc4236fe5fe3ed28cf918.jpg",
-   "categorie": "Social",
-   "score": 7
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-medias-si-elle-vise-vincent-bollore-la-hausse-de-la-tva-rate-sa-cible-le-patron-",
-   "titre": "«Si elle vise Vincent Bolloré, la hausse de la TVA rate sa cible» : le patron de Canal+ s’insurge contre le budget 2027",
-   "url": "https://www.lefigaro.fr/medias/si-elle-vise-vincent-bollore-la-hausse-de-la-tva-rate-sa-cible-le-patron-de-canal-s-insurge-contre-le-budget-2027-20261216",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-16T18:53:57.000Z",
-   "image": "https://i.f1g.fr/media/cms/2392x1346_crop/2026/12/16/ed238309e95efa283b77909649e47247130e5ffff8e78bc18f09d22cce891754.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
   }
  ],
  "ecartes": []
