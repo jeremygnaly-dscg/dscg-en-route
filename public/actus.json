@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-29T01:04:55.338Z",
+ "majLe": "2026-12-29T13:30:11.936Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -22,7 +22,7 @@
    "nom": "Village de la Justice",
    "url": "https://www.village-justice.com/articles/spip.php?page=backend",
    "ok": true,
-   "articles": 1
+   "articles": 0
   },
   {
    "nom": "Le Monde du Droit",
@@ -44,19 +44,19 @@
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 2
+   "articles": 0
   },
   {
    "nom": "Capital",
@@ -76,6 +76,36 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-bercy-accorde-un-delai-de-tolerance-pour-payer-les-amendes-en-ligne-",
+   "titre": "Bercy accorde un «délai de tolérance» pour payer les amendes en ligne après une suspicion de cyberattaque",
+   "url": "https://www.lefigaro.fr/conjoncture/bercy-accorde-un-delai-de-tolerance-pour-payer-les-amendes-en-ligne-apres-une-suspicion-de-cyberattaque-20261229",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-29T12:45:43.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/49250f634b16e39af704b50b63f57803b2ac226dd9961154ecca2d2cc997ea18.JPG",
+   "categorie": "Fiscalité",
+   "score": 5
+  },
+  {
+   "id": "capital-https-www-capital-fr-immobilier-taxe-sur-les-logements-vacants-a-paris-ce-que-rapporte-la-mise-en-location-15329",
+   "titre": "Taxe sur les logements vacants à Paris : ce que rapporte la mise en location",
+   "url": "https://www.capital.fr/immobilier/taxe-sur-les-logements-vacants-a-paris-ce-que-rapporte-la-mise-en-location-1532942",
+   "source": "Capital",
+   "date": "2026-12-29T12:00:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~29~c3092dae-e7e4-4eee-bdca-88f853a01e5e.jpg/1200x900/focus-point/1364%2C665/taxe-sur-les-logements-vacants-a-paris-ce-que-rapporte-la-mise-en-location.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-29-l-extreme-droite-bresilienne-seduite-par-le-modele-par",
+   "titre": "L’extrême droite brésilienne séduite par le « modèle Paraguayen » : ici, « c’est la loi de l’entrepreneur »",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/29/l-extreme-droite-bresilienne-seduite-par-le-modele-paraguayen-ici-c-est-la-loi-de-l-entrepreneur_6826228_3234.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-29T09:00:04.000Z",
+   "image": "https://img.lemde.fr/2026/12/28/242/0/3246/1623/644/322/60/0/8b5e39a_upload-1-h9w3qkquxoov-2026-11-24t054058z-1359775028-mt1sopaimg5638-rtrmadp-3-sopa.JPG",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "franceinfo-conomie-https-www-franceinfo-fr-societe-education-avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-cho",
    "titre": "Avec l'adoption du budget, 173 000 étudiants vont devoir choisir entre les aides au logement ou un avantage fiscal pour leurs parents à la rentrée 2027",
@@ -846,36 +876,6 @@
    "image": "https://www.village-justice.com/articles/local/cache-gd2/ce/dd4c0c963a3b5f3bfc1329b4069d66.jpg?1797503404",
    "categorie": "Social",
    "score": 4
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-idees-article-2026-12-17-autoroutes-le-prix-de-la-defiance-entre-l-etat-et-les-exp",
-   "titre": "Autoroutes : le prix de la défiance entre l’Etat et les exploitants privés",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/17/autoroutes-le-prix-de-la-defiance-entre-l-etat-et-les-exploitants-prives_6822529_3232.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-17T11:00:03.000Z",
-   "image": "https://img.lemde.fr/2026/07/14/458/0/5500/2750/644/322/60/0/ff844c5_ftp-1-yqaab1j53kyk-2026-07-14t141123z-808486358-rc2pdma1s0ib-rtrmadp-3-europe-weather-france-wildfire.JPG",
-   "categorie": "Fiscalité",
-   "score": 5
-  },
-  {
-   "id": "village-de-la-justice-https-www-village-justice-com-articles-factures-fictives-fausses-factures-amende-article-1737-cgi-",
-   "titre": "Factures fictives et fausses factures : l'amende de 50 % de l'article 1737 du CGI ne frappe que celui qui délivre la facture. Par Frédéric Naïm, Avocat.",
-   "url": "https://www.village-justice.com/articles/factures-fictives-fausses-factures-amende-article-1737-cgi-frappe-que-celui-qui,60699.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
-   "source": "Village de la Justice",
-   "date": "2026-12-17T11:00:00.000Z",
-   "image": "https://www.village-justice.com/articles/local/cache-gd2/06/4fb5ff7af118f923f54b68f48567b4.jpg?1794553203",
-   "categorie": "Comptabilité & audit",
-   "score": 6
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-mauvaise-surprise-pour-les-salaries-en-situation-de-licenciem",
-   "titre": "Mauvaise surprise pour les salariés en situation de licenciement ou de rupture conventionnelle : le gouvernement veut instaurer une taxe sur les indemnités... et la rendre rétroactive",
-   "url": "https://www.franceinfo.fr/economie/budget/mauvaise-surprise-pour-les-salaries-en-situation-de-licenciement-ou-de-rupture-conventionnelle-le-gouvernement-veut-instaurer-une-taxe-sur-les-indemnites-et-la-rendre-retroactive_8333109.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-17T09:38:46.000Z",
-   "image": "https://www.franceinfo.fr/pictures/WoqmSW5B8XRt9cUEJhRPpSSPXSY/0x0:1200x675/432x243/filters:format(jpg)/2026/12/17/6b239fa0d33ae760254377.jpg",
-   "categorie": "Social",
-   "score": 7
   }
  ],
  "ecartes": []
