@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-30T12:48:41.137Z",
+ "majLe": "2026-12-30T22:46:34.612Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -11,7 +11,7 @@
    "nom": "Entreprendre Service-Public",
    "url": "https://www.service-public.fr/abonnements/rss/actu-actu-pro.rss",
    "ok": true,
-   "articles": 1
+   "articles": 2
   },
   {
    "nom": "Compta Online",
@@ -22,7 +22,7 @@
    "nom": "Village de la Justice",
    "url": "https://www.village-justice.com/articles/spip.php?page=backend",
    "ok": true,
-   "articles": 1
+   "articles": 0
   },
   {
    "nom": "Le Monde du Droit",
@@ -44,25 +44,25 @@
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 1
+   "articles": 0
   },
   {
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 0
+   "articles": 2
   },
   {
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 2
+   "articles": 3
   },
   {
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 1
+   "articles": 4
   }
  ],
  "images": {
@@ -76,6 +76,96 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "capital-https-www-capital-fr-economie-politique-saisir-le-tribunal-administratif-vous-coutera-50-euros-le-conseil-consti",
+   "titre": "Saisir le tribunal administratif vous coûtera 50 euros : le Conseil constitutionnel valide la fin de la gratuité",
+   "url": "https://www.capital.fr/economie-politique/saisir-le-tribunal-administratif-vous-coutera-50-euros-le-conseil-constitutionnel-valide-la-fin-de-la-gratuite-1532976",
+   "source": "Capital",
+   "date": "2026-12-30T21:35:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~30~483aba95-0dca-47fd-aa5d-574ba36e0a12.jpg/1200x900/focus-point/1368%2C1230/saisir-le-tribunal-administratif-vous-coutera-50-euros-le-conseil-constitutionnel-valide-la-fin-de-la-gratuite.jpg",
+   "categorie": "Fiscalité",
+   "score": 6
+  },
+  {
+   "id": "capital-https-www-capital-fr-immobilier-lmnp-2027-le-plafond-de-10-000-euros-est-valide-les-apl-gelees-1532978",
+   "titre": "LMNP 2027 : le plafond de 10 000 euros est validé, les APL gelées",
+   "url": "https://www.capital.fr/immobilier/lmnp-2027-le-plafond-de-10-000-euros-est-valide-les-apl-gelees-1532978",
+   "source": "Capital",
+   "date": "2026-12-30T21:00:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~30~d349fe38-921b-405c-88ee-58eeaef5e862.jpg/1200x900/focus-point/1958%2C1046/lmnp-2027-le-plafond-de-10-000-euros-est-valide-les-apl-gelees.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "capital-https-www-capital-fr-votre-retraite-impot-l-abattement-de-10-des-retraites-sera-bien-plafonne-a-1-000-euros-le-c",
+   "titre": "Impôt : l'abattement de 10 % des retraités sera bien plafonné à 1 000 euros, le Conseil constitutionnel a tranché",
+   "url": "https://www.capital.fr/votre-retraite/impot-l-abattement-de-10-des-retraites-sera-bien-plafonne-a-1-000-euros-le-conseil-constitutionnel-a-tranche-1532975",
+   "source": "Capital",
+   "date": "2026-12-30T20:35:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~30~e58f6000-00c1-4d12-91cb-51451dae6819.jpg/1200x900/focus-point/1096%2C989/impot-l-abattement-de-10-des-retraites-sera-bien-plafonne-a-1-000-euros-le-conseil-constitutionnel-a-tranche.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "capital-https-www-capital-fr-economie-politique-conseil-constitutionnel-taxe-lapin-censuree-budget-2027-valide-1532973",
+   "titre": "Conseil constitutionnel : taxe lapin censurée, budget 2027 validé",
+   "url": "https://www.capital.fr/economie-politique/conseil-constitutionnel-taxe-lapin-censuree-budget-2027-valide-1532973",
+   "source": "Capital",
+   "date": "2026-12-30T19:38:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~30~ffdfa2eb-0e59-434b-8add-a63d04f5851d.jpg/1200x900/focus-point/405%2C276/conseil-constitutionnel-taxe-lapin-censuree-budget-2027-valide.jpg",
+   "categorie": "Fiscalité",
+   "score": 4
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-",
+   "titre": "Le Conseil constitutionnel valide l'essentiel du budget de l'Etat et de la Sécu pour 2027, mais censure la taxe sur les rendez-vous médicaux non honorés",
+   "url": "https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-30T19:23:18.000Z",
+   "image": "https://www.franceinfo.fr/pictures/saT2rTdBdKBFG47ofVKUcfb9360/0x204:3981x2444/432x243/filters:format(jpg)/2026/12/30/6b354af85563f263354183.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-fiscalite-des-indemnites-de-licenciement-le-conseil-constitutionnel-",
+   "titre": "Fiscalité des indemnités de licenciement: le Conseil constitutionnel valide la mesure controversée",
+   "url": "https://www.lefigaro.fr/conjoncture/fiscalite-des-indemnites-de-licenciement-le-conseil-constitutionnel-valide-la-mesure-controversee-20261230",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-30T19:20:43.000Z",
+   "image": "https://i.f1g.fr/media/cms/3000x1927_crop/2026/12/30/5e202adaa6e4b198a0292e408de57615f31da6532516b8eda23e289cbc63d1f7.jpg",
+   "categorie": "Fiscalité",
+   "score": 6
+  },
+  {
+   "id": "le-figaro-conomie-https-www-lefigaro-fr-societes-en-alsace-la-taxe-poids-lourds-fait-grincer-des-dents-20261230",
+   "titre": "En Alsace, la taxe poids lourds fait grincer des dents",
+   "url": "https://www.lefigaro.fr/societes/en-alsace-la-taxe-poids-lourds-fait-grincer-des-dents-20261230",
+   "source": "Le Figaro Économie",
+   "date": "2026-12-30T18:15:00.000Z",
+   "image": "https://i.f1g.fr/media/cms/2104x1183_crop/2026/12/30/8ed3f5d192f869ac6b739ce82f301dcc012bd168b1d945e18c20fad36bb509ba.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-societe-education-ca-restera-complique-pour-certaines-personnes-qui-sont-just",
+   "titre": "\"Ça restera compliqué pour certaines personnes qui sont juste au seuil\" : 80 000 étudiants pourraient perdre leur APL",
+   "url": "https://www.franceinfo.fr/societe/education/ca-restera-complique-pour-certaines-personnes-qui-sont-juste-au-seuil-80-000-etudiants-pourraient-perdre-leur-apl_8349989.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-30T15:23:24.000Z",
+   "image": "https://www.franceinfo.fr/pictures/qgnIY6dKygw1i7rhow3l7nejW_c/0x107:1184x773/432x243/filters:format(jpg)/2026/12/30/6b35030ee50a0655381362.png",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-transports-on-est-oblige-d-utiliser-ces-routes-la-en-alsace-l-instau",
+   "titre": "\"On est obligé d'utiliser ces routes-là\" : en Alsace, l'instauration de l'écotaxe poids lourds fait grimacer les chauffeurs",
+   "url": "https://www.franceinfo.fr/economie/transports/on-est-oblige-d-utiliser-ces-routes-la-en-alsace-l-instauration-de-l-ecotaxe-poids-lourds-fait-grimacer-les-chauffeurs_8349977.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-30T13:18:48.000Z",
+   "image": "https://www.franceinfo.fr/pictures/VFDA36mDAc0XAy2UeEM-XNn5YwE/0x73:1120x703/432x243/filters:format(jpg)/2026/12/30/6b35019146d0f647567345.png",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-impots-leboncoin-vinted-pourquoi-l-urssaf-peut-desormais-obtenir-plu",
    "titre": "Leboncoin, Vinted... Pourquoi l'Urssaf peut désormais obtenir plus de données sur les vendeurs",
@@ -125,6 +215,17 @@
    "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~23~5599839f-48e8-425f-a6a0-f504028f60f2.jpg/1200x900/focus-point/767%2C295/actions-fractionnees-ce-que-l-on-achete-vraiment-avec-quelques-euros.jpg",
    "categorie": "Fiscalité",
    "score": 3
+  },
+  {
+   "id": "entreprendre-service-public-https-entreprendre-service-public-gouv-fr-actualites-a19192-xtor-rss-112",
+   "titre": "Bulletins de paie : changements à anticiper au 1er janvier 2027",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A19192?xtor=RSS-112",
+   "source": "Entreprendre Service-Public",
+   "officiel": true,
+   "date": "2026-12-29T23:00:00.000Z",
+   "image": "https://www.service-public.gouv.fr/webapp/images/actu/extralarge/null",
+   "categorie": "Finance",
+   "score": 2
   },
   {
    "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-immobilier-deauville-vote-en-faveur-d-une-taxe-sur-les-residences-se",
@@ -776,106 +877,6 @@
    "image": "https://www.franceinfo.fr/pictures/Jyb_Ajm4xmkec5eZq1X-DZJAMVM/0x193:5000x3006/432x243/filters:format(jpg)/2026/12/18/6b2587b60330e124302868.jpg",
    "categorie": "Fiscalité",
    "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-un-assommoir-fiscal-le-marathon-budgetaire-se-solde-par-de-lourdes-h",
-   "titre": "« Un assommoir fiscal » : le marathon budgétaire se solde par de lourdes hausses d’impôts pour 2027",
-   "url": "https://www.lefigaro.fr/conjoncture/un-assommoir-fiscal-le-marathon-budgetaire-se-solde-par-de-lourdes-hausses-d-impots-pour-2027-20261218",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-18T19:19:29.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/18/a22126abb4ee4439f9906ae659ffe8f889b6971df98bd7cf93a19706040de0c4.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2026-12-18-le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vo",
-   "titre": "Le BHV sera liquidé en janvier, près de 660 salariés vont être licenciés",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vont-etre-licencies_6822882_3234.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-18T18:52:15.000Z",
-   "image": "https://img.lemde.fr/2026/12/18/1197/0/7490/3745/644/322/60/0/8dd6c8c_upload-1-fk3t02symce9-afp-20251006-77uy8g4-v1-highres-franceeconomy.jpg",
-   "categorie": "Social",
-   "score": 6
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-budget-2027-on-est-inquiets-du-doublement-de-la-tva-pour-cana",
-   "titre": "Budget 2027 : \"On est inquiets\" du doublement de la TVA pour Canal+, réagit la Société des réalisatrices et réalisateurs de films",
-   "url": "https://www.franceinfo.fr/economie/budget/budget-2027-on-est-inquiets-du-doublement-de-la-tva-pour-canal-reagit-la-societe-des-realisatrices-et-realisateurs-de-films_8335650.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-18T17:40:57.000Z",
-   "image": "https://www.franceinfo.fr/pictures/D6WkTfgWUqPITOL40QtcFHnLQtM/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/18/6b256feb9d688109839442.jpg",
-   "categorie": "Fiscalité",
-   "score": 5
-  },
-  {
-   "id": "capital-https-www-capital-fr-votre-carriere-indemnite-de-licenciement-imposee-en-2026-combien-d-impot-et-quels-recours-1",
-   "titre": "Indemnité de licenciement imposée en 2026 : combien d'impôt et quels recours ?",
-   "url": "https://www.capital.fr/votre-carriere/indemnite-de-licenciement-imposee-en-2026-combien-d-impot-et-quels-recours-1532780",
-   "source": "Capital",
-   "date": "2026-12-18T17:00:00.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~18~31e1b1ec-7301-4269-bf05-e1b0585ac55a.jpg/1200x900/focus-point/1101%2C628/indemnite-de-licenciement-imposee-en-2026-combien-d-impot-et-quels-recours.jpg",
-   "categorie": "Fiscalité",
-   "score": 6
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-l",
-   "titre": "Abattement fiscal des retraités, gel des APL, moyens pour les lycéens et étudiants… Voici les principales mesures qui vous concernent dans le budget 2027",
-   "url": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-18T16:03:06.000Z",
-   "image": "https://www.franceinfo.fr/pictures/iOYBy9CbyF1mkxAgN4RqJUZP4gY/0x0:1200x675/432x243/filters:format(jpg)/2026/12/18/6b24f87c8ffbc953788811.jpg",
-   "categorie": "Fiscalité",
-   "score": 5
-  },
-  {
-   "id": "capital-https-www-capital-fr-immobilier-lmnp-2027-combien-d-impot-en-plus-apres-la-reforme-trois-simulations-1532773",
-   "titre": "LMNP 2027 : combien d'impôt en plus après la réforme ? Trois simulations",
-   "url": "https://www.capital.fr/immobilier/lmnp-2027-combien-d-impot-en-plus-apres-la-reforme-trois-simulations-1532773",
-   "source": "Capital",
-   "date": "2026-12-18T15:00:00.000Z",
-   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~18~ece27168-e5f4-4fdc-9935-7de4987480cf.jpg/1200x900/focus-point/844%2C1805/lmnp-2027-combien-d-impot-en-plus-apres-la-reforme-trois-simulations.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "cnil-https-www-cnil-fr-fr-webinaire-sanction-simplifiee",
-   "titre": "Revoir le webinaire - La procédure de sanction simplifiée",
-   "url": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee",
-   "source": "CNIL",
-   "officiel": true,
-   "date": "2026-12-18T12:00:00.000Z",
-   "categorie": "Numérique",
-   "score": 2
-  },
-  {
-   "id": "cnil-https-www-cnil-fr-fr-cepd-avis-donnees-infractions-penales",
-   "titre": "Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL",
-   "url": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales",
-   "source": "CNIL",
-   "officiel": true,
-   "date": "2026-12-18T12:00:00.000Z",
-   "categorie": "Numérique",
-   "score": 2
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-en-direct-budget-2027-sebastien-lecornu-article-49-3-impots-mesures-",
-   "titre": "EN DIRECT - Budget 2027 : Sébastien Lecornu face aux ultimes motions de censure, l’adoption définitive des textes en passe d’être entérinée",
-   "url": "https://www.lefigaro.fr/conjoncture/en-direct-budget-2027-sebastien-lecornu-article-49-3-impots-mesures-retraites-contrats-indemnites-rupture-20261218",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-18T10:29:03.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/18/3b7969da27d766456d8c364cf5c79c862b31674a805e49d6909b2ab701a1ba58.jpg",
-   "categorie": "Fiscalité",
-   "score": 4
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-politique-taxe-sur-les-indemnites-de-licenciement-au-dela-de-48-060-euros-bea",
-   "titre": "Taxe sur les indemnités de licenciement au-delà de 48 060 euros : \"Beaucoup de gens se sentent concernés, en réalité, 95% ne le sont pas\", assure David Amiel, ministre des Comptes publics",
-   "url": "https://www.franceinfo.fr/politique/taxe-sur-les-indemnites-de-licenciement-au-dela-de-48-060-euros-beaucoup-de-gens-se-sentent-concernes-en-realite-95-ne-le-sont-pas-assure-david-amiel-ministre-des-comptes-publics_8334678.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-18T08:07:16.000Z",
-   "image": "https://www.franceinfo.fr/pictures/-3bJIryrsQjsuRfSIB6tEVhDkTw/0x30:1239x726/432x243/filters:format(jpg)/2026/12/18/6b24e995685a9621302979.jpg",
-   "categorie": "Fiscalité",
-   "score": 6
   }
  ],
  "ecartes": []
