@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-29T22:42:40.059Z",
+ "majLe": "2026-12-30T12:48:41.137Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -11,7 +11,7 @@
    "nom": "Entreprendre Service-Public",
    "url": "https://www.service-public.fr/abonnements/rss/actu-actu-pro.rss",
    "ok": true,
-   "articles": 2
+   "articles": 1
   },
   {
    "nom": "Compta Online",
@@ -44,19 +44,19 @@
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 1
+   "articles": 0
   },
   {
    "nom": "franceinfo Économie",
    "url": "https://www.francetvinfo.fr/economie.rss",
    "ok": true,
-   "articles": 1
+   "articles": 2
   },
   {
    "nom": "Capital",
@@ -76,6 +76,56 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-impots-leboncoin-vinted-pourquoi-l-urssaf-peut-desormais-obtenir-plu",
+   "titre": "Leboncoin, Vinted... Pourquoi l'Urssaf peut désormais obtenir plus de données sur les vendeurs",
+   "url": "https://www.franceinfo.fr/economie/impots/leboncoin-vinted-pourquoi-l-urssaf-peut-desormais-obtenir-plus-de-donnees-sur-les-vendeurs_8349923.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-30T12:06:32.000Z",
+   "image": "https://www.franceinfo.fr/pictures/_rDpO-cBujnv6RMhjmRJ5kTscmc/0x205:3936x2419/432x243/filters:format(jpg)/2026/12/24/6b2d0f3f2973d678904273.jpg",
+   "categorie": "Social",
+   "score": 3
+  },
+  {
+   "id": "village-de-la-justice-https-www-village-justice-com-articles-quelle-est-portee-article-livre-des-procedures-fiscales-lpf",
+   "titre": "Quelle est la portée de l'article L80 A du Livre des procédures fiscales (LPF) et notamment son articulation avec les exigences du droit de l'UE ? Par Jean-Claude Carra, Consultant fiscal.",
+   "url": "https://www.village-justice.com/articles/quelle-est-portee-article-livre-des-procedures-fiscales-lpf-notamment-son,60869.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+   "source": "Village de la Justice",
+   "date": "2026-12-30T11:30:00.000Z",
+   "image": "https://www.village-justice.com/articles/local/cache-gd2/81/d65d0cb2305bab680fd7a8dfc19bf7.png?1793718007",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-budget-2027-11-recours-vont-etre-examines-par-le-conseil-cons",
+   "titre": "Budget 2027 : onze recours vont être examinés par le Conseil constitutionnel ce 30 décembre",
+   "url": "https://www.franceinfo.fr/economie/budget/budget-2027-11-recours-vont-etre-examines-par-le-conseil-constitutionnel-ce-30-decembre_8349665.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo Économie",
+   "date": "2026-12-30T10:44:30.000Z",
+   "image": "https://www.franceinfo.fr/pictures/c2t--6yrT29pl9-el7HhvS18fwI/199x0:1390x670/432x243/filters:format(jpg)/2026/12/30/6b34cba077725207980981.png",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-idees-article-2026-12-30-guillaume-allegre-economiste-la-social-democratie-est-moi",
+   "titre": "Guillaume Allègre, économiste : « La social-démocratie est moins un compromis qu’une double exigence »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/30/guillaume-allegre-economiste-la-social-democratie-est-moins-un-compromis-qu-une-double-exigence_6826575_3232.html",
+   "source": "Le Monde Économie",
+   "date": "2026-12-30T10:30:11.000Z",
+   "image": "https://img.lemde.fr/2026/02/25/124/0/1500/750/644/322/60/0/7777502_upload-1-gfclbpystwg6-frame-829.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "capital-https-www-capital-fr-votre-argent-actions-fractionnees-ce-que-l-on-achete-vraiment-avec-quelques-euros-1532859",
+   "titre": "Actions fractionnées : ce que l'on achète vraiment avec quelques euros",
+   "url": "https://www.capital.fr/votre-argent/actions-fractionnees-ce-que-l-on-achete-vraiment-avec-quelques-euros-1532859",
+   "source": "Capital",
+   "date": "2026-12-30T05:45:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2026~12~23~5599839f-48e8-425f-a6a0-f504028f60f2.jpg/1200x900/focus-point/767%2C295/actions-fractionnees-ce-que-l-on-achete-vraiment-avec-quelques-euros.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-immobilier-deauville-vote-en-faveur-d-une-taxe-sur-les-residences-se",
    "titre": "Deauville vote en faveur d'une taxe sur les résidences secondaires vides",
@@ -826,57 +876,6 @@
    "image": "https://www.franceinfo.fr/pictures/-3bJIryrsQjsuRfSIB6tEVhDkTw/0x30:1239x726/432x243/filters:format(jpg)/2026/12/18/6b24e995685a9621302979.jpg",
    "categorie": "Fiscalité",
    "score": 6
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-emmanuel-moulin-au-figaro-l-ajustement-budgetaire-passe-tres-largeme",
-   "titre": "Emmanuel Moulin au Figaro : « L’ajustement budgétaire passe très largement par des hausses d’impôts, il faut rééquilibrer »",
-   "url": "https://www.lefigaro.fr/conjoncture/emmanuel-moulin-au-figaro-l-ajustement-budgetaire-passe-tres-largement-par-des-hausses-d-impots-il-faut-reequilibrer-20261218",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-18T07:29:36.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x2002_crop/2026/12/18/9805eb97aac58982f379e935cbdeeb597bb59a75174aab1b7b67ba2f4c58f123.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-replay-radio-le-decryptage-eco-retraites-etudiants-entreprises-ce-qui-va-chan",
-   "titre": "Retraités, étudiants, entreprises... Ce qui va changer avec l'adoption du budget 2027",
-   "url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/retraites-etudiants-entreprises-ce-qui-va-changer-avec-l-adoption-du-budget-2027_8313543.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-18T07:14:04.000Z",
-   "image": "https://www.franceinfo.fr/pictures/dmfHEPwDkhcYO82tkNWB4TVNsM0/0x208:4000x2458/432x243/filters:format(jpg)/2026/12/18/6b24d94957508043166884.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-monde-conomie-https-www-lemonde-fr-idees-article-2026-12-18-la-taxation-des-plus-hauts-patrimoines-est-a-la-fois-nece",
-   "titre": "« La taxation des plus hauts patrimoines est à la fois nécessaire et juste »",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/18/la-taxation-des-plus-hauts-patrimoines-est-a-la-fois-necessaire-et-juste_6822773_3232.html",
-   "source": "Le Monde Économie",
-   "date": "2026-12-18T05:47:44.000Z",
-   "image": "https://img.lemde.fr/2025/01/17/6/0/4371/2185/644/322/60/0/34b052b_ftp-import-images-1-7g42vfxq2b19-2025-01-17t102354z-1175087521-rc2lbcavjsgd-rtrmadp-3-france-politics.JPG",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "entreprendre-service-public-https-entreprendre-service-public-gouv-fr-actualites-a19192-xtor-rss-112",
-   "titre": "Bulletins de paie : changements à anticiper au 1er janvier 2027",
-   "url": "https://entreprendre.service-public.gouv.fr/actualites/A19192?xtor=RSS-112",
-   "source": "Entreprendre Service-Public",
-   "officiel": true,
-   "date": "2026-12-17T23:00:00.000Z",
-   "image": "https://www.service-public.gouv.fr/webapp/images/actu/extralarge/null",
-   "categorie": "Finance",
-   "score": 2
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-budget-2027-le-gouvernement-veut-taxer-les-indemnites-de-lice",
-   "titre": "Budget 2027 : le gouvernement veut taxer les indemnités de licenciement au-delà de 48 060 euros",
-   "url": "https://www.franceinfo.fr/economie/budget/budget-2027-le-gouvernement-veut-taxer-les-indemnites-de-licenciement-au-dela-de-48-060-euros_8334123.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-17T20:22:37.000Z",
-   "image": "https://www.franceinfo.fr/pictures/VYufgN0UiTXJhgNUqfOBX7gQqzE/0x0:1520x855/432x243/filters:format(jpg)/2026/12/17/6b24443e0635a577696196.jpg",
-   "categorie": "Social",
-   "score": 7
   }
  ],
  "ecartes": []
