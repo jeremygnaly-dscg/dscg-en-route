@@ -1,5 +1,5 @@
 {
- "majLe": "2027-01-01T13:38:01.794Z",
+ "majLe": "2027-01-01T22:43:56.909Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -44,13 +44,13 @@
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 5
+   "articles": 3
   },
   {
    "nom": "Le Figaro Économie",
    "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
    "ok": true,
-   "articles": 2
+   "articles": 0
   },
   {
    "nom": "franceinfo Économie",
@@ -62,7 +62,7 @@
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 3
+   "articles": 2
   }
  ],
  "images": {
@@ -76,6 +76,46 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "capital-https-www-capital-fr-economie-politique-impuissante-mais-tyrannique-sarah-knafo-veut-la-suspension-de-la-factura",
+   "titre": "« Impuissante mais tyrannique » : Sarah Knafo veut la suspension de la facturation électronique après les piratages",
+   "url": "https://www.capital.fr/economie-politique/impuissante-mais-tyrannique-sarah-knafo-veut-la-suspension-de-la-facturation-electronique-apres-les-piratages-1533023",
+   "source": "Capital",
+   "date": "2027-01-01T16:20:30.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2027~01~01~543644ab-65ea-4719-a347-4e8186d28667.png/1200x900/focus-point/1180%2C650/impuissante-mais-tyrannique-sarah-knafo-veut-la-suspension-de-la-facturation-electronique-apres-les-piratages.jpg",
+   "categorie": "Fiscalité",
+   "score": 5
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-afrique-article-2027-01-01-au-zimbabwe-le-pari-risque-de-la-transformation-locale-",
+   "titre": "Au Zimbabwe, le pari risqué de la transformation locale de lithium",
+   "url": "https://www.lemonde.fr/afrique/article/2027/01/01/au-zimbabwe-le-pari-risque-de-la-transformation-locale-de-lithium_6827319_3212.html",
+   "source": "Le Monde Économie",
+   "date": "2027-01-01T15:58:04.000Z",
+   "image": "https://img.lemde.fr/2026/12/31/629/0/5472/2736/644/322/60/0/1381489_upload-1-k0k8cxl2lnfc-2024-01-09t162547z-1469329467-rc2be5a8cbz9-rtrmadp-3-zimbabwe-mining-lithium.JPG",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "capital-https-www-capital-fr-economie-politique-on-va-payer-les-dingueries-des-emeutiers-l-eurodepute-matthieu-valet-s-e",
+   "titre": "« On va payer les dingueries des émeutiers » : l'eurodéputé RN Matthieu Valet s'en prend à la taxe sur vos assurances",
+   "url": "https://www.capital.fr/economie-politique/on-va-payer-les-dingueries-des-emeutiers-l-eurodepute-matthieu-valet-s-en-prend-a-la-taxe-sur-vos-assurances-1533019",
+   "source": "Capital",
+   "date": "2027-01-01T14:52:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2027~01~01~0b38a04c-a20e-4d2b-873b-89af8cef34d4.png/1200x900/focus-point/1102%2C767/on-va-payer-les-dingueries-des-emeutiers-l-eurodepute-rn-matthieu-valet-s-en-prend-a-la-taxe-sur-vos-assurances.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-economie-article-2027-01-01-travailleurs-des-plateformes-faux-depart-pour-le-prele",
+   "titre": "Travailleurs des plateformes : faux départ pour le prélèvement à la source des cotisations sociales qui devait entrer en vigueur au 1ᵉʳ janvier",
+   "url": "https://www.lemonde.fr/economie/article/2027/01/01/travailleurs-des-plateformes-faux-depart-pour-le-prelevement-a-la-source-des-cotisations-sociales-qui-devait-entrer-en-vigueur-au-1-janvier_6827309_3234.html",
+   "source": "Le Monde Économie",
+   "date": "2027-01-01T14:00:06.000Z",
+   "image": "https://img.lemde.fr/2026/05/26/125/0/1500/750/644/322/60/0/e745c71_upload-1-kwnaa26i32a1-me-dia-7.png",
+   "categorie": "Social",
+   "score": 3
+  },
   {
    "id": "capital-https-www-capital-fr-votre-carriere-indemnite-de-rupture-imposee-matignon-promet-un-report-sans-aucun-frais-supp",
    "titre": "Indemnité de rupture imposée : Matignon promet un report «sans aucun frais supplémentaire» en cas de difficulté",
@@ -837,46 +877,6 @@
    "image": "https://i.f1g.fr/media/cms/2048x1365_crop/2026/12/22/f3eb764b8aae5ac0532cdb2c6edf344378152f4647e072ba8b97784e24382e89.jpg",
    "categorie": "Fiscalité",
    "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-medias-canal-va-augmenter-ses-tarifs-a-cause-de-la-hausse-de-tva-sur-les-chaines",
-   "titre": "Hausse de la TVA sur les chaînes de télévision payantes : Canal+ va augmenter ses tarifs en février",
-   "url": "https://www.lefigaro.fr/medias/canal-va-augmenter-ses-tarifs-a-cause-de-la-hausse-de-tva-sur-les-chaines-de-television-payantes-20261222",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-22T19:05:19.000Z",
-   "image": "https://i.f1g.fr/media/cms/3000x1685_crop/2026/12/22/b9e1a658fce85d5d298de6315053fe22f17fcd857652bc476dd4a0a0cde7587b.JPG",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-culture-cinema-danger-pour-le-cinema-la-hausse-de-la-tva-de-canal-peut-destab",
-   "titre": "Danger pour le cinéma : la hausse de la TVA de Canal+ peut \"déstabiliser le système\", déplore un sénateur chargé de la culture",
-   "url": "https://www.franceinfo.fr/culture/cinema/danger-pour-le-cinema-la-hausse-de-la-tva-de-canal-peut-destabiliser-le-systeme-deplore-un-senateur-charge-de-la-culture_8340341.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-22T16:55:54.000Z",
-   "image": "https://www.franceinfo.fr/pictures/HZgVxyLiTcNdI0nlbzfZfpJhonw/0x0:5418x3047/432x243/filters:format(jpg)/2026/12/22/6b2aa76023776704289062.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-la-taxation-retroactive-des-indemnites-de-licenciement-dans-l",
-   "titre": "La taxation rétroactive des indemnités de licenciement adoptée dans le budget 2027 est \"un changement radical\", dénonce la sénatrice LR Christine Lavarde",
-   "url": "https://www.franceinfo.fr/economie/budget/la-taxation-retroactive-des-indemnites-de-licenciement-dans-le-budget-2027-est-un-changement-radical-denonce-la-senatrice-lr-des-hauts-de-seine-christine-lavarde_8340128.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-22T14:01:55.000Z",
-   "image": "https://www.franceinfo.fr/pictures/pG3m_b5uWJiWc-FYHuaQSjLCQzA/0x0:5136x2889/432x243/filters:format(jpg)/2026/12/22/6b2a824949e08354597366.jpg",
-   "categorie": "Fiscalité",
-   "score": 6
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-conjoncture-etats-unis-donald-trump-impose-100-de-droits-de-douane-sur-le-charbo",
-   "titre": "États-Unis : Donald Trump impose 100% de droits de douane sur le charbon anthracite",
-   "url": "https://www.lefigaro.fr/conjoncture/etats-unis-donald-trump-impose-100-de-droits-de-douane-sur-le-charbon-anthracite-20261221",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-22T06:00:05.000Z",
-   "image": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/22/8b29a9cc7c1aec7f762ef9e58e84c0e2c628019bf0a135271c231a97e19ee09a.JPG",
-   "categorie": "Fiscalité",
-   "score": 4
   }
  ],
  "ecartes": []
