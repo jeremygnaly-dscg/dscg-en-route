@@ -1,5 +1,5 @@
 {
- "majLe": "2027-01-01T22:43:56.909Z",
+ "majLe": "2027-01-02T12:11:39.538Z",
  "sources": [
   {
    "nom": "economie.gouv.fr",
@@ -22,7 +22,7 @@
    "nom": "Village de la Justice",
    "url": "https://www.village-justice.com/articles/spip.php?page=backend",
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   {
    "nom": "Le Monde du Droit",
@@ -44,7 +44,7 @@
    "nom": "Le Monde Économie",
    "url": "https://www.lemonde.fr/economie/rss_full.xml",
    "ok": true,
-   "articles": 3
+   "articles": 2
   },
   {
    "nom": "Le Figaro Économie",
@@ -62,7 +62,7 @@
    "nom": "Capital",
    "url": "https://feed.prismamediadigital.com/v1/cap/rss?sources=capital",
    "ok": true,
-   "articles": 2
+   "articles": 1
   }
  ],
  "images": {
@@ -76,6 +76,36 @@
   "plfss-2027-ruptures": "https://www.voltaire-avocats.com/wp-content/uploads/2026/10/6abf63f4a841a_reforme-2027-des-indemnites-de-rupture.png"
  },
  "items": [
+  {
+   "id": "village-de-la-justice-https-www-village-justice-com-articles-indemnites-rupture-fin-une-epoque-avec-loi-finances-2027-60",
+   "titre": "Indemnités de rupture : la fin d'une époque avec la loi de finances 2027. Par Adrien Thomas-Derevoge, Avocat.",
+   "url": "https://www.village-justice.com/articles/indemnites-rupture-fin-une-epoque-avec-loi-finances-2027,60949.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+   "source": "Village de la Justice",
+   "date": "2027-01-02T12:00:00.000Z",
+   "image": "https://www.village-justice.com/articles/local/cache-gd2/e7/0b3e5dbaae160549d8cd463afa2888.jpg?1798887609",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "capital-https-www-capital-fr-votre-carriere-accident-du-travail-vos-indemnites-percues-en-2026-seront-imposees-en-totali",
+   "titre": "Accident du travail : vos indemnités perçues en 2026 seront imposées en totalité, ce que vous devrez déclarer",
+   "url": "https://www.capital.fr/votre-carriere/accident-du-travail-vos-indemnites-percues-en-2026-seront-imposees-en-totalite-ce-que-vous-devrez-declarer-1533029",
+   "source": "Capital",
+   "date": "2027-01-02T09:41:00.000Z",
+   "image": "https://cap.img.pmdstatic.net/fit/~1~cap~2027~01~02~c1dcb07e-d690-4fbb-8de0-0215bc831f51.jpg/1200x900/focus-point/1162%2C441/accident-du-travail-vos-indemnites-percues-en-2026-seront-imposees-en-totalite-ce-que-vous-devrez-declarer.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
+  {
+   "id": "le-monde-conomie-https-www-lemonde-fr-la-chronique-de-thomas-piketty-article-2027-01-02-thomas-piketty-une-egalisation-d",
+   "titre": "Thomas Piketty : « Une égalisation des revenus entre les femmes et les hommes reviendrait simplement à mettre la réalité pratique en accord avec le droit »",
+   "url": "https://www.lemonde.fr/la-chronique-de-thomas-piketty/article/2027/01/02/thomas-piketty-une-egalisation-des-revenus-entre-les-femmes-et-les-hommes-reviendrait-simplement-a-mettre-la-realite-pratique-en-accord-avec-le-droit_6827453_6649149.html",
+   "source": "Le Monde Économie",
+   "date": "2027-01-02T05:20:13.000Z",
+   "image": "https://img.lemde.fr/2027/01/01/978/0/5867/2933/644/322/60/0/4afc601_upload-1-lrytzpmycu1o-afp-20241108-36lr8e4-v1-highres-franceeconomybusiness.jpg",
+   "categorie": "Fiscalité",
+   "score": 3
+  },
   {
    "id": "capital-https-www-capital-fr-economie-politique-impuissante-mais-tyrannique-sarah-knafo-veut-la-suspension-de-la-factura",
    "titre": "« Impuissante mais tyrannique » : Sarah Knafo veut la suspension de la facturation électronique après les piratages",
@@ -845,36 +875,6 @@
    "source": "franceinfo Économie",
    "date": "2026-12-23T08:59:29.000Z",
    "image": "https://www.franceinfo.fr/pictures/u4qqmUJERQyY537xcULM042uWig/131x0:1148x572/432x243/filters:format(jpg)/2026/12/23/6b2b8c45310c6158828567.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-politique-budget-2027-il-y-a-quand-meme-27-milliards-d-impots-et-de-taxes-reg",
-   "titre": "Budget 2027 : \"Il y a quand même 27 milliards d'impôts et de taxes\", regrette le sénateur Hervé Marseille",
-   "url": "https://www.franceinfo.fr/politique/budget-2027-il-y-a-quand-meme-27-milliards-d-impots-et-de-taxes-regrette-le-senateur-herve-marseille_8341148.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-23T08:22:37.000Z",
-   "image": "https://www.franceinfo.fr/pictures/q2DAhYDfI2ljxsHjSda3vOOifvg/0x0:1372x771/432x243/filters:format(jpg)/2026/12/23/6b2b839b04387981918882.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "franceinfo-conomie-https-www-franceinfo-fr-economie-budget-gel-de-pres-de-deux-milliards-d-euros-supplementaires-pour-le",
-   "titre": "Gel de près de deux milliards d'euros supplémentaires pour les ministères : Eric Coquerel dénonce \"un coup de rabot dans le dos\"",
-   "url": "https://www.franceinfo.fr/economie/budget/gel-de-pres-de-deux-milliards-d-euros-supplementaires-pour-les-ministeres-eric-coquerel-denonce-un-coup-de-rabot-dans-le-dos_8341127.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo Économie",
-   "date": "2026-12-23T07:33:41.000Z",
-   "image": "https://www.franceinfo.fr/pictures/ncn9K3k43D7dJ_yhp9vz3ipLeqA/0x198:6181x3675/432x243/filters:format(jpg)/2026/12/23/6b2b783e4b608570694268.jpg",
-   "categorie": "Fiscalité",
-   "score": 3
-  },
-  {
-   "id": "le-figaro-conomie-https-www-lefigaro-fr-medias-ce-budget-va-porter-un-coup-au-cinema-francais-apres-la-hausse-de-tva-le-",
-   "titre": "« Ce budget va porter un coup au cinéma français » : après la hausse de TVA, le courrier de Canal+ inquiète la filière",
-   "url": "https://www.lefigaro.fr/medias/ce-budget-va-porter-un-coup-au-cinema-francais-apres-la-hausse-de-tva-le-courrier-de-canal-inquiete-la-filiere-20261222",
-   "source": "Le Figaro Économie",
-   "date": "2026-12-22T19:15:00.000Z",
-   "image": "https://i.f1g.fr/media/cms/2048x1365_crop/2026/12/22/f3eb764b8aae5ac0532cdb2c6edf344378152f4647e072ba8b97784e24382e89.jpg",
    "categorie": "Fiscalité",
    "score": 3
   }
